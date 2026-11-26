@@ -12,7 +12,7 @@
 <div style="display:flex;flex-direction:column;gap:16px"><h2>{{ t.footer.products }}</h2><ul>{% for k in app_keys %}<li><a href="{{ url(k) }}">{{ t.apps[k].name }}</a></li>{% endfor %}</ul>
 <h2 style="margin-top:14px">{{ t.footer.legal }}</h2><ul><li><a href="{{ url('privacy') }}">{{ t.footer.privacy }}</a></li><li><a href="{{ url('terms') }}">{{ t.footer.terms }}</a></li></ul></div>
 <div style="display:flex;flex-direction:column;gap:16px"><h2>{{ t.footer.contact }}</h2><ul>
-{% set footer_email = (app_site.support_email if app_site is defined and app_site.support_email else c.email) %}<li>{{ t.footer.email }}: {{ field(footer_email, t.placeholders.email, "mailto:" ~ footer_email) }}</li><li>{{ t.footer.phone }}: {{ phone_whatsapp(c, t) }}</li><li>{{ field(c.address, t.placeholders.address) }} · {{ field(c.city_state, t.placeholders.city_state) }}</li></ul></div></div>
+<li>{{ t.footer.email }}: {{ field(c.email, t.placeholders.email, "mailto:" ~ c.email) }}</li><li>{{ t.footer.phone }}: {{ phone_whatsapp(c, t) }}</li><li>{{ field(c.address, t.placeholders.address) }} · {{ field(c.city_state, t.placeholders.city_state) }}</li></ul></div></div>
 <div style="height:1px;background:#2E3E57;margin:48px 0 24px"></div>
 <div class="stack" style="display:flex;justify-content:space-between;gap:16px;font-size:14px;align-items:flex-start">
 <p style="color:#C9C2B6;font-size:14px">© <span data-year>{{ year }}</span> {{ site.brand_name }}. {{ t.footer.rights }}<br>{{ field(c.legal_name, t.placeholders.legal_name) }} · {{ t.footer.cnpj }} {{ field(c.cnpj, t.placeholders.cnpj) }}</p></div>
