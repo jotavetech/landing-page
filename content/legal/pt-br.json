@@ -1101,5 +1101,160 @@
         }
       ]
     }
+  },
+  "votu": {
+    "privacy": {
+      "updated": "1 de dezembro de 2026",
+      "summary": [
+        "Quem cria eleições precisa de conta (Google, Apple ou e-mail). Quem vota não precisa: um nome de convidado basta.",
+        "Ninguém, nem quem organizou, vê em quem você votou. Guardamos só que você votou em cada categoria, para impedir voto duplo.",
+        "As fotos dos candidatos só aparecem para quem tem o link da eleição (e a senha ou o login, quando pedidos), por links que expiram em uma hora, sem localização nem outros metadados.",
+        "Você pode excluir a sua conta, as suas eleições e as fotos pelo próprio app, a qualquer momento. Dúvidas, pedidos sobre os seus dados e remoção de conteúdo: {email}."
+      ],
+      "sections": [
+        {
+          "h": "Quem somos",
+          "p": [
+            "O {app} é desenvolvido e publicado por {company} ({brand}), CNPJ {cnpj}, com sede em {address}, controladora dos dados nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018, LGPD).",
+            "Esta política vale para os aplicativos Android e iPhone do {app} e para a página de votação no navegador, e deve ser lida junto com os Termos de Uso do {app}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Dados que tratamos",
+          "p": [
+            "Tratamos apenas o necessário para o {app} funcionar:"
+          ],
+          "items": [
+            "E-mail e identificador da conta e, se vierem do Google ou da Apple, o nome, de quem cria eleições: para entrar e proteger a conta (execução de contrato, art. 7º, V).",
+            "Nome da eleição, categorias, nomes e fotos dos candidatos e capa, enviados por quem cria a eleição: para montar e mostrar a eleição (execução de contrato; quem cria declara ter permissão para usar as fotos de terceiros).",
+            "Nome de convidado de quem vota: para mostrar a quem organizou quem já votou (legítimo interesse, art. 7º, IX).",
+            "Registro de que cada votante votou em cada categoria e a contagem por candidato: para impedir voto duplo e apurar o resultado (execução de contrato). Não guardamos em quem cada pessoa votou junto com a sua identidade.",
+            "Endereço IP de tentativas de senha erradas, por até 2 dias: para impedir que alguém adivinhe a senha de uma eleição (legítimo interesse, segurança).",
+            "Plano assinado, informado pela RevenueCat, Google Play ou App Store: para liberar os recursos pagos (execução de contrato).",
+            "Dados técnicos de falhas e de uso agregado (Firebase Crashlytics e Analytics), com um identificador opaco: para corrigir erros e melhorar o app (legítimo interesse).",
+            "Identificador de publicidade, só no plano gratuito e conforme o seu consentimento (Google AdMob): para exibir anúncios na tela inicial e nos ajustes (consentimento, art. 7º, I)."
+          ]
+        },
+        {
+          "h": "O que nunca fazemos",
+          "p": [
+            "Nunca enviamos a ferramentas de estatística, relatórios de falhas ou anúncios nomes, títulos, fotos, senhas ou votos. Não vendemos dados pessoais."
+          ],
+          "items": []
+        },
+        {
+          "h": "Fotos e crianças",
+          "p": [
+            "Quem cria a eleição confirma, uma vez por eleição, que tem permissão para usar as fotos, inclusive de crianças. As fotos ficam em armazenamento privado e só são mostradas, por links temporários, a quem tem acesso à eleição.",
+            "Qualquer pessoa com o link pode denunciar a eleição; a denúncia esconde as fotos até a nossa revisão. Fotos de eleições encerradas há mais de 12 meses são apagadas, com aviso antes."
+          ],
+          "items": []
+        },
+        {
+          "h": "Quem mais trata os dados",
+          "p": [
+            "Usamos operadores que tratam dados em nosso nome: Supabase (banco de dados, login e arquivos, na região de São Paulo), Google Cloud Run (servidor, em São Paulo), Firebase (Crashlytics e Analytics), RevenueCat, Google Play e App Store (pagamentos) e Google AdMob (anúncios no plano gratuito). Alguns podem tratar dados fora do Brasil, com as salvaguardas do art. 33 da LGPD."
+          ],
+          "items": []
+        },
+        {
+          "h": "Por quanto tempo guardamos",
+          "p": [
+            "Conta e eleições: até você excluir. Fotos: até a exclusão do candidato, da eleição ou da conta, ou 12 meses após o encerramento da eleição. Tentativas de senha: 2 dias. Registros de auditoria sem dados pessoais: até 5 anos."
+          ],
+          "items": []
+        },
+        {
+          "h": "Seus direitos",
+          "p": [
+            "Você pode confirmar o tratamento, acessar, corrigir, excluir e portar os seus dados, revogar o consentimento e reclamar à Autoridade Nacional de Proteção de Dados (art. 18 da LGPD).",
+            "Para excluir a conta, use Perfil → Excluir minha conta no app: eleições, candidatos, fotos e votos são apagados na hora. Para os demais pedidos, escreva para {email}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Idade",
+          "p": [
+            "Para criar eleições é preciso ter 18 anos. Votar não exige conta; crianças podem votar como convidadas em eleições organizadas por um adulto da família."
+          ],
+          "items": []
+        },
+        {
+          "h": "Mudanças nesta política",
+          "p": [
+            "Quando esta política mudar, atualizaremos a data no topo da página e avisaremos no app se a mudança for relevante."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "terms": {
+      "updated": "1 de dezembro de 2026",
+      "summary": [
+        "O {app} serve para votações divertidas, como os Melhores do Ano. Não serve para eleições oficiais ou votações com efeito legal.",
+        "Para criar eleições é preciso ter conta e 18 anos. Você só pode usar fotos e nomes de pessoas com a permissão delas.",
+        "Os planos pagos são cobrados pela Google Play ou pela App Store. Quem vota nunca paga. Dúvidas: {email}."
+      ],
+      "sections": [
+        {
+          "h": "O serviço",
+          "p": [
+            "O {app} permite criar eleições divertidas, compartilhar um link para votar e revelar os resultados. É um jogo: não serve para eleições oficiais, sindicais, condominiais ou qualquer votação com efeito legal."
+          ],
+          "items": []
+        },
+        {
+          "h": "Conta",
+          "p": [
+            "Para criar eleições você precisa de uma conta e ter 18 anos. Você é responsável pelo que publica no {app}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Conteúdo e fotos",
+          "p": [
+            "Você só pode usar fotos e nomes de pessoas com a permissão delas ou, no caso de crianças, dos responsáveis. É proibido conteúdo ofensivo, humilhante, sexual, discriminatório ou que exponha alguém.",
+            "Podemos esconder ou remover eleições denunciadas e encerrar contas que violem estes termos."
+          ],
+          "items": []
+        },
+        {
+          "h": "Votos",
+          "p": [
+            "Cada votante vota uma vez por categoria; o voto é final e anônimo. No modo de link aberto, um aparelho pode votar de novo reinstalando o app; use senha ou login quando isso importar."
+          ],
+          "items": []
+        },
+        {
+          "h": "Planos pagos",
+          "p": [
+            "O Plus, o Premium e o passe de evento são cobrados pela Google Play ou pela App Store, que cuidam da renovação, do cancelamento e do reembolso. O passe de evento vale para uma única eleição."
+          ],
+          "items": []
+        },
+        {
+          "h": "Disponibilidade e responsabilidade",
+          "p": [
+            "Fazemos o possível para o serviço estar no ar, sem garantia de disponibilidade contínua. O serviço é oferecido como está, nos limites do Código de Defesa do Consumidor."
+          ],
+          "items": []
+        },
+        {
+          "h": "Mudanças",
+          "p": [
+            "Avisaremos no app quando estes termos mudarem."
+          ],
+          "items": []
+        },
+        {
+          "h": "Contato e foro",
+          "p": [
+            "Fale com a gente em {email}. Fica eleito o foro do domicílio do consumidor."
+          ],
+          "items": []
+        }
+      ]
+    }
   }
 }

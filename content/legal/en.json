@@ -1101,5 +1101,160 @@
         }
       ]
     }
+  },
+  "votu": {
+    "privacy": {
+      "updated": "December 1, 2026",
+      "summary": [
+        "Hosts who create elections need an account (Google, Apple or e-mail). Voters don't: a guest name is enough.",
+        "Nobody, not even the host, sees who you voted for. We only store that you voted in each category, to prevent double voting.",
+        "Nominee photos are only shown to people with the election link (and the password or sign-in, when required), through links that expire in one hour, without location or other metadata.",
+        "You can delete your account, your elections and the photos in the app at any time. Questions, data requests and content removal: {email}."
+      ],
+      "sections": [
+        {
+          "h": "Who we are",
+          "p": [
+            "{app} is developed and published by {company} ({brand}), CNPJ {cnpj}, based at {address}, the data controller under Brazil's General Data Protection Law (Law No. 13,709/2018, LGPD).",
+            "This policy covers the {app} Android and iPhone apps and the voting page in the browser, and should be read together with the {app} Terms of Use."
+          ],
+          "items": []
+        },
+        {
+          "h": "Data we process",
+          "p": [
+            "We only process what {app} needs to work:"
+          ],
+          "items": [
+            "E-mail and account identifier and, when they come from Google or Apple, the name of hosts: to sign in and protect the account (performance of contract, art. 7, V).",
+            "Election name, categories, nominee names and photos and cover, sent by the host: to build and show the election (performance of contract; the host confirms permission to use other people's photos).",
+            "Voters' guest names: to show the host who has voted (legitimate interest, art. 7, IX).",
+            "A record that each voter voted in each category and the count per nominee: to prevent double voting and tally the result (performance of contract). We don't store who each person voted for alongside their identity.",
+            "IP address of wrong password attempts, for up to 2 days: to stop anyone guessing an election's password (legitimate interest, security).",
+            "Subscribed plan, reported by RevenueCat, Google Play or the App Store: to unlock paid features (performance of contract).",
+            "Technical crash data and aggregate usage (Firebase Crashlytics and Analytics), with an opaque identifier: to fix bugs and improve the app (legitimate interest).",
+            "Advertising identifier, only on the free plan and according to your consent (Google AdMob): to show ads on the home and settings screens (consent, art. 7, I)."
+          ]
+        },
+        {
+          "h": "What we never do",
+          "p": [
+            "We never send names, titles, photos, passwords or votes to analytics, crash reporting or ads. We don't sell personal data."
+          ],
+          "items": []
+        },
+        {
+          "h": "Photos and children",
+          "p": [
+            "The host confirms, once per election, that they have permission to use the photos, including photos of children. Photos are kept in private storage and only shown, through temporary links, to people with access to the election.",
+            "Anyone with the link can report the election; a report hides its photos until we review it. Photos of elections closed more than 12 months ago are deleted, with notice beforehand."
+          ],
+          "items": []
+        },
+        {
+          "h": "Who else processes data",
+          "p": [
+            "We use processors acting on our behalf: Supabase (database, sign-in and files, São Paulo region), Google Cloud Run (server, São Paulo), Firebase (Crashlytics and Analytics), RevenueCat, Google Play and the App Store (payments) and Google AdMob (ads on the free plan). Some may process data outside Brazil, with the safeguards of art. 33 of the LGPD."
+          ],
+          "items": []
+        },
+        {
+          "h": "How long we keep data",
+          "p": [
+            "Account and elections: until you delete them. Photos: until the nominee, election or account is deleted, or 12 months after the election closes. Password attempts: 2 days. Audit records without personal data: up to 5 years."
+          ],
+          "items": []
+        },
+        {
+          "h": "Your rights",
+          "p": [
+            "You can confirm processing, access, correct, delete and port your data, withdraw consent and complain to Brazil's National Data Protection Authority (art. 18 of the LGPD).",
+            "To delete your account, use Profile → Delete my account in the app: elections, nominees, photos and votes are deleted immediately. For other requests, write to {email}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Age",
+          "p": [
+            "You must be 18 to create elections. Voting needs no account; children can vote as guests in elections run by an adult in the family."
+          ],
+          "items": []
+        },
+        {
+          "h": "Changes to this policy",
+          "p": [
+            "When this policy changes, we will update the date at the top of the page and tell you in the app if the change matters."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "terms": {
+      "updated": "December 1, 2026",
+      "summary": [
+        "{app} is for fun votes, like Best of the Year. It is not for official elections or votes with legal effect.",
+        "You need an account and must be 18 to create elections. Only use photos and names of people with their permission.",
+        "Paid plans are billed by Google Play or the App Store. Voters never pay. Questions: {email}."
+      ],
+      "sections": [
+        {
+          "h": "The service",
+          "p": [
+            "{app} lets you create fun elections, share a link to vote and reveal the results. It is a game: it is not for official, union or condominium elections or any vote with legal effect."
+          ],
+          "items": []
+        },
+        {
+          "h": "Account",
+          "p": [
+            "You need an account and must be 18 to create elections. You are responsible for what you publish on {app}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Content and photos",
+          "p": [
+            "Only use photos and names of people with their permission or, for children, their parents' or guardians'. Offensive, humiliating, sexual or discriminatory content, or content that exposes anyone, is not allowed.",
+            "We may hide or remove reported elections and close accounts that break these terms."
+          ],
+          "items": []
+        },
+        {
+          "h": "Votes",
+          "p": [
+            "Each voter votes once per category; the vote is final and anonymous. With an open link, a device can vote again by reinstalling the app; use a password or sign-in when that matters."
+          ],
+          "items": []
+        },
+        {
+          "h": "Paid plans",
+          "p": [
+            "Plus, Premium and the event pass are billed by Google Play or the App Store, which handle renewal, cancellation and refunds. The event pass applies to a single election."
+          ],
+          "items": []
+        },
+        {
+          "h": "Availability and liability",
+          "p": [
+            "We do our best to keep the service running, without a guarantee of uninterrupted availability. The service is provided as is, within the limits of Brazil's Consumer Protection Code."
+          ],
+          "items": []
+        },
+        {
+          "h": "Changes",
+          "p": [
+            "We will tell you in the app when these terms change."
+          ],
+          "items": []
+        },
+        {
+          "h": "Contact and jurisdiction",
+          "p": [
+            "Write to us at {email}. The courts of the consumer's domicile have jurisdiction."
+          ],
+          "items": []
+        }
+      ]
+    }
   }
 }

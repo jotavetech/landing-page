@@ -74,7 +74,7 @@
   "pages": {
     "home": {
       "title": "Jotave Tech · Mobile solutions and apps",
-      "description": "Jotave Tech helps turn ideas and processes into mobile apps and develops its own apps, such as Spokn, Balança Diária, GRO and Nalu.",
+      "description": "Jotave Tech helps turn ideas and processes into mobile apps and develops its own apps, such as Spokn, Balança Diária, GRO, Nalu and Votu.",
       "eyebrow": "Next-level mobile solutions",
       "h1": "Ideas and processes that fit in your phone.",
       "lead": "Jotave Tech helps systematize ideas and processes on mobile devices and develops its own apps, available on Google Play and the App Store, in free and paid versions.",
@@ -99,7 +99,7 @@
 
     "products": {
       "title": "Products · Jotave Tech",
-      "description": "Meet the Jotave Tech apps: Spokn, Balança Diária, GRO and Nalu, in free and paid versions.",
+      "description": "Meet the Jotave Tech apps: Spokn, Balança Diária, GRO, Nalu and Votu, in free and paid versions.",
       "crumb": "Products",
       "h1": "Our products",
       "lead": "Apps built and maintained by Jotave Tech, available for download on Google Play and the App Store, in free and paid versions.",
@@ -198,7 +198,7 @@
       "history": [
         "Jotave Tech was born from the meeting of a desire to build a business and João Vitor’s passion for the logic of programming. In technology, he found a way to turn reasoning into creation: understanding a problem, organizing its parts and building a solution.",
         "The name carries that origin. JOTAVE combines JOTA, the Portuguese name of the letter J, and VE, the Portuguese name of the letter V: a reference to João Vitor’s initials and to the identity of the person who started the company. From the beginning, the goal was to build something of its own, with its own brand and its own path.",
-        "That path began to take shape with Jotave Tech’s first apps: Spokn, Balança Diária, GRO and Nalu. They open a growing portfolio, created from new ideas and needs that can come to life on a phone.",
+        "That path began to take shape with Jotave Tech’s first apps: Spokn, Balança Diária, GRO, Nalu and Votu. They open a growing portfolio, created from new ideas and needs that can come to life on a phone.",
         "Jotave Tech keeps moving in that direction: developing its own products and helping other people turn ideas and processes into mobile solutions. A journey that began with the logic of programming and keeps growing with each new project."
       ],
       "mvv_h2": "Mission, vision and values",
@@ -239,8 +239,8 @@
         {
           "title": "Products",
           "items": [
-            { "q": "What are Spokn, Balança Diária, GRO and Nalu?", "a": "They are Jotave Tech apps. Spokn is a voice journal: you talk about your day and AI transcribes and summarizes it. Balança Diária helps you record your weight every day and set goals to reach your ideal weight. GRO (Occupational Risk Manager) helps occupational safety and health professionals carry out environmental surveys. Nalu tracks the menstrual cycle, with predictions, a daily log and contraceptive reminders, and keeps the data on the phone only.", "links": "products" },
-            { "q": "Are the apps available for Android and iPhone?", "a": "Spokn, Balança Diária and GRO are available for Android on Google Play. The iPhone versions are in development and will be available on the App Store soon. Nalu will launch soon for Android and iPhone." }
+            { "q": "What are Spokn, Balança Diária, GRO, Nalu and Votu?", "a": "They are Jotave Tech apps. Spokn is a voice journal: you talk about your day and AI transcribes and summarizes it. Balança Diária helps you record your weight every day and set goals to reach your ideal weight. GRO (Occupational Risk Manager) helps occupational safety and health professionals carry out environmental surveys. Nalu tracks the menstrual cycle, with predictions, a daily log and contraceptive reminders, and keeps the data on the phone only. Votu runs Best of the Year votes for families and friend groups, with a link to vote and a ceremony to reveal the winners.", "links": "products" },
+            { "q": "Are the apps available for Android and iPhone?", "a": "Spokn, Balança Diária and GRO are available for Android on Google Play. The iPhone versions are in development and will be available on the App Store soon. Nalu and Votu will launch soon for Android and iPhone." }
           ]
         },
         {
@@ -549,6 +549,74 @@
       "faq_free_a": "Yes. Every Nalu feature is free and the app has no ads. Later there will be Nalu Premium, optional, with encrypted backup and advanced statistics. Logging, the calendar, predictions, reminders, export and data deletion will stay free.",
       "faq_devices_a": "Nalu will launch for Android phones running Android 10 or newer, on Google Play, and for iPhones running iOS 16 or newer, on the App Store. The app works in Portuguese, English, Spanish, French and German.",
       "privacy_summary": "Your records stay encrypted on your phone only. Nalu has no account and no server for your data, shows no ads and never sells or shares information about your cycle."
+    },
+    "votu": {
+      "name": "Votu",
+      "card": "Run your family's or friends' Best of the Year vote: share a link, let everyone vote, then reveal the winners like an awards show.",
+      "badges": [
+        "Coming soon",
+        "Free",
+        "No account needed to vote",
+        "Anonymous voting",
+        "Android, iPhone and browser"
+      ],
+      "lead": "Best of the Year, your way. Set up the categories, add photos of the nominees, drop the link in the group chat and reveal the winners with a drum roll.",
+      "about": [
+        "Votu turns the year-end \"Best of the Year\" game into an app. The host creates an election, adds the nominees with photos and the categories (\"Always late\", \"Loudest laugh\") and shares a link. Voters open the link in the app or in a browser, type a name and pick one nominee per category, with a sound and a buzz for every vote.",
+        "Nobody, not even the host, can see who anyone voted for. When voting ends, the host presents the results full screen, category by category, with suspense, sound and confetti."
+      ],
+      "audience": [
+        "Families who run a Best of the Year vote at Christmas or New Year",
+        "Friend groups and classes who want a fun vote in the group chat",
+        "Teams running a light-hearted awards moment at the company party",
+        "Anyone who wants to vote without installing anything: the link works in a browser"
+      ],
+      "features": [
+        {
+          "title": "Set up an election in minutes",
+          "text": "Nominees with a name and photo, your own categories or ready-made packs (family, friends, work), with every nominee already ticked in each category."
+        },
+        {
+          "title": "One link for everyone",
+          "text": "Share on WhatsApp, as a link or a QR code. Voters don't need an account: a name is enough. Add a password or sign-in when you want more control."
+        },
+        {
+          "title": "Anonymous, one vote each",
+          "text": "One vote per person in each category, and nobody sees who anyone voted for. The host only sees who has voted."
+        },
+        {
+          "title": "Awards ceremony",
+          "text": "Full-screen results, one slide per category, with a drum roll, a suspense pause, the winner and confetti."
+        },
+        {
+          "title": "Ballot-box sound",
+          "text": "Every confirmed vote plays a sound and buzzes the phone. Premium adds sound packs and a voice that reads the categories and announces the winners."
+        },
+        {
+          "title": "Protected photos",
+          "text": "Photos are kept in private storage and only shown to people with the link. Anyone can report an election, which hides its photos until it is reviewed."
+        }
+      ],
+      "versions_note": "Creating elections and voting are free. Paid plans are for hosts; voters never pay.",
+      "free_price": "R$ 0",
+      "free_items": [
+        "Elections with limits on nominees and categories",
+        "Link, QR code and voting in the browser",
+        "Results and the awards ceremony",
+        "A few ads on the home and settings screens, never while voting"
+      ],
+      "paid_price": "Plus from R$ 4.90/month · Premium from R$ 12.90/month",
+      "paid_items": [
+        "Plus: no ads",
+        "Premium: no limits, sound packs, nominee list import and a voice that announces the winners",
+        "Event pass (R$ 14.90): Premium features for a single election",
+        "Yearly plans at a discount: Plus R$ 14.90/year, Premium R$ 39.90/year"
+      ],
+      "screenshots": [],
+      "source_note": "Votu is in the final stage of development. The features and prices described may change before launch.",
+      "faq_free_a": "Yes. Creating elections, voting and seeing the results are free. Votu Plus removes the ads and Votu Premium unlocks unlimited elections, sounds, nominee import and the voice that announces the winners. There is also a pass for a single election. Voters never pay.",
+      "faq_devices_a": "Votu will launch on Android, on Google Play, and on iPhone, on the App Store. To vote, just open the link in a phone or computer browser, with nothing to install.",
+      "privacy_summary": "Voters don't need an account and nobody sees who anyone voted for. Photos are kept in private storage, only shown to people with the link, and can be deleted at any time along with the account."
     }
   },
 
