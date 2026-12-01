@@ -1129,6 +1129,7 @@
             "E-mail e identificador da conta e, se vierem do Google ou da Apple, o nome, de quem cria eleições: para entrar e proteger a conta (execução de contrato, art. 7º, V).",
             "Nome da eleição, categorias, nomes e fotos dos candidatos e capa, enviados por quem cria a eleição: para montar e mostrar a eleição (execução de contrato; quem cria declara ter permissão para usar as fotos de terceiros).",
             "Nome de convidado de quem vota: para mostrar a quem organizou quem já votou (legítimo interesse, art. 7º, IX).",
+        "No Premium, os títulos das categorias e os nomes dos vencedores vão ao Google Cloud para gerar a voz com IA, e a foto de uma lista que você importar vai ao Google para ler os nomes; a foto não é guardada (execução de contrato).",
             "Registro de que cada votante votou em cada categoria e a contagem por candidato: para impedir voto duplo e apurar o resultado (execução de contrato). Não guardamos em quem cada pessoa votou junto com a sua identidade.",
             "Endereço IP de tentativas de senha erradas, por até 2 dias: para impedir que alguém adivinhe a senha de uma eleição (legítimo interesse, segurança).",
             "Plano assinado, informado pela RevenueCat, Google Play ou App Store: para liberar os recursos pagos (execução de contrato).",
@@ -1154,7 +1155,7 @@
         {
           "h": "Quem mais trata os dados",
           "p": [
-            "Usamos operadores que tratam dados em nosso nome: Supabase (banco de dados, login e arquivos, na região de São Paulo), Google Cloud Run (servidor, em São Paulo), Firebase (Crashlytics e Analytics), RevenueCat, Google Play e App Store (pagamentos) e Google AdMob (anúncios no plano gratuito). Alguns podem tratar dados fora do Brasil, com as salvaguardas do art. 33 da LGPD."
+            "Usamos operadores que tratam dados em nosso nome: Supabase (banco de dados, login e arquivos, na região de São Paulo), Google Cloud Run (servidor, em São Paulo), Firebase (Crashlytics e Analytics), Google Cloud Text-to-Speech e Vertex AI (voz com IA e leitura de fotos de listas, só no Premium), RevenueCat, Google Play e App Store (pagamentos) e Google AdMob (anúncios no plano gratuito). Alguns podem tratar dados fora do Brasil, com as salvaguardas do art. 33 da LGPD."
           ],
           "items": []
         },

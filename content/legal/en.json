@@ -1129,6 +1129,7 @@
             "E-mail and account identifier and, when they come from Google or Apple, the name of hosts: to sign in and protect the account (performance of contract, art. 7, V).",
             "Election name, categories, nominee names and photos and cover, sent by the host: to build and show the election (performance of contract; the host confirms permission to use other people's photos).",
             "Voters' guest names: to show the host who has voted (legitimate interest, art. 7, IX).",
+        "On Premium, category titles and winners' names go to Google Cloud to make the AI voice, and a photo of a list you import goes to Google to read the names; the photo isn't kept (performance of contract).",
             "A record that each voter voted in each category and the count per nominee: to prevent double voting and tally the result (performance of contract). We don't store who each person voted for alongside their identity.",
             "IP address of wrong password attempts, for up to 2 days: to stop anyone guessing an election's password (legitimate interest, security).",
             "Subscribed plan, reported by RevenueCat, Google Play or the App Store: to unlock paid features (performance of contract).",
@@ -1154,7 +1155,7 @@
         {
           "h": "Who else processes data",
           "p": [
-            "We use processors acting on our behalf: Supabase (database, sign-in and files, São Paulo region), Google Cloud Run (server, São Paulo), Firebase (Crashlytics and Analytics), RevenueCat, Google Play and the App Store (payments) and Google AdMob (ads on the free plan). Some may process data outside Brazil, with the safeguards of art. 33 of the LGPD."
+            "We use processors acting on our behalf: Supabase (database, sign-in and files, São Paulo region), Google Cloud Run (server, São Paulo), Firebase (Crashlytics and Analytics), Google Cloud Text-to-Speech and Vertex AI (AI voice and reading photos of lists, Premium only), RevenueCat, Google Play and the App Store (payments) and Google AdMob (ads on the free plan). Some may process data outside Brazil, with the safeguards of art. 33 of the LGPD."
           ],
           "items": []
         },
