@@ -1170,7 +1170,7 @@
           "h": "Your rights",
           "p": [
             "You can confirm processing, access, correct, delete and port your data, withdraw consent and complain to Brazil's National Data Protection Authority (art. 18 of the LGPD).",
-            "To delete your account, use Profile → Delete my account in the app: elections, nominees, photos and votes are deleted immediately. For other requests, write to {email}."
+            "To delete your account, use Profile → Delete my account in the app: elections, nominees, photos and votes are deleted immediately. Without the app, ask for deletion by writing to {email} from your account's e-mail; we delete the same data within 15 days. For other requests, write to the same address."
           ],
           "items": []
         },
