@@ -804,7 +804,7 @@
   },
   "nalu": {
     "privacy": {
-      "updated": "20 de novembro de 2026",
+      "updated": "3 de dezembro de 2026",
       "summary": [
         "Os seus registros de menstruação, sintomas, humor, vida sexual e anticoncepcional ficam só no seu celular, criptografados. Não é preciso criar conta.",
         "O {app} não tem servidor para os seus dados: as previsões são calculadas no aparelho, os lembretes são agendados nele e nada do seu ciclo é enviado pela internet.",
@@ -876,7 +876,7 @@
         {
           "h": "Estatísticas de uso e relatórios de erro",
           "p": [
-            "Na configuração inicial, o app pede dois consentimentos separados e opcionais: enviar estatísticas de uso anônimas e enviar relatórios de erro. Você pode mudar essas escolhas a qualquer momento em Ajustes › Privacidade e dados.",
+            "Na configuração inicial, o app pede dois consentimentos separados e opcionais: enviar estatísticas de uso anônimas e enviar relatórios de erro. Você pode mudar essas escolhas a qualquer momento em Ajustes › Privacidade e dados. Esses consentimentos só são oferecidos a pessoas com 16 anos ou mais; para quem é mais novo, os dois ficam desligados.",
             "Relatórios de erro: se você autorizar, quando o app trava ele envia um relatório ao Google Firebase Crashlytics, para que possamos corrigir o problema. O relatório contém o rastro técnico do erro e informações do aparelho, como modelo, versão do sistema e versão do app, além de um identificador aleatório da instalação gerado pelo Firebase. Ele nunca inclui dados do ciclo, sintomas, anotações, nome ou e-mail. A coleta começa desligada e só é ativada com o seu consentimento (art. 7º, I, da LGPD, e art. 6(1)(a) do GDPR); ao revogá-lo, a coleta é desligada e os relatórios ainda não enviados são apagados.",
             "Estatísticas de uso: se você autorizar, o app envia eventos de uso anônimos ao Google Firebase Analytics, para entendermos quais recursos são usados: quais telas principais são abertas (Hoje, Calendário, Estatísticas, Ajustes e algumas telas de ajustes), o fim da configuração inicial, a exportação e a exclusão dos dados e preferências do app, como idioma, tema, bloqueio ligado ou desligado e a quantidade de lembretes ativos. O Firebase também registra o início e a duração das sessões, a versão do app e do sistema, o modelo e o idioma do aparelho e o país e a região aproximados obtidos pelo endereço IP, junto com um identificador aleatório da instalação. Nenhum evento leva dados do ciclo, e nenhum evento é enviado quando você registra uma menstruação ou um dia ou usa as telas do anticoncepcional, para que o horário do evento não revele isso. Os recursos de publicidade ficam desligados: o Analytics não usa o identificador de publicidade e os seus dados não são ligados a anúncios. A coleta começa desligada e só é ativada com o seu consentimento (art. 7º, I, da LGPD, e art. 6(1)(a) do GDPR); ao revogá-lo, a coleta é desligada e o identificador da instalação e os eventos ainda não enviados são apagados."
           ],
@@ -960,7 +960,7 @@
         {
           "h": "Idade mínima",
           "p": [
-            "O {app} é destinado a pessoas com 16 anos ou mais. O ano de nascimento é pedido no início e, abaixo dessa idade, o app não continua. Menores de 18 anos devem usar o app com a autorização de um responsável."
+            "O {app} é destinado a pessoas com 13 anos ou mais. O ano de nascimento é pedido no início e, abaixo dessa idade, o app não continua. Menores de 18 anos devem usar o app com a autorização de um responsável. Para quem tem menos de 16 anos, o app não oferece estatísticas de uso nem relatórios de erro e não envia nada sobre a pessoa para fora do aparelho; os anúncios só são exibidos a pessoas com 18 anos ou mais. Como só o ano de nascimento é conhecido, o app considera que o aniversário daquele ano ainda não chegou."
           ],
           "items": []
         },
@@ -981,7 +981,7 @@
       ]
     },
     "terms": {
-      "updated": "20 de novembro de 2026",
+      "updated": "3 de dezembro de 2026",
       "summary": [
         "O {app} ajuda a acompanhar o ciclo menstrual e a entender o seu corpo. Ele é um app de bem-estar: não faz diagnóstico e não substitui orientação médica.",
         "As previsões são estimativas e não servem como método contraceptivo.",
@@ -1023,7 +1023,7 @@
         {
           "h": "Idade mínima",
           "p": [
-            "Você precisa ter pelo menos 16 anos para usar o {app}. Menores de 18 anos devem usá-lo com a autorização de um responsável."
+            "Você precisa ter pelo menos 13 anos para usar o {app}. Menores de 18 anos devem usá-lo com a autorização de um responsável."
           ],
           "items": []
         },
