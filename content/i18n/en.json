@@ -562,7 +562,7 @@
       ],
       "lead": "Best of the Year, your way. Set up the categories, add photos of the nominees, drop the link in the group chat and reveal the winners with a drum roll.",
       "about": [
-        "Votu turns the year-end \"Best of the Year\" game into an app. The host creates an election, adds the nominees with photos and the categories (\"Always late\", \"Loudest laugh\") and shares a link. Voters open the link in the app or in a browser, type a name and pick one nominee per category, with a sound and a buzz for every vote.",
+        "Votu turns the year-end \"Best of the Year\" game into an app. The host creates an election, adds the nominees with photos and the categories (\"Always late\", \"Loudest laugh\") and shares a link. Voters open the link in the app or in a browser, type a name and vote like a game: each category is announced out loud, they pick, and at the end they check everything and confirm, with confetti and applause.",
         "Nobody, not even the host, can see who anyone voted for. When voting ends, the host presents the results full screen, category by category, with suspense, sound and confetti."
       ],
       "audience": [
@@ -581,16 +581,16 @@
           "text": "Share on WhatsApp, as a link or a QR code. Voters don't need an account: a name is enough. Add a password or sign-in when you want more control."
         },
         {
-          "title": "Anonymous, one vote each",
-          "text": "One vote per person in each category, and nobody sees who anyone voted for. The host only sees who has voted."
+          "title": "Anonymous, one ballot each",
+          "text": "One ballot per person, with one or more picks per category, and nobody sees who anyone voted for. The host only sees who has voted."
         },
         {
           "title": "Awards ceremony",
           "text": "Full-screen results, one slide per category, with a drum roll, a suspense pause, the winner and confetti."
         },
         {
-          "title": "Ballot-box sound",
-          "text": "Every confirmed vote plays a sound and buzzes the phone. Premium adds sound packs and a voice that reads the categories and announces the winners."
+          "title": "Voting like a game",
+          "text": "Each category comes in with an animation and is read out loud. Pick, review your vote and confirm with confetti, applause and a buzz. Premium adds sound packs and an AI voice that announces the winners."
         },
         {
           "title": "Protected photos",
@@ -605,16 +605,17 @@
         "Results and the awards ceremony",
         "A few ads on the home and settings screens, never while voting"
       ],
-      "paid_price": "Plus from R$ 4.90/month · Premium from R$ 12.90/month",
+      "paid_price": "Premium from R$ 12.90/month",
       "paid_items": [
-        "Plus: no ads",
-        "Premium: no limits, sound packs, nominee list import and a voice that announces the winners",
-        "Event pass (R$ 14.90): Premium features for a single election",
-        "Yearly plans at a discount: Plus R$ 14.90/year, Premium R$ 39.90/year"
+        "No ads and no limits on nominees, categories and elections",
+        "Sound packs and an AI voice that reads the categories and announces the winners",
+        "Import the list of nominees and categories",
+        "Yearly plan at a discount: R$ 39.90/year",
+        "Event pass (R$ 14.90): Premium features for a single election, no subscription"
       ],
-      "screenshots": [],
-      "source_note": "Votu is in the final stage of development. The features and prices described may change before launch.",
-      "faq_free_a": "Yes. Creating elections, voting and seeing the results are free. Votu Plus removes the ads and Votu Premium unlocks unlimited elections, sounds, nominee import and the voice that announces the winners. There is also a pass for a single election. Voters never pay.",
+      "screenshots": ["The ceremony reveals the winner of each category", "Pick a nominee in each category", "Vote recorded, with confetti and applause", "Send the link or QR code to the family", "The results of every category"],
+      "source_note": "Votu is coming soon to Google Play and the App Store. The features and prices described may change before launch.",
+      "faq_free_a": "Yes. Creating elections, voting and seeing the results are free. Votu Premium removes the ads and unlocks unlimited elections, sounds, nominee import and the voice that announces the winners. There is also a pass for a single election. Voters never pay.",
       "faq_devices_a": "Votu will launch on Android, on Google Play, and on iPhone, on the App Store. To vote, just open the link in a phone or computer browser, with nothing to install.",
       "privacy_summary": "Voters don't need an account and nobody sees who anyone voted for. Photos are kept in private storage, only shown to people with the link, and can be deleted at any time along with the account."
     }
