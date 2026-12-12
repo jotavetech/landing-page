@@ -562,7 +562,7 @@
       ],
       "lead": "Os Melhores do Ano, do seu jeito. Monte as categorias, coloque as fotos de quem concorre, mande o link no grupo e apresente os vencedores com rufar de tambores.",
       "about": [
-        "O Votu transforma a brincadeira de fim de ano \"Melhores do Ano\" em um app. Quem organiza cria a eleição, adiciona os candidatos com foto e as categorias (\"O mais atrasado\", \"A risada mais alta\") e compartilha um link. Quem vota abre o link no app ou no navegador, digita um nome e escolhe um candidato por categoria, com som e vibração a cada voto.",
+        "O Votu transforma a brincadeira de fim de ano \"Melhores do Ano\" em um app. Quem organiza cria a eleição, adiciona os candidatos com foto e as categorias (\"O mais atrasado\", \"A risada mais alta\") e compartilha um link. Quem vota abre o link no app ou no navegador, digita um nome e vota como num jogo: cada categoria é anunciada em voz alta, a pessoa escolhe e, no fim, confere tudo e confirma, com confete e aplausos.",
         "Ninguém, nem quem organizou, vê em quem cada pessoa votou. Quando a votação termina, quem organiza apresenta os resultados em tela cheia, categoria por categoria, com suspense, som e confete."
       ],
       "audience": [
@@ -582,15 +582,15 @@
         },
         {
           "title": "Voto anônimo e único",
-          "text": "Um voto por pessoa em cada categoria, e ninguém vê em quem cada pessoa votou. Quem organiza acompanha só quem já votou."
+          "text": "Uma cédula por pessoa, com uma ou mais escolhas por categoria, e ninguém vê em quem cada pessoa votou. Quem organiza acompanha só quem já votou."
         },
         {
           "title": "Cerimônia de premiação",
           "text": "Resultados em tela cheia, um slide por categoria, com rufar de tambores, pausa de suspense, o vencedor e confete."
         },
         {
-          "title": "Som de urna",
-          "text": "Cada voto confirmado toca um som e vibra o celular. No Premium, pacotes de sons e uma voz que lê as categorias e anuncia os vencedores."
+          "title": "Votar como um jogo",
+          "text": "Cada categoria aparece com animação e é lida em voz alta. Escolha, revise o voto e confirme com confete, aplausos e vibração. No Premium, pacotes de sons e uma voz de IA que anuncia os vencedores."
         },
         {
           "title": "Fotos protegidas",
@@ -605,16 +605,17 @@
         "Resultados e cerimônia de premiação",
         "Alguns anúncios na tela inicial e nos ajustes, nunca durante a votação"
       ],
-      "paid_price": "Plus a partir de R$ 4,90/mês · Premium a partir de R$ 12,90/mês",
+      "paid_price": "Premium a partir de R$ 12,90/mês",
       "paid_items": [
-        "Plus: sem anúncios",
-        "Premium: sem limites, pacotes de sons, importação da lista de candidatos e voz que anuncia os vencedores",
-        "Passe de evento (R$ 14,90): recursos Premium em uma única eleição",
-        "Planos anuais com desconto: Plus R$ 14,90/ano, Premium R$ 39,90/ano"
+        "Sem anúncios e sem limites de candidatos, categorias e eleições",
+        "Pacotes de sons e voz de IA que lê as categorias e anuncia os vencedores",
+        "Importação da lista de candidatos e categorias",
+        "Plano anual com desconto: R$ 39,90/ano",
+        "Passe de evento (R$ 14,90): recursos Premium em uma única eleição, sem assinatura"
       ],
-      "screenshots": [],
-      "source_note": "O Votu está em fase final de desenvolvimento. Os recursos e preços descritos podem mudar até o lançamento.",
-      "faq_free_a": "Sim. Criar eleições, votar e ver os resultados é grátis. O Votu Plus remove os anúncios e o Votu Premium libera eleições sem limites, sons, importação de candidatos e a voz que anuncia os vencedores. Também há um passe para uma única eleição. Quem vota nunca paga.",
+      "screenshots": ["A cerimônia revela o vencedor de cada categoria", "Escolha o candidato de cada categoria", "Voto registrado, com confete e aplausos", "Mande o link ou o QR code para a família", "Os resultados de todas as categorias"],
+      "source_note": "O Votu chega em breve à Google Play e à App Store. Os recursos e preços descritos podem mudar até o lançamento.",
+      "faq_free_a": "Sim. Criar eleições, votar e ver os resultados é grátis. O Votu Premium remove os anúncios e libera eleições sem limites, sons, importação de candidatos e a voz que anuncia os vencedores. Também há um passe para uma única eleição. Quem vota nunca paga.",
       "faq_devices_a": "O Votu será lançado para Android, na Google Play, e para iPhone, na App Store. Para votar, basta abrir o link no navegador do celular ou do computador, sem instalar nada.",
       "privacy_summary": "Quem vota não precisa de conta e ninguém vê em quem cada pessoa votou. As fotos ficam em armazenamento privado, só aparecem para quem tem o link e podem ser apagadas a qualquer momento junto com a conta."
     }
