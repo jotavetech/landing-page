@@ -1129,7 +1129,7 @@
             "E-mail e identificador da conta e, se vierem do Google ou da Apple, o nome, de quem cria eleições: para entrar e proteger a conta (execução de contrato, art. 7º, V).",
             "Nome da eleição, categorias, nomes e fotos dos candidatos e capa, enviados por quem cria a eleição: para montar e mostrar a eleição (execução de contrato; quem cria declara ter permissão para usar as fotos de terceiros).",
             "Nome de convidado de quem vota: para mostrar a quem organizou quem já votou (legítimo interesse, art. 7º, IX).",
-        "No Premium, os títulos das categorias e os nomes dos vencedores vão ao Google Cloud para gerar a voz com IA, e a foto de uma lista que você importar vai ao Google para ler os nomes; a foto não é guardada (execução de contrato).",
+            "No Premium, os títulos das categorias e os nomes dos vencedores vão ao Google Cloud para gerar a voz com IA, e a foto de uma lista que você importar vai ao Google para ler os nomes; a foto não é guardada (execução de contrato).",
             "Registro de que cada votante votou em cada categoria e a contagem por candidato: para impedir voto duplo e apurar o resultado (execução de contrato). Não guardamos em quem cada pessoa votou junto com a sua identidade.",
             "Endereço IP de tentativas de senha erradas, por até 2 dias: para impedir que alguém adivinhe a senha de uma eleição (legítimo interesse, segurança).",
             "Plano assinado, informado pela RevenueCat, Google Play ou App Store: para liberar os recursos pagos (execução de contrato).",
@@ -1252,6 +1252,267 @@
           "h": "Contato e foro",
           "p": [
             "Fale com a gente em {email}. Fica eleito o foro do domicílio do consumidor."
+          ],
+          "items": []
+        }
+      ]
+    }
+  },
+  "sereno": {
+    "privacy": {
+      "updated": "13 de dezembro de 2026",
+      "summary": [
+        "O {app} não coleta dados pessoais e não tem conta.",
+        "O {app} não usa a internet: nada sai do seu celular.",
+        "Sem anúncios, sem estatísticas de uso, sem relatórios de erro, sem rastreamento.",
+        "Dúvidas: {email}."
+      ],
+      "sections": [
+        {
+          "h": "Quem somos",
+          "p": [
+            "O {app} é um app de sons para dormir desenvolvido e publicado por {company} ({brand}), CNPJ {cnpj}, com sede em {address}, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018, LGPD)."
+          ],
+          "items": []
+        },
+        {
+          "h": "Dados que o app usa",
+          "p": [
+            "O {app} funciona inteiro no seu celular. Ele usa:"
+          ],
+          "items": [
+            "Suas misturas, misturas salvas e configurações, guardadas só no seu celular, no armazenamento privado do app. Nós nunca as recebemos."
+          ]
+        },
+        {
+          "h": "O que nunca fazemos",
+          "p": [
+            "Não coletamos, recebemos, vendemos nem compartilhamos dados pessoais. O {app} não tem anúncios, estatísticas de uso, relatórios de erro nem rastreamento, e não faz conexões de rede."
+          ],
+          "items": []
+        },
+        {
+          "h": "Permissões",
+          "p": [
+            "Android: notificações (opcional, para mostrar a notificação de reprodução com o botão Parar) e a permissão de tocar em segundo plano. iPhone: nenhuma."
+          ],
+          "items": []
+        },
+        {
+          "h": "Terceiros",
+          "p": [
+            "Nenhum terceiro recebe dados do {app}. A Google Play e a App Store tratam o download segundo as políticas delas."
+          ],
+          "items": []
+        },
+        {
+          "h": "Apagar seus dados",
+          "p": [
+            "Desinstalar o {app} apaga tudo o que ele guardou no seu celular."
+          ],
+          "items": []
+        },
+        {
+          "h": "Crianças",
+          "p": [
+            "O {app} não coleta dados de ninguém, incluindo crianças."
+          ],
+          "items": []
+        },
+        {
+          "h": "Seus direitos e contato",
+          "p": [
+            "Você tem os direitos do art. 18 da LGPD. Como não guardamos dados seus, não há nada a acessar ou apagar do nosso lado. Dúvidas: {email}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Mudanças nesta política",
+          "p": [
+            "Quando esta política mudar, atualizaremos a data no topo da página."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "terms": {
+      "updated": "13 de dezembro de 2026",
+      "summary": [
+        "O {app} é gratuito, sem anúncios e sem conta.",
+        "Use como ele é, com bom senso. Ele não trata distúrbios do sono.",
+        "Dúvidas: {email}."
+      ],
+      "sections": [
+        {
+          "h": "O serviço",
+          "p": [
+            "O {app} é um app gratuito de sons para dormir da {company} ({brand}), CNPJ {cnpj}. Ao usá-lo, você aceita estes termos."
+          ],
+          "items": []
+        },
+        {
+          "h": "Uso",
+          "p": [
+            "Você pode usar o {app} para fins pessoais. Não copie, modifique, revenda nem faça engenharia reversa do app, salvo quando a lei permitir."
+          ],
+          "items": []
+        },
+        {
+          "h": "Limites",
+          "p": [
+            "O {app} é oferecido como está. O {app} não é um dispositivo médico e não diagnostica nem trata distúrbios do sono; se tiver dificuldade para dormir, procure um profissional de saúde. Mantenha o volume confortável, principalmente com fones e perto de bebês."
+          ],
+          "items": []
+        },
+        {
+          "h": "Responsabilidade",
+          "p": [
+            "Na medida permitida pela lei, a {company} não responde por danos indiretos do uso ou da impossibilidade de uso do {app}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Mudanças",
+          "p": [
+            "Podemos atualizar o {app} e estes termos. A data no topo mostra a versão mais recente."
+          ],
+          "items": []
+        },
+        {
+          "h": "Lei e contato",
+          "p": [
+            "Estes termos seguem a lei brasileira. Dúvidas: {email}."
+          ],
+          "items": []
+        }
+      ]
+    }
+  },
+  "norte": {
+    "privacy": {
+      "updated": "13 de dezembro de 2026",
+      "summary": [
+        "O {app} não coleta dados pessoais e não tem conta.",
+        "A localização só é usada no seu celular, com o app aberto, e nunca é enviada.",
+        "Sem anúncios, sem estatísticas de uso, sem relatórios de erro, sem rastreamento.",
+        "Dúvidas: {email}."
+      ],
+      "sections": [
+        {
+          "h": "Quem somos",
+          "p": [
+            "O {app} é um app de bússola e nível de bolha desenvolvido e publicado por {company} ({brand}), CNPJ {cnpj}, com sede em {address}, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018, LGPD)."
+          ],
+          "items": []
+        },
+        {
+          "h": "Dados que o app usa",
+          "p": [
+            "O {app} funciona inteiro no seu celular. Ele usa:"
+          ],
+          "items": [
+            "Sua localização, só se você permitir e só com o app aberto, para calcular o norte verdadeiro e mostrar suas coordenadas e altitude. Ela é processada no seu celular e nunca é enviada nem guardada por nós.",
+            "As configurações do app, guardadas só no seu celular."
+          ]
+        },
+        {
+          "h": "O que nunca fazemos",
+          "p": [
+            "Não coletamos, recebemos, vendemos nem compartilhamos dados pessoais. O {app} não tem anúncios, estatísticas de uso, relatórios de erro nem rastreamento, e não faz conexões de rede."
+          ],
+          "items": []
+        },
+        {
+          "h": "Permissões",
+          "p": [
+            "Localização durante o uso (opcional). Sem ela, a bússola mostra o norte magnético e o nível funciona normalmente."
+          ],
+          "items": []
+        },
+        {
+          "h": "Terceiros",
+          "p": [
+            "Nenhum terceiro recebe dados do {app}. A Google Play e a App Store tratam o download segundo as políticas delas."
+          ],
+          "items": []
+        },
+        {
+          "h": "Apagar seus dados",
+          "p": [
+            "Desinstalar o {app} apaga tudo o que ele guardou no seu celular."
+          ],
+          "items": []
+        },
+        {
+          "h": "Crianças",
+          "p": [
+            "O {app} não coleta dados de ninguém, incluindo crianças."
+          ],
+          "items": []
+        },
+        {
+          "h": "Seus direitos e contato",
+          "p": [
+            "Você tem os direitos do art. 18 da LGPD. Como não guardamos dados seus, não há nada a acessar ou apagar do nosso lado. Dúvidas: {email}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Mudanças nesta política",
+          "p": [
+            "Quando esta política mudar, atualizaremos a data no topo da página."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "terms": {
+      "updated": "13 de dezembro de 2026",
+      "summary": [
+        "O {app} é gratuito, sem anúncios e sem conta.",
+        "Use como ele é, com bom senso. Não dependa só dele quando a segurança estiver em jogo, como em trilhas.",
+        "Dúvidas: {email}."
+      ],
+      "sections": [
+        {
+          "h": "O serviço",
+          "p": [
+            "O {app} é um app gratuito de bússola e nível de bolha da {company} ({brand}), CNPJ {cnpj}. Ao usá-lo, você aceita estes termos."
+          ],
+          "items": []
+        },
+        {
+          "h": "Uso",
+          "p": [
+            "Você pode usar o {app} para fins pessoais. Não copie, modifique, revenda nem faça engenharia reversa do app, salvo quando a lei permitir."
+          ],
+          "items": []
+        },
+        {
+          "h": "Limites",
+          "p": [
+            "O {app} é oferecido como está. As leituras da bússola dependem dos sensores do celular e de interferências magnéticas, e os dados de GPS, do sinal: leve sempre um meio de navegação independente quando a segurança importar."
+          ],
+          "items": []
+        },
+        {
+          "h": "Responsabilidade",
+          "p": [
+            "Na medida permitida pela lei, a {company} não responde por danos indiretos do uso ou da impossibilidade de uso do {app}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Mudanças",
+          "p": [
+            "Podemos atualizar o {app} e estes termos. A data no topo mostra a versão mais recente."
+          ],
+          "items": []
+        },
+        {
+          "h": "Lei e contato",
+          "p": [
+            "Estes termos seguem a lei brasileira. Dúvidas: {email}."
           ],
           "items": []
         }

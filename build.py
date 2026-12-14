@@ -34,7 +34,7 @@ OUT = os.path.join(ROOT, "_site")
 
 LANGS = ["pt-br", "en"]
 DEFAULT_LANG = "pt-br"
-APP_KEYS = ["spokn", "balanca-diaria", "gro", "nalu", "votu"]
+APP_KEYS = ["spokn", "balanca-diaria", "gro", "nalu", "votu", "sereno", "norte"]
 
 # Chave da página -> caminho em cada idioma (sempre terminando em "/").
 ROUTES = {
@@ -45,6 +45,8 @@ ROUTES = {
     "spokn":          {"pt-br": "produtos/spokn/",           "en": "products/spokn/"},
     "nalu":           {"pt-br": "produtos/nalu/",            "en": "products/nalu/"},
     "votu":           {"pt-br": "produtos/votu/",            "en": "products/votu/"},
+    "sereno":         {"pt-br": "produtos/sereno/",          "en": "products/sereno/"},
+    "norte":          {"pt-br": "produtos/norte/",           "en": "products/norte/"},
     "solutions":      {"pt-br": "solucoes/",                 "en": "solutions/"},
     "about":          {"pt-br": "sobre/",                    "en": "about/"},
     "faq":            {"pt-br": "perguntas-frequentes/",     "en": "faq/"},
@@ -70,6 +72,8 @@ TEMPLATES = {
     "spokn": "pages/product.html",
     "nalu": "pages/product.html",
     "votu": "pages/product.html",
+    "sereno": "pages/product.html",
+    "norte": "pages/product.html",
     "solutions": "pages/solutions.html",
     "about": "pages/about.html",
     "faq": "pages/faq.html",
