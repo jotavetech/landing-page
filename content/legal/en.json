@@ -1129,7 +1129,7 @@
             "E-mail and account identifier and, when they come from Google or Apple, the name of hosts: to sign in and protect the account (performance of contract, art. 7, V).",
             "Election name, categories, nominee names and photos and cover, sent by the host: to build and show the election (performance of contract; the host confirms permission to use other people's photos).",
             "Voters' guest names: to show the host who has voted (legitimate interest, art. 7, IX).",
-        "On Premium, category titles and winners' names go to Google Cloud to make the AI voice, and a photo of a list you import goes to Google to read the names; the photo isn't kept (performance of contract).",
+            "On Premium, category titles and winners' names go to Google Cloud to make the AI voice, and a photo of a list you import goes to Google to read the names; the photo isn't kept (performance of contract).",
             "A record that each voter voted in each category and the count per nominee: to prevent double voting and tally the result (performance of contract). We don't store who each person voted for alongside their identity.",
             "IP address of wrong password attempts, for up to 2 days: to stop anyone guessing an election's password (legitimate interest, security).",
             "Subscribed plan, reported by RevenueCat, Google Play or the App Store: to unlock paid features (performance of contract).",
@@ -1252,6 +1252,267 @@
           "h": "Contact and jurisdiction",
           "p": [
             "Write to us at {email}. The courts of the consumer's domicile have jurisdiction."
+          ],
+          "items": []
+        }
+      ]
+    }
+  },
+  "sereno": {
+    "privacy": {
+      "updated": "December 13, 2026",
+      "summary": [
+        "{app} collects no personal data and has no account.",
+        "{app} doesn't use the internet: nothing leaves your phone.",
+        "No ads, no analytics, no crash reporting, no tracking.",
+        "Questions: {email}."
+      ],
+      "sections": [
+        {
+          "h": "Who we are",
+          "p": [
+            "{app} is a sleep sounds app developed and published by {company} ({brand}), CNPJ {cnpj}, based at {address}, under Brazil's General Data Protection Law (Law No. 13,709/2018, LGPD)."
+          ],
+          "items": []
+        },
+        {
+          "h": "Data the app uses",
+          "p": [
+            "{app} works entirely on your phone. It uses:"
+          ],
+          "items": [
+            "Your mixes, saved mixes and settings, stored only on your phone, in the app's private storage. We never receive them."
+          ]
+        },
+        {
+          "h": "What we never do",
+          "p": [
+            "We don't collect, receive, sell or share any personal data. {app} has no ads, no analytics, no crash reporting and no tracking, and makes no network connections."
+          ],
+          "items": []
+        },
+        {
+          "h": "Permissions",
+          "p": [
+            "Android: notifications (optional, to show the playback notification with a Stop button) and the background playback permission. iPhone: none."
+          ],
+          "items": []
+        },
+        {
+          "h": "Third parties",
+          "p": [
+            "No third party receives data from {app}. Google Play and the App Store process the download under their own policies."
+          ],
+          "items": []
+        },
+        {
+          "h": "Deleting your data",
+          "p": [
+            "Uninstalling {app} deletes everything it stored on your phone."
+          ],
+          "items": []
+        },
+        {
+          "h": "Children",
+          "p": [
+            "{app} collects no data from anyone, including children."
+          ],
+          "items": []
+        },
+        {
+          "h": "Your rights and contact",
+          "p": [
+            "You have the rights of art. 18 of the LGPD. As we hold no data about you, there is nothing to access or delete on our side. Questions: {email}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Changes to this policy",
+          "p": [
+            "When this policy changes, we will update the date at the top of the page."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "terms": {
+      "updated": "December 13, 2026",
+      "summary": [
+        "{app} is free, with no ads and no account.",
+        "Use it as it is, at your own judgement. It doesn't treat sleep disorders.",
+        "Questions: {email}."
+      ],
+      "sections": [
+        {
+          "h": "The service",
+          "p": [
+            "{app} is a free sleep sounds app by {company} ({brand}), CNPJ {cnpj}. Using it means you accept these terms."
+          ],
+          "items": []
+        },
+        {
+          "h": "Use",
+          "p": [
+            "You may use {app} for personal purposes. Don't copy, modify, resell or reverse engineer the app, except where the law allows."
+          ],
+          "items": []
+        },
+        {
+          "h": "Limits",
+          "p": [
+            "{app} is offered as it is. {app} is not a medical device and doesn't diagnose or treat sleep disorders; if you have trouble sleeping, see a health professional. Keep the volume at a comfortable level, especially with headphones and around babies."
+          ],
+          "items": []
+        },
+        {
+          "h": "Liability",
+          "p": [
+            "To the extent the law allows, {company} is not liable for indirect damages from using or not being able to use {app}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Changes",
+          "p": [
+            "We may update {app} and these terms. The date at the top shows the latest version."
+          ],
+          "items": []
+        },
+        {
+          "h": "Law and contact",
+          "p": [
+            "These terms are governed by Brazilian law. Questions: {email}."
+          ],
+          "items": []
+        }
+      ]
+    }
+  },
+  "norte": {
+    "privacy": {
+      "updated": "December 13, 2026",
+      "summary": [
+        "{app} collects no personal data and has no account.",
+        "Location is used only on your phone, while the app is open, and is never sent anywhere.",
+        "No ads, no analytics, no crash reporting, no tracking.",
+        "Questions: {email}."
+      ],
+      "sections": [
+        {
+          "h": "Who we are",
+          "p": [
+            "{app} is a compass and bubble level app developed and published by {company} ({brand}), CNPJ {cnpj}, based at {address}, under Brazil's General Data Protection Law (Law No. 13,709/2018, LGPD)."
+          ],
+          "items": []
+        },
+        {
+          "h": "Data the app uses",
+          "p": [
+            "{app} works entirely on your phone. It uses:"
+          ],
+          "items": [
+            "Your location, only if you allow it and only while the app is open, to work out true north and show your coordinates and altitude. It is processed on your phone and never sent or stored by us.",
+            "The app's settings, stored only on your phone."
+          ]
+        },
+        {
+          "h": "What we never do",
+          "p": [
+            "We don't collect, receive, sell or share any personal data. {app} has no ads, no analytics, no crash reporting and no tracking, and makes no network connections."
+          ],
+          "items": []
+        },
+        {
+          "h": "Permissions",
+          "p": [
+            "Location while in use (optional). Without it, the compass shows magnetic north and the level works normally."
+          ],
+          "items": []
+        },
+        {
+          "h": "Third parties",
+          "p": [
+            "No third party receives data from {app}. Google Play and the App Store process the download under their own policies."
+          ],
+          "items": []
+        },
+        {
+          "h": "Deleting your data",
+          "p": [
+            "Uninstalling {app} deletes everything it stored on your phone."
+          ],
+          "items": []
+        },
+        {
+          "h": "Children",
+          "p": [
+            "{app} collects no data from anyone, including children."
+          ],
+          "items": []
+        },
+        {
+          "h": "Your rights and contact",
+          "p": [
+            "You have the rights of art. 18 of the LGPD. As we hold no data about you, there is nothing to access or delete on our side. Questions: {email}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Changes to this policy",
+          "p": [
+            "When this policy changes, we will update the date at the top of the page."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "terms": {
+      "updated": "December 13, 2026",
+      "summary": [
+        "{app} is free, with no ads and no account.",
+        "Use it as it is, at your own judgement. Don't rely on it alone where safety is at stake, such as navigation in the wild.",
+        "Questions: {email}."
+      ],
+      "sections": [
+        {
+          "h": "The service",
+          "p": [
+            "{app} is a free compass and bubble level app by {company} ({brand}), CNPJ {cnpj}. Using it means you accept these terms."
+          ],
+          "items": []
+        },
+        {
+          "h": "Use",
+          "p": [
+            "You may use {app} for personal purposes. Don't copy, modify, resell or reverse engineer the app, except where the law allows."
+          ],
+          "items": []
+        },
+        {
+          "h": "Limits",
+          "p": [
+            "{app} is offered as it is. Compass readings depend on your phone's sensors and on magnetic interference, and GPS data on the signal: always carry an independent means of navigation where safety matters."
+          ],
+          "items": []
+        },
+        {
+          "h": "Liability",
+          "p": [
+            "To the extent the law allows, {company} is not liable for indirect damages from using or not being able to use {app}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Changes",
+          "p": [
+            "We may update {app} and these terms. The date at the top shows the latest version."
+          ],
+          "items": []
+        },
+        {
+          "h": "Law and contact",
+          "p": [
+            "These terms are governed by Brazilian law. Questions: {email}."
           ],
           "items": []
         }

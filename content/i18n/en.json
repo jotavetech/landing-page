@@ -1,13 +1,11 @@
 {
   "_comment": "English texts. Text in square brackets, such as [insert CNPJ], is highlighted on the site as a field to fill in. This file must have exactly the same keys as pt-br.json (the build checks it).",
-
   "meta": {
     "html_lang": "en",
     "og_locale": "en_US",
     "lang_name": "English",
     "lang_short": "EN"
   },
-
   "ui": {
     "skip": "Skip to content",
     "home_label": "Jotave Tech, home page",
@@ -38,7 +36,6 @@
     "learn_more": "Discover {name}",
     "new_tab": "(opens in a new tab)"
   },
-
   "placeholders": {
     "legal_name": "[insert legal company name]",
     "cnpj": "[insert CNPJ]",
@@ -49,7 +46,6 @@
     "address_contact": "[insert address, if applicable]",
     "business_hours": "[insert business hours, if any]"
   },
-
   "footer": {
     "heading": "Footer",
     "tagline": "Our own apps and solutions to bring ideas and processes to mobile.",
@@ -65,12 +61,10 @@
     "rights": "All rights reserved.",
     "cnpj": "CNPJ"
   },
-
   "editorial": {
     "approval": "Pending approval:",
     "fill": "To be completed:"
   },
-
   "pages": {
     "home": {
       "title": "Jotave Tech · Mobile solutions and apps",
@@ -96,10 +90,9 @@
       "cta_h2": "Have an idea or a process to bring to mobile?",
       "cta_p": "Tell us what you need. We work with all kinds of people and organizations, from individuals to companies, without focusing on a single industry."
     },
-
     "products": {
       "title": "Products · Jotave Tech",
-      "description": "Meet the Jotave Tech apps: Spokn, Balança Diária, GRO, Nalu and Votu, in free and paid versions.",
+      "description": "Meet the Jotave Tech apps: Spokn, Balança Diária, GRO, Nalu, Votu, Sereno and Norte, in free and paid versions.",
       "crumb": "Products",
       "h1": "Our products",
       "lead": "Apps built and maintained by Jotave Tech, available for download on Google Play and the App Store, in free and paid versions.",
@@ -107,7 +100,6 @@
       "cta_h2": "Want to know more about a product?",
       "cta_p": "Talk to the team about features, versions or how to use the apps."
     },
-
     "product": {
       "title": "{name} · App · Jotave Tech",
       "description": "Discover {name}, a Jotave Tech app: what it does, features, versions and download.",
@@ -137,7 +129,6 @@
       "legal_privacy_p": "What data the app uses, who it's shared with and how to exercise your rights.",
       "legal_terms_p": "The rules for using the app, its free and paid versions and subscriptions."
     },
-
     "app_legal": {
       "privacy_title": "{name} Privacy Policy · Jotave Tech",
       "privacy_description": "How the {name} app, by Jotave Tech, handles your data.",
@@ -155,7 +146,6 @@
       "see_terms": "Read the {name} Terms of Use",
       "back": "Back to the {name} page"
     },
-
     "solutions": {
       "title": "Solutions and possibilities · Jotave Tech",
       "description": "See examples of ideas, routines and processes that can be organized in mobile apps with Jotave Tech.",
@@ -165,30 +155,74 @@
       "examples_h2": "What can be organized on mobile?",
       "examples_p": "These are examples of needs that can inspire a solution. Each idea needs to be assessed according to its goal and its features.",
       "examples": [
-        { "icon": 1, "title": "Routines and habits", "text": "Organize recurring activities and keep track of what has been done." },
-        { "icon": 5, "title": "Goals and progress", "text": "Record progress and check how you have evolved over time." },
-        { "icon": 2, "title": "Records and history", "text": "Write down important information and find your records when you need them." },
-        { "icon": 3, "title": "Checklists and inspections", "text": "Organize the steps of a task, inspection or check and track how it is carried out." },
-        { "icon": 4, "title": "Forms and data collection", "text": "Gather information and answers on your phone, during an activity or a customer visit." },
-        { "icon": 6, "title": "Sales orders", "text": "Record orders, organize customer and product data and track the progress of each sale." },
-        { "icon": 5, "title": "Quotes and sales opportunities", "text": "Organize contacts, proposals and the next steps of a negotiation." },
-        { "icon": 2, "title": "Inventory and stock movements", "text": "Record products coming in and going out and check stock information during operations." },
-        { "icon": 3, "title": "Teams, services and approvals", "text": "Organize field activities, requests and approval steps in a single flow." }
+        {
+          "icon": 1,
+          "title": "Routines and habits",
+          "text": "Organize recurring activities and keep track of what has been done."
+        },
+        {
+          "icon": 5,
+          "title": "Goals and progress",
+          "text": "Record progress and check how you have evolved over time."
+        },
+        {
+          "icon": 2,
+          "title": "Records and history",
+          "text": "Write down important information and find your records when you need them."
+        },
+        {
+          "icon": 3,
+          "title": "Checklists and inspections",
+          "text": "Organize the steps of a task, inspection or check and track how it is carried out."
+        },
+        {
+          "icon": 4,
+          "title": "Forms and data collection",
+          "text": "Gather information and answers on your phone, during an activity or a customer visit."
+        },
+        {
+          "icon": 6,
+          "title": "Sales orders",
+          "text": "Record orders, organize customer and product data and track the progress of each sale."
+        },
+        {
+          "icon": 5,
+          "title": "Quotes and sales opportunities",
+          "text": "Organize contacts, proposals and the next steps of a negotiation."
+        },
+        {
+          "icon": 2,
+          "title": "Inventory and stock movements",
+          "text": "Record products coming in and going out and check stock information during operations."
+        },
+        {
+          "icon": 3,
+          "title": "Teams, services and approvals",
+          "text": "Organize field activities, requests and approval steps in a single flow."
+        }
       ],
       "audience_eyebrow": "Who it is for",
       "audience_h2": "For different audiences",
       "audience_p": "Jotave Tech does not work with a single industry. The starting point is always your idea or your process, whether you are an individual, a professional or a company.",
       "start_h3": "How to get started",
       "start_steps": [
-        { "title": "Share your idea", "text": "Explain which process or need you would like to bring to mobile and who would use the solution." },
-        { "title": "We understand the context", "text": "We talk about the goal, the people involved and the key features." },
-        { "title": "We define the project", "text": "We agree on scope, timeline and investment to develop your solution." }
+        {
+          "title": "Share your idea",
+          "text": "Explain which process or need you would like to bring to mobile and who would use the solution."
+        },
+        {
+          "title": "We understand the context",
+          "text": "We talk about the goal, the people involved and the key features."
+        },
+        {
+          "title": "We define the project",
+          "text": "We agree on scope, timeline and investment to develop your solution."
+        }
       ],
       "start_cta": "Share my idea",
       "cta_h2": "Your idea can become an app.",
       "cta_p": "Talk to the team and tell us what you need to organize on mobile."
     },
-
     "about": {
       "title": "About · Jotave Tech",
       "description": "Meet Jotave Tech, a technology company dedicated to mobile solutions and its own apps.",
@@ -208,11 +242,26 @@
       "vision": "To be recognized for the quality, clarity and attention to detail of the apps we develop.",
       "values_h3": "Values",
       "values": [
-        { "title": "Precision in every pixel", "text": "We care for the details no one sees, because they are what make an app work well." },
-        { "title": "Product first", "text": "Everything we deliver to clients, we have already built and run for ourselves." },
-        { "title": "Transparency", "text": "Timelines, costs and technical decisions explained clearly, without jargon." },
-        { "title": "Long-term partnership", "text": "Our work doesn’t end at launch: we keep evolving alongside the people who use it." },
-        { "title": "Continuous improvement", "text": "We measure, learn and improve with every release." }
+        {
+          "title": "Precision in every pixel",
+          "text": "We care for the details no one sees, because they are what make an app work well."
+        },
+        {
+          "title": "Product first",
+          "text": "Everything we deliver to clients, we have already built and run for ourselves."
+        },
+        {
+          "title": "Transparency",
+          "text": "Timelines, costs and technical decisions explained clearly, without jargon."
+        },
+        {
+          "title": "Long-term partnership",
+          "text": "Our work doesn’t end at launch: we keep evolving alongside the people who use it."
+        },
+        {
+          "title": "Continuous improvement",
+          "text": "We measure, learn and improve with every release."
+        }
       ],
       "team_eyebrow": "Who we are",
       "team_h2": "Team",
@@ -222,13 +271,22 @@
         "With complementary skills, the two move in the same direction: creating solutions that make sense for the people who will use them."
       ],
       "team_members": [
-        { "name": "João Vitor", "role": "CEO and CTO", "photo": "joao-vitor", "alt": "Photo of João Vitor" },
-        { "name": "Ana Paula", "role": "Product Designer", "photo": "ana-paula", "alt": "Photo of Ana Paula" }
+        {
+          "name": "João Vitor",
+          "role": "CEO and CTO",
+          "photo": "joao-vitor",
+          "alt": "Photo of João Vitor"
+        },
+        {
+          "name": "Ana Paula",
+          "role": "Product Designer",
+          "photo": "ana-paula",
+          "alt": "Photo of Ana Paula"
+        }
       ],
       "cta_h2": "Shall we talk?",
       "cta_p": "Tell us your idea or ask about our apps."
     },
-
     "faq": {
       "title": "FAQ · Jotave Tech",
       "description": "Answers about Jotave Tech apps, free and paid versions, download, usage and how to contact the team.",
@@ -239,31 +297,66 @@
         {
           "title": "Products",
           "items": [
-            { "q": "What are Spokn, Balança Diária, GRO, Nalu and Votu?", "a": "They are Jotave Tech apps. Spokn is a voice journal: you talk about your day and AI transcribes and summarizes it. Balança Diária helps you record your weight every day and set goals to reach your ideal weight. GRO (Occupational Risk Manager) helps occupational safety and health professionals carry out environmental surveys. Nalu tracks the menstrual cycle, with predictions, a daily log and contraceptive reminders, and keeps the data on the phone only. Votu runs Best of the Year votes for families and friend groups, with a link to vote and a ceremony to reveal the winners.", "links": "products" },
-            { "q": "Are the apps available for Android and iPhone?", "a": "Spokn, Balança Diária and GRO are available for Android on Google Play. The iPhone versions are in development and will be available on the App Store soon. Nalu and Votu will launch soon for Android and iPhone." }
+            {
+              "q": "What are Spokn, Balança Diária, GRO, Nalu and Votu?",
+              "a": "They are Jotave Tech apps. Spokn is a voice journal: you talk about your day and AI transcribes and summarizes it. Balança Diária helps you record your weight every day and set goals to reach your ideal weight. GRO (Occupational Risk Manager) helps occupational safety and health professionals carry out environmental surveys. Nalu tracks the menstrual cycle, with predictions, a daily log and contraceptive reminders, and keeps the data on the phone only. Votu runs Best of the Year votes for families and friend groups, with a link to vote and a ceremony to reveal the winners.",
+              "links": "products"
+            },
+            {
+              "q": "Are the apps available for Android and iPhone?",
+              "a": "Spokn, Balança Diária and GRO are available for Android on Google Play. The iPhone versions are in development and will be available on the App Store soon. Nalu and Votu will launch soon for Android and iPhone."
+            }
           ]
         },
         {
           "title": "Free and paid versions",
           "items": [
-            { "q": "What is the difference between the free and paid versions?", "a": "Each app offers free and paid options with different features. Check the app's page on Google Play to see what each version includes." },
-            { "q": "How do I subscribe to or buy the paid version?", "a": "You subscribe or buy directly in the app, using Google Play's payment options." },
-            { "q": "Can I cancel the paid version?", "a": "Yes. If you have a subscription, you can cancel it in your Google Play settings. Access to paid features continues until the end of the period you have already paid for. One-time purchases are not subscriptions and do not need to be cancelled." }
+            {
+              "q": "What is the difference between the free and paid versions?",
+              "a": "Each app offers free and paid options with different features. Check the app's page on Google Play to see what each version includes."
+            },
+            {
+              "q": "How do I subscribe to or buy the paid version?",
+              "a": "You subscribe or buy directly in the app, using Google Play's payment options."
+            },
+            {
+              "q": "Can I cancel the paid version?",
+              "a": "Yes. If you have a subscription, you can cancel it in your Google Play settings. Access to paid features continues until the end of the period you have already paid for. One-time purchases are not subscriptions and do not need to be cancelled."
+            }
           ]
         },
         {
           "title": "Download and use",
           "items": [
-            { "q": "Where can I download the apps?", "a": "On Google Play, using the links below.", "links": "stores" },
-            { "q": "Do I need an internet connection to use the apps?", "a": "Whether you need internet depends on the app and the feature. Check each app's description on Google Play to see which features can be used offline." },
-            { "q": "How do I get help with a problem in an app?", "a": "Through the contact page, choosing the subject “Help with an app”.", "links": "contact" }
+            {
+              "q": "Where can I download the apps?",
+              "a": "On Google Play, using the links below.",
+              "links": "stores"
+            },
+            {
+              "q": "Do I need an internet connection to use the apps?",
+              "a": "Whether you need internet depends on the app and the feature. Check each app's description on Google Play to see which features can be used offline."
+            },
+            {
+              "q": "How do I get help with a problem in an app?",
+              "a": "Through the contact page, choosing the subject “Help with an app”.",
+              "links": "contact"
+            }
           ]
         },
         {
           "title": "Ideas and projects",
           "items": [
-            { "q": "Can I bring an idea or a process from my company to mobile?", "a": "Yes. Jotave Tech helps people and companies in many different fields turn ideas and processes into mobile apps. Tell us what you need to organize and the team will talk with you about the next steps.", "links": "solutions" },
-            { "q": "How do I talk to the team about my idea?", "a": "Through the form on the contact page, choosing the subject “I want to bring an idea to mobile”.", "links": "contact" }
+            {
+              "q": "Can I bring an idea or a process from my company to mobile?",
+              "a": "Yes. Jotave Tech helps people and companies in many different fields turn ideas and processes into mobile apps. Tell us what you need to organize and the team will talk with you about the next steps.",
+              "links": "solutions"
+            },
+            {
+              "q": "How do I talk to the team about my idea?",
+              "a": "Through the form on the contact page, choosing the subject “I want to bring an idea to mobile”.",
+              "links": "contact"
+            }
           ]
         }
       ],
@@ -273,7 +366,6 @@
       "cta_h2": "Didn’t find your question?",
       "cta_p": "Send your question to the team."
     },
-
     "contact": {
       "title": "Contact · Jotave Tech",
       "description": "Talk to the Jotave Tech team: questions about the apps, paid versions, support or an idea to bring to mobile.",
@@ -315,7 +407,6 @@
       "channel_address": "Address",
       "channel_hours": "Business hours"
     },
-
     "privacy": {
       "title": "Privacy Policy · Jotave Tech",
       "description": "Jotave Tech Privacy Policy.",
@@ -324,7 +415,6 @@
       "apps_h2": "App policies",
       "apps_p": "Each Jotave Tech app has its own Privacy Policy:"
     },
-
     "terms": {
       "title": "Terms of Use · Jotave Tech",
       "description": "Terms of Use for the Jotave Tech website.",
@@ -334,12 +424,17 @@
       "apps_p": "Each Jotave Tech app has its own Terms of Use:"
     }
   },
-
   "apps": {
     "gro": {
       "name": "GRO",
       "card": "Occupational risk surveys on your phone, with more than 960 eSocial and NR-15 agents, and a Word (.docx) report ready for your PGR, delivered to your email.",
-      "badges": ["Free download", "Contains ads", "GRO Pro: no ads", "No sign-up", "Store: Google Play"],
+      "badges": [
+        "Free download",
+        "Contains ads",
+        "GRO Pro: no ads",
+        "No sign-up",
+        "Store: Google Play"
+      ],
       "lead": "From the field survey to a finished report: record companies, environments, job roles and risks on your phone and get the risk inventory as a Word (.docx) file in your email.",
       "about": [
         "GRO is the field app for people who carry out occupational risk surveys. You record everything during the visit, in the structure the Brazilian PGR (risk management program) requires (Company › Department › Environment › Job role › Risk), and receive the report in Word (.docx) by email, organized and numbered, ready to review and use in the PGR, LTCAT or PPP.",
@@ -353,12 +448,30 @@
         "In-house safety teams (SESMT) in industry, hospitals, construction and meat processing"
       ],
       "features": [
-        { "title": "Organized the way the PGR requires", "text": "Company › Department › Environment › Job role › Risk. Every piece of information goes in the right place, and the trail at the top shows where you are." },
-        { "title": "More than 960 ready-made agents", "text": "eSocial Table 24 and the NR-15 labor classification are built in. Type part of the name or code (e.g. “ruído” or “02.01”) and pick it." },
-        { "title": "Complete assessment of each risk", "text": "Source, path, intensity, action level, NR-15 and ACGIH limits, PPE/collective protection, exposure mode, methodology and risk level." },
-        { "title": "Environments in a few taps", "text": "Floor, walls, roof, lighting and ventilation from ready-made lists. Enter width and length, and the app calculates the area." },
-        { "title": "Job roles, schedules and reuse", "text": "Record activities, number of workers and the schedule for each weekday. Duplicate whole companies, departments or environments and change only what differs." },
-        { "title": ".docx report in your email", "text": "Pick the company, enter the email and you're done. Because it's a Word file, you can edit it, add your letterhead and attach it to the final document." }
+        {
+          "title": "Organized the way the PGR requires",
+          "text": "Company › Department › Environment › Job role › Risk. Every piece of information goes in the right place, and the trail at the top shows where you are."
+        },
+        {
+          "title": "More than 960 ready-made agents",
+          "text": "eSocial Table 24 and the NR-15 labor classification are built in. Type part of the name or code (e.g. “ruído” or “02.01”) and pick it."
+        },
+        {
+          "title": "Complete assessment of each risk",
+          "text": "Source, path, intensity, action level, NR-15 and ACGIH limits, PPE/collective protection, exposure mode, methodology and risk level."
+        },
+        {
+          "title": "Environments in a few taps",
+          "text": "Floor, walls, roof, lighting and ventilation from ready-made lists. Enter width and length, and the app calculates the area."
+        },
+        {
+          "title": "Job roles, schedules and reuse",
+          "text": "Record activities, number of workers and the schedule for each weekday. Duplicate whole companies, departments or environments and change only what differs."
+        },
+        {
+          "title": ".docx report in your email",
+          "text": "Pick the company, enter the email and you're done. Because it's a Word file, you can edit it, add your letterhead and attach it to the final document."
+        }
       ],
       "versions_note": "GRO is free and shows ads. With the GRO Pro subscription, you use the app with no ads at all.",
       "free_price": "R$ 0",
@@ -410,12 +523,30 @@
         "People who want to bring a progress report to an appointment with a health professional"
       ],
       "features": [
-        { "title": "Logging in a few taps", "text": "The app suggests your last weight; just adjust and save. You can log past dates, add notes and enter more than one weight per day." },
-        { "title": "A trend that filters out swings", "text": "Chart with the day's weight, the trend line and your goal, from 1 week to your whole history. Tap a point to see that day." },
-        { "title": "Goals with progress and milestones", "text": "Goals to lose, gain or maintain weight, with progress percentage, intermediate milestones and a forecast of when you'll get there." },
-        { "title": "BMI and body measurements", "text": "BMI calculated from the trend, with the WHO ranges (it can be hidden), plus waist, hip, chest, arm, thigh and neck measurements." },
-        { "title": "History, statistics and achievements", "text": "History with search in notes, weekly and monthly statistics, day streaks and badges that celebrate consistency." },
-        { "title": "Reminders, widgets and privacy", "text": "Daily reminder, home screen widgets, no-numbers mode, PIN or biometric lock, and CSV and PDF export." }
+        {
+          "title": "Logging in a few taps",
+          "text": "The app suggests your last weight; just adjust and save. You can log past dates, add notes and enter more than one weight per day."
+        },
+        {
+          "title": "A trend that filters out swings",
+          "text": "Chart with the day's weight, the trend line and your goal, from 1 week to your whole history. Tap a point to see that day."
+        },
+        {
+          "title": "Goals with progress and milestones",
+          "text": "Goals to lose, gain or maintain weight, with progress percentage, intermediate milestones and a forecast of when you'll get there."
+        },
+        {
+          "title": "BMI and body measurements",
+          "text": "BMI calculated from the trend, with the WHO ranges (it can be hidden), plus waist, hip, chest, arm, thigh and neck measurements."
+        },
+        {
+          "title": "History, statistics and achievements",
+          "text": "History with search in notes, weekly and monthly statistics, day streaks and badges that celebrate consistency."
+        },
+        {
+          "title": "Reminders, widgets and privacy",
+          "text": "Daily reminder, home screen widgets, no-numbers mode, PIN or biometric lock, and CSV and PDF export."
+        }
       ],
       "versions_note": "The free plan has the essentials to follow your weight, with a discreet ad banner. Premium removes the ads and unlocks the advanced features.",
       "free_price": "R$ 0",
@@ -467,12 +598,30 @@
         "People who want to follow their mood, goals and intentions over time"
       ],
       "features": [
-        { "title": "Talk, and Spokn writes", "text": "Tap the mic and speak naturally. Your words become a journal entry with a title, transcript and summary." },
-        { "title": "Summary and mood for every entry", "text": "Each entry gets an AI-generated summary and a mood tag, such as calm, excited or tired." },
-        { "title": "Goals and gentle reminders", "text": "Spokn spots goals you mention and turns them into goals, with daily, weekly or monthly reminders." },
-        { "title": "See how you really feel", "text": "Insights with your mood over time, day streaks and patterns that repeat across your entries." },
-        { "title": "Your week in a paragraph", "text": "A weekly summary written by AI, with the themes and moods that shaped your days." },
-        { "title": "Private by default", "text": "No account needed, with fingerprint or Face ID lock, search across entries and PDF or text export." }
+        {
+          "title": "Talk, and Spokn writes",
+          "text": "Tap the mic and speak naturally. Your words become a journal entry with a title, transcript and summary."
+        },
+        {
+          "title": "Summary and mood for every entry",
+          "text": "Each entry gets an AI-generated summary and a mood tag, such as calm, excited or tired."
+        },
+        {
+          "title": "Goals and gentle reminders",
+          "text": "Spokn spots goals you mention and turns them into goals, with daily, weekly or monthly reminders."
+        },
+        {
+          "title": "See how you really feel",
+          "text": "Insights with your mood over time, day streaks and patterns that repeat across your entries."
+        },
+        {
+          "title": "Your week in a paragraph",
+          "text": "A weekly summary written by AI, with the themes and moods that shaped your days."
+        },
+        {
+          "title": "Private by default",
+          "text": "No account needed, with fingerprint or Face ID lock, search across entries and PDF or text export."
+        }
       ],
       "versions_note": "",
       "free_price": "R$ 0",
@@ -522,12 +671,30 @@
         "People who won't compromise on the privacy of their intimate data"
       ],
       "features": [
-        { "title": "Predictions for your cycle", "text": "Next period, ovulation and fertile window for the next 6 cycles, calculated on the device from your own history, with a confidence level for each prediction." },
-        { "title": "Calendar and statistics", "text": "Logged and predicted period, fertile window and ovulation, each with its own color and shape, plus the average length of your cycles over time." },
-        { "title": "Log your day in 3 taps", "text": "Flow, symptoms, mood, discharge, libido, intercourse, temperature, ovulation test and notes, saved automatically." },
-        { "title": "Contraceptive on track", "text": "Pill, ring, patch, injection, IUD or implant, with your pack or usage schedule and reminders at the time you choose." },
-        { "title": "Discreet reminders", "text": "Reminders for your next period, fertile window, contraceptive and daily log, with texts that never mention your period on the lock screen." },
-        { "title": "Truly private", "text": "No account and no ads, with data encrypted on your phone, PIN or biometric lock, CSV export and one button to erase everything." }
+        {
+          "title": "Predictions for your cycle",
+          "text": "Next period, ovulation and fertile window for the next 6 cycles, calculated on the device from your own history, with a confidence level for each prediction."
+        },
+        {
+          "title": "Calendar and statistics",
+          "text": "Logged and predicted period, fertile window and ovulation, each with its own color and shape, plus the average length of your cycles over time."
+        },
+        {
+          "title": "Log your day in 3 taps",
+          "text": "Flow, symptoms, mood, discharge, libido, intercourse, temperature, ovulation test and notes, saved automatically."
+        },
+        {
+          "title": "Contraceptive on track",
+          "text": "Pill, ring, patch, injection, IUD or implant, with your pack or usage schedule and reminders at the time you choose."
+        },
+        {
+          "title": "Discreet reminders",
+          "text": "Reminders for your next period, fertile window, contraceptive and daily log, with texts that never mention your period on the lock screen."
+        },
+        {
+          "title": "Truly private",
+          "text": "No account and no ads, with data encrypted on your phone, PIN or biometric lock, CSV export and one button to erase everything."
+        }
       ],
       "versions_note": "Every Nalu feature is free and ad-free. The optional Nalu Premium arrives after launch.",
       "free_price": "R$ 0",
@@ -613,14 +780,155 @@
         "Yearly plan at a discount: R$ 39.90/year",
         "Event pass (R$ 14.90): Premium features for a single election, no subscription"
       ],
-      "screenshots": ["The ceremony reveals the winner of each category", "Pick a nominee in each category", "Vote recorded, with confetti and applause", "Send the link or QR code to the family", "The results of every category"],
+      "screenshots": [
+        "The ceremony reveals the winner of each category",
+        "Pick a nominee in each category",
+        "Vote recorded, with confetti and applause",
+        "Send the link or QR code to the family",
+        "The results of every category"
+      ],
       "source_note": "Votu is coming soon to Google Play and the App Store. The features and prices described may change before launch.",
       "faq_free_a": "Yes. Creating elections, voting and seeing the results are free. Votu Premium removes the ads and unlocks unlimited elections, sounds, nominee import and the voice that announces the winners. There is also a pass for a single election. Voters never pay.",
       "faq_devices_a": "Votu will launch on Android, on Google Play, and on iPhone, on the App Store. To vote, just open the link in a phone or computer browser, with nothing to install.",
       "privacy_summary": "Voters don't need an account and nobody sees who anyone voted for. Photos are kept in private storage, only shown to people with the link, and can be deleted at any time along with the account."
+    },
+    "sereno": {
+      "name": "Sereno",
+      "card": "Sleep sounds you mix yourself, with a sleep timer that fades out. No ads, no account and no data collected.",
+      "badges": [
+        "Coming soon",
+        "Free",
+        "No ads",
+        "No account",
+        "No data collected",
+        "Android and iPhone"
+      ],
+      "lead": "Fall asleep to rain, the sea or a fan. Mix the sounds you like, set the timer and let the sound fade out on its own.",
+      "about": [
+        "Sereno is a sleep sounds app. It has eight sounds (rain, ocean, wind, fireplace, fan, and brown, pink and white noise), each with its own volume, that you mix freely. Start from a ready mix or save your own.",
+        "Every sound is made on the phone itself, so Sereno needs no internet, no account and has no ads. The sleep timer lowers the sound slowly over the last two minutes, so the end doesn't wake you."
+      ],
+      "audience": [
+        "People who sleep better with rain, the sea or a fan on",
+        "Parents calming a baby to sleep",
+        "People with noisy neighbours or a snoring partner",
+        "People who focus better with soft noise while studying or working"
+      ],
+      "features": [
+        {
+          "title": "Eight sounds to mix",
+          "text": "Rain, ocean, wind, fireplace, fan, brown, pink and white noise, each with its own volume."
+        },
+        {
+          "title": "Ready and saved mixes",
+          "text": "Calm rain, Seaside, Cabin in the rain, Fan and Focus to start with, and your own mixes saved with a name."
+        },
+        {
+          "title": "Sleep timer that fades out",
+          "text": "From 15 minutes to 2 hours. The sound fades over the last 2 minutes, then stops, even with the app closed."
+        },
+        {
+          "title": "Plays with the screen off",
+          "text": "Keeps playing in the background and pauses when headphones are unplugged, so it never plays out loud."
+        },
+        {
+          "title": "Seamless loops",
+          "text": "Sounds synthesized on the phone, looping without gaps or clicks. No downloads, a tiny app."
+        },
+        {
+          "title": "Nothing collected",
+          "text": "No ads, no account, no internet and no data collected. Six languages, light and dark theme."
+        }
+      ],
+      "versions_note": "Sereno is free, with every feature and no ads.",
+      "free_price": "Free",
+      "free_items": [
+        "Eight sounds, ready mixes and saved mixes",
+        "Sleep timer with fade-out",
+        "Background playback",
+        "No ads and no account"
+      ],
+      "paid_price": "No paid version",
+      "paid_items": [
+        "Every feature is free",
+        "No in-app purchases",
+        "No ads, ever"
+      ],
+      "screenshots": [],
+      "source_note": "Sereno is on its way to Google Play and the App Store.",
+      "faq_free_a": "Yes. Sereno is free, with every feature, no ads and no in-app purchases.",
+      "faq_devices_a": "Sereno is for Android phones running Android 10 or newer, on Google Play, and for iPhones running iOS 16 or newer, on the App Store. It works in English, Portuguese, Spanish, French, German and Italian.",
+      "privacy_summary": "Sereno collects no data. It has no account, no ads and doesn't use the internet: your mixes and settings stay on your phone."
+    },
+    "norte": {
+      "name": "Norte",
+      "card": "A compass and bubble level with true north, coordinates and altitude. No ads, no account and no data collected.",
+      "badges": [
+        "Coming soon",
+        "Free",
+        "No ads",
+        "No account",
+        "Location stays on your phone",
+        "Android and iPhone"
+      ],
+      "lead": "Find north fast. A precise compass that opens straight away, with true north, your coordinates and a bubble level, and not a single ad.",
+      "about": [
+        "Norte is a compass and bubble level. It shows magnetic north and, if you allow location, true north, your coordinates, GPS accuracy and altitude. When the sensor needs calibrating, the app tells you how.",
+        "Location is only used while the app is open, to work out true north and show your coordinates, and it never leaves your phone. No account, no ads, nothing collected."
+      ],
+      "audience": [
+        "Hikers, campers and climbers",
+        "People setting up a satellite dish, solar panel or telescope",
+        "DIY work that needs a level",
+        "Anyone who needs to know where north is"
+      ],
+      "features": [
+        {
+          "title": "Magnetic and true north",
+          "text": "True north uses your location and the magnetic declination where you are."
+        },
+        {
+          "title": "Calibration help",
+          "text": "A notice when the magnetometer loses accuracy, with how to fix it."
+        },
+        {
+          "title": "Coordinates and altitude",
+          "text": "Latitude and longitude in degrees-minutes-seconds and decimal, copyable, with GPS accuracy and altitude."
+        },
+        {
+          "title": "Bubble level",
+          "text": "A two-axis level with the angle of each axis, for shelves, frames and tripods."
+        },
+        {
+          "title": "Screen stays on",
+          "text": "The screen doesn't turn off while the compass is open."
+        },
+        {
+          "title": "No ads, nothing collected",
+          "text": "No ads, no account, location only while in use and never sent anywhere. Six languages."
+        }
+      ],
+      "versions_note": "Norte is free, with every feature and no ads.",
+      "free_price": "Free",
+      "free_items": [
+        "Compass with magnetic and true north",
+        "Coordinates, accuracy and altitude",
+        "Bubble level",
+        "No ads and no account"
+      ],
+      "paid_price": "No paid version",
+      "paid_items": [
+        "Every feature is free",
+        "No in-app purchases",
+        "No ads, ever"
+      ],
+      "screenshots": [],
+      "source_note": "Norte is on its way to Google Play and the App Store.",
+      "faq_free_a": "Yes. Norte is free, with every feature, no ads and no in-app purchases.",
+      "faq_devices_a": "Norte is for Android phones running Android 10 or newer, on Google Play, and for iPhones running iOS 16 or newer, on the App Store. The phone needs a magnetometer (compass sensor). It works in English, Portuguese, Spanish, French, German and Italian.",
+      "privacy_summary": "Norte collects no data. Location is only used on your phone, while the app is open, and is never sent anywhere."
     }
   },
-
   "not_found": {
     "title": "Page not found · Jotave Tech",
     "h1": "Page not found",
