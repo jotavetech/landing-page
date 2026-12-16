@@ -112,7 +112,7 @@ body{margin:0}
 /* Ícones e capturas de tela oficiais dos aplicativos */
 .appicon{display:block;object-fit:cover;background:#fff;box-shadow:0 0 0 1px var(--line)}
 .phone>div.shot{padding:0;overflow:hidden}
-.shot img{display:block;width:100%;height:100%;object-fit:contain}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
 /* Entre as larguras desenhadas (1440 e 390), o menu completo não cabe: usa o botão "Menu" do layout de celular */
 @container (max-width:1220px){
  .nav,.hdr .cta{display:none}
