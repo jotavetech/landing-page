@@ -260,7 +260,7 @@
   },
   "balanca-diaria": {
     "privacy": {
-      "updated": "October 20, 2026",
+      "updated": "December 16, 2026",
       "summary": [
         "Your weight entries, goals, measurements and profile stay on your phone, and the app works offline. Creating an account is optional.",
         "If you create an account, your data is copied to the cloud for backup and sync. Progress photos never leave the device.",
@@ -312,7 +312,7 @@
           "p": [
             "The free plan shows a discreet Google AdMob banner. Ads never appear when logging weight, during onboarding or on the subscription screen, and the app does not collect your location.",
             "To show and measure ads, Google may collect the device's advertising ID, IP address, device information and interactions with ads. In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent through Google's tool before showing personalized ads; without consent, it shows only non-personalized ads. On iPhone, the system tracking prompt only appears if personalized ads are used.",
-            "You can turn off personalized ads in Settings › Data and privacy. Premium removes all ads."
+            "You can turn off personalized ads in Settings › Data and privacy. Plus removes all ads."
           ],
           "items": []
         },
@@ -325,9 +325,9 @@
           "items": []
         },
         {
-          "h": "Premium purchases",
+          "h": "Plus purchases",
           "p": [
-            "Purchases are processed by Google Play or the App Store and managed by RevenueCat, which receives an anonymous identifier (or your account identifier, if you're signed in) and your purchase history, to unlock Premium on your devices. We don't receive card details."
+            "Purchases are processed by Google Play or the App Store and managed by RevenueCat, which receives an anonymous identifier (or your account identifier, if you're signed in) and your purchase history, to unlock Plus on your devices. We don't receive card details."
           ],
           "items": []
         },
@@ -383,7 +383,7 @@
             "Delete an entry, measurement or photo: directly on the corresponding screen.",
             "Delete everything: in Settings › Data and privacy › Delete all my data. The app suggests exporting a CSV first and, if you have an account, also offers to delete the account and the data on the server.",
             "Delete the account: in Profile › Delete account. Data on the device stays there unless you delete it too.",
-            "Export: as CSV or, with Premium, as PDF."
+            "Export: as CSV or, with Plus, as PDF."
           ]
         },
         {
@@ -397,7 +397,7 @@
         {
           "h": "Security",
           "p": [
-            "Data is kept in the app's private storage, communication with the server is encrypted (HTTPS) and cloud data is encrypted at rest. With Premium, you can protect the app with a PIN or biometrics; we never receive your biometric data."
+            "Data is kept in the app's private storage, communication with the server is encrypted (HTTPS) and cloud data is encrypted at rest. With Plus, you can protect the app with a PIN or biometrics; we never receive your biometric data."
           ],
           "items": []
         },
@@ -425,11 +425,11 @@
       ]
     },
     "terms": {
-      "updated": "October 20, 2026",
+      "updated": "December 16, 2026",
       "summary": [
         "{app} helps you follow your weight but does not replace medical or nutritional advice.",
         "Your data is yours and stays on your phone; account, backup and sync are optional and free.",
-        "The free plan has ads. Premium (monthly, yearly or lifetime) is billed by Google Play or the App Store.",
+        "The free plan has ads. Plus (monthly or yearly) is billed by Google Play or the App Store.",
         "Questions: {email}."
       ],
       "sections": [
@@ -477,22 +477,22 @@
           "items": []
         },
         {
-          "h": "Free plan and Premium",
+          "h": "Free plan and Plus",
           "p": [
-            "The free plan includes the essential features and shows an ad banner. Premium removes the ads and unlocks the features marked as Premium in the app."
+            "The free plan includes the essential features and shows an ad banner. Plus removes the ads and unlocks the features marked as Plus in the app."
           ],
           "items": [
-            "Monthly and yearly plans, with 3 free days, and a one-time lifetime purchase, at the prices shown in the app at the time of purchase, as set by the store in your country.",
-            "Purchases are billed and managed by Google Play or the App Store. During the free trial, billing starts automatically after the 3 days unless you cancel before then.",
-            "Monthly and yearly plans renew automatically until you cancel them in the store's subscription settings. Cancellation takes effect from the next period, and Premium continues until the end of the period already paid.",
-            "If Premium ends, data created with it stays stored and visible, but you can't create new data in those features.",
-            "Use Restore purchases to recover Premium on a new device. Refunds follow the store's policies and the rights guaranteed by consumer protection law."
+            "Monthly and yearly plans, with a 7-day free trial on the yearly plan for a first subscription, at the prices shown in the app at the time of purchase, according to your country's store.",
+            "Purchases are billed and managed by Google Play or the App Store. During the free trial, billing starts automatically after the 7 days unless you cancel before then.",
+            "Monthly and yearly plans renew automatically until you cancel them in the store's subscription settings. Cancellation takes effect from the next period, and Plus continues until the end of the period already paid.",
+            "If Plus ends, data created with it stays stored and visible, but you can't create new data in those features.",
+            "Use Restore purchases to recover Plus on a new device. Refunds follow the store's policies and the rights guaranteed by consumer protection law."
           ]
         },
         {
           "h": "Permitted use",
           "p": [
-            "We grant you a personal, non-exclusive, non-transferable license to use {app} under these terms. You may not copy, modify or reverse engineer the app, except where permitted by law, bypass the ads or Premium, or try to gain unauthorized access to the server or other people's data."
+            "We grant you a personal, non-exclusive, non-transferable license to use {app} under these terms. You may not copy, modify or reverse engineer the app, except where permitted by law, bypass the ads or Plus, or try to gain unauthorized access to the server or other people's data."
           ],
           "items": []
         },
@@ -804,7 +804,7 @@
   },
   "nalu": {
     "privacy": {
-      "updated": "December 3, 2026",
+      "updated": "December 16, 2026",
       "summary": [
         "Your period, symptom, mood, sexual activity and contraceptive records stay on your phone only, encrypted. You don't need to create an account.",
         "{app} has no server for your data: predictions are calculated on the device, reminders are scheduled on it and nothing about your cycle is sent over the internet.",
@@ -885,7 +885,7 @@
         {
           "h": "Ads",
           "p": [
-            "{app} is free and shows small banner ads, served by Google AdMob, at the end of Statistics and in Settings only. Ads never appear on screens with your cycle data, in notifications or while the app is locked, and they are shown only to users aged 18 or over.",
+            "{app} is free and shows small banner ads, served by Google AdMob, only at the end of the Today and Statistics screens and in Settings. Ads never appear in the daily log, the calendar, contraceptive tracking, notifications or while the app is locked, and they are shown only to users aged 18 or over.",
             "Ads are always non-personalized: they are not chosen based on your profile or your activity in other apps. {app} never asks for the advertising identifier (on iPhone it does not ask for tracking permission, and on Android the advertising ID permission is removed), and ad requests carry no information about the screen, your logs or your cycle.",
             "To show ads, measure them, limit how often they repeat and prevent fraud, Google receives data from the device, such as IP address (and the approximate location derived from it), device model, system and app version, and interactions with the ads, under Google's privacy policy (policies.google.com/privacy). In the European Economic Area, the United Kingdom and Switzerland, the app asks for your choice through Google's consent form, which you can change in Settings › Privacy and data › Ad privacy choices."
           ],

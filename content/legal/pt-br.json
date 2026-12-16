@@ -260,7 +260,7 @@
   },
   "balanca-diaria": {
     "privacy": {
-      "updated": "20 de outubro de 2026",
+      "updated": "16 de dezembro de 2026",
       "summary": [
         "Os seus registros de peso, metas, medidas e perfil ficam no seu celular, e o app funciona sem internet. Criar conta é opcional.",
         "Se você criar uma conta, os seus dados são copiados para a nuvem para backup e sincronização. As fotos de progresso nunca saem do aparelho.",
@@ -312,7 +312,7 @@
           "p": [
             "O plano gratuito exibe um banner discreto do Google AdMob. Os anúncios nunca aparecem no registro de peso, no onboarding ou na tela de assinatura, e o app não coleta a sua localização.",
             "Para exibir e medir os anúncios, o Google pode coletar o identificador de publicidade do aparelho, o endereço IP, informações do aparelho e as interações com os anúncios. No Espaço Econômico Europeu, no Reino Unido e na Suíça, o app pede o seu consentimento pela ferramenta do Google antes de exibir anúncios personalizados; sem consentimento, mostra apenas anúncios não personalizados. No iPhone, o pedido de rastreamento do sistema só aparece se houver anúncios personalizados.",
-            "Você pode desativar os anúncios personalizados em Ajustes › Dados e privacidade. O Premium remove todos os anúncios."
+            "Você pode desativar os anúncios personalizados em Ajustes › Dados e privacidade. O Plus remove todos os anúncios."
           ],
           "items": []
         },
@@ -325,9 +325,9 @@
           "items": []
         },
         {
-          "h": "Assinatura Premium",
+          "h": "Assinatura Plus",
           "p": [
-            "As compras são processadas pela Google Play ou pela App Store e gerenciadas pela RevenueCat, que recebe um identificador anônimo (ou o identificador da sua conta, se você estiver conectado) e o histórico de compras, para liberar o Premium nos seus aparelhos. Não recebemos dados de cartão."
+            "As compras são processadas pela Google Play ou pela App Store e gerenciadas pela RevenueCat, que recebe um identificador anônimo (ou o identificador da sua conta, se você estiver conectado) e o histórico de compras, para liberar o Plus nos seus aparelhos. Não recebemos dados de cartão."
           ],
           "items": []
         },
@@ -383,7 +383,7 @@
             "Apagar um registro, uma medida ou uma foto: direto na tela correspondente.",
             "Apagar tudo: em Ajustes › Dados e privacidade › Apagar todos os meus dados. O app sugere exportar um CSV antes e, se você tiver conta, oferece também excluir a conta e os dados do servidor.",
             "Excluir a conta: em Perfil › Excluir conta. Os dados do aparelho continuam nele, a menos que você também os apague.",
-            "Exportar: em CSV ou, no Premium, em PDF."
+            "Exportar: em CSV ou, no Plus, em PDF."
           ]
         },
         {
@@ -397,7 +397,7 @@
         {
           "h": "Segurança",
           "p": [
-            "Os dados ficam no armazenamento privado do app, a comunicação com o servidor é criptografada (HTTPS) e os dados na nuvem ficam criptografados em repouso. No Premium, você pode proteger o app com PIN ou biometria; nós nunca recebemos os seus dados biométricos."
+            "Os dados ficam no armazenamento privado do app, a comunicação com o servidor é criptografada (HTTPS) e os dados na nuvem ficam criptografados em repouso. No Plus, você pode proteger o app com PIN ou biometria; nós nunca recebemos os seus dados biométricos."
           ],
           "items": []
         },
@@ -425,11 +425,11 @@
       ]
     },
     "terms": {
-      "updated": "20 de outubro de 2026",
+      "updated": "16 de dezembro de 2026",
       "summary": [
         "O {app} ajuda a acompanhar o peso, mas não substitui orientação médica ou nutricional.",
         "Os dados são seus e ficam no seu celular; a conta, o backup e a sincronização são opcionais e gratuitos.",
-        "O plano gratuito tem anúncios. O Premium (mensal, anual ou vitalício) é cobrado pela Google Play ou pela App Store.",
+        "O plano gratuito tem anúncios. O Plus (mensal ou anual) é cobrado pela Google Play ou pela App Store.",
         "Dúvidas: {email}."
       ],
       "sections": [
@@ -477,22 +477,22 @@
           "items": []
         },
         {
-          "h": "Plano gratuito e Premium",
+          "h": "Plano gratuito e Plus",
           "p": [
-            "O plano gratuito inclui os recursos essenciais e exibe um banner de anúncio. O Premium remove os anúncios e libera os recursos marcados como Premium no app."
+            "O plano gratuito inclui os recursos essenciais e exibe um banner de anúncio. O Plus remove os anúncios e libera os recursos marcados como Plus no app."
           ],
           "items": [
-            "Planos mensal e anual, com 3 dias grátis, e compra única vitalícia, com os preços exibidos no app no momento da compra, conforme a loja do seu país.",
-            "As compras são cobradas e gerenciadas pela Google Play ou pela App Store. No teste grátis, a cobrança começa automaticamente ao fim dos 3 dias, a menos que você cancele antes.",
-            "Os planos mensal e anual são renovados automaticamente até que você os cancele nas configurações de assinatura da loja. O cancelamento vale a partir do período seguinte, e o Premium continua até o fim do período já pago.",
-            "Se o Premium terminar, os dados criados com ele continuam guardados e visíveis, mas não é possível criar novos dados nesses recursos.",
-            "Use Restaurar compras para recuperar o Premium em um novo aparelho. Reembolsos seguem as políticas da loja e os direitos garantidos pela legislação de defesa do consumidor."
+            "Planos mensal e anual, com 7 dias de teste grátis no anual, na primeira assinatura, e com os preços exibidos no app no momento da compra, conforme a loja do seu país.",
+            "As compras são cobradas e gerenciadas pela Google Play ou pela App Store. No teste grátis, a cobrança começa automaticamente ao fim dos 7 dias, a menos que você cancele antes.",
+            "Os planos mensal e anual são renovados automaticamente até que você os cancele nas configurações de assinatura da loja. O cancelamento vale a partir do período seguinte, e o Plus continua até o fim do período já pago.",
+            "Se o Plus terminar, os dados criados com ele continuam guardados e visíveis, mas não é possível criar novos dados nesses recursos.",
+            "Use Restaurar compras para recuperar o Plus em um novo aparelho. Reembolsos seguem as políticas da loja e os direitos garantidos pela legislação de defesa do consumidor."
           ]
         },
         {
           "h": "Uso permitido",
           "p": [
-            "Concedemos a você uma licença pessoal, não exclusiva e intransferível para usar o {app} conforme estes termos. Não é permitido copiar, modificar ou fazer engenharia reversa do app, salvo nos casos permitidos por lei, burlar os anúncios ou o Premium, ou tentar acessar sem autorização o servidor ou os dados de outras pessoas."
+            "Concedemos a você uma licença pessoal, não exclusiva e intransferível para usar o {app} conforme estes termos. Não é permitido copiar, modificar ou fazer engenharia reversa do app, salvo nos casos permitidos por lei, burlar os anúncios ou o Plus, ou tentar acessar sem autorização o servidor ou os dados de outras pessoas."
           ],
           "items": []
         },
@@ -804,7 +804,7 @@
   },
   "nalu": {
     "privacy": {
-      "updated": "3 de dezembro de 2026",
+      "updated": "16 de dezembro de 2026",
       "summary": [
         "Os seus registros de menstruação, sintomas, humor, vida sexual e anticoncepcional ficam só no seu celular, criptografados. Não é preciso criar conta.",
         "O {app} não tem servidor para os seus dados: as previsões são calculadas no aparelho, os lembretes são agendados nele e nada do seu ciclo é enviado pela internet.",
@@ -885,7 +885,7 @@
         {
           "h": "Anúncios",
           "p": [
-            "O {app} é gratuito e exibe pequenos anúncios em banner, fornecidos pelo Google AdMob, apenas no fim de Estatísticas e em Ajustes. Os anúncios nunca aparecem em telas com os seus dados do ciclo, nas notificações ou com o app bloqueado, e só são exibidos a pessoas com 18 anos ou mais.",
+            "O {app} é gratuito e exibe pequenos anúncios em banner, fornecidos pelo Google AdMob, apenas no fim das telas Hoje e Estatísticas e em Ajustes. Os anúncios nunca aparecem no registro do dia, no calendário, no acompanhamento do anticoncepcional, nas notificações ou com o app bloqueado, e só são exibidos a pessoas com 18 anos ou mais.",
             "Os anúncios são sempre não personalizados: não são escolhidos com base no seu perfil nem na sua atividade em outros apps. O {app} nunca pede o identificador de publicidade (no iPhone, não pede permissão de rastreamento, e no Android a permissão do ID de publicidade é removida), e os pedidos de anúncio não levam nenhuma informação sobre a tela, os seus registros ou o seu ciclo.",
             "Para exibir os anúncios, medi-los, limitar quantas vezes se repetem e evitar fraudes, o Google recebe dados do aparelho, como o endereço IP (e a localização aproximada obtida por ele), o modelo do aparelho, a versão do sistema e do app e as interações com os anúncios, conforme a política de privacidade do Google (policies.google.com/privacy). No Espaço Econômico Europeu, no Reino Unido e na Suíça, o app pede a sua escolha pelo formulário de consentimento do Google, que você pode mudar em Ajustes › Privacidade e dados › Escolhas de anúncios."
           ],

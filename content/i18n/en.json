@@ -304,7 +304,7 @@
             },
             {
               "q": "Are the apps available for Android and iPhone?",
-              "a": "Spokn, Balança Diária and GRO are available for Android on Google Play. The iPhone versions are in development and will be available on the App Store soon. Nalu and Votu will launch soon for Android and iPhone."
+              "a": "Spokn, Balança Diária and Nalu are available for Android on Google Play and for iPhone on the App Store. GRO, Sereno and Norte are available for Android on Google Play, and their iPhone versions are coming soon to the App Store. Votu will launch soon for Android and iPhone."
             }
           ]
         },
@@ -330,7 +330,7 @@
           "items": [
             {
               "q": "Where can I download the apps?",
-              "a": "On Google Play, using the links below.",
+              "a": "On Google Play or the App Store, using the links below.",
               "links": "stores"
             },
             {
@@ -507,9 +507,9 @@
       "badges": [
         "Free download",
         "Contains ads",
-        "Premium: monthly, yearly or lifetime",
+        "Plus: monthly or yearly",
         "Works offline",
-        "Store: Google Play"
+        "Stores: Google Play and App Store"
       ],
       "lead": "Weight goes up and down every day. Balança Diária (Daily Scale) filters out those swings and shows the trend: where your weight is really heading.",
       "about": [
@@ -545,10 +545,10 @@
         },
         {
           "title": "Reminders, widgets and privacy",
-          "text": "Daily reminder, home screen widgets, no-numbers mode, PIN or biometric lock, and CSV and PDF export."
+          "text": "Daily reminder, home screen widgets (Android), no-numbers mode, PIN or biometric lock, and CSV and PDF export."
         }
       ],
-      "versions_note": "The free plan has the essentials to follow your weight, with a discreet ad banner. Premium removes the ads and unlocks the advanced features.",
+      "versions_note": "The free plan has the essentials to follow your weight, with a discreet ad banner. Plus removes the ads and unlocks the advanced features.",
       "free_price": "R$ 0",
       "free_items": [
         "Logging, chart with trend, history and statistics",
@@ -556,12 +556,12 @@
         "Free account, backup and sync (optional)",
         "A discreet ad banner on the main screens"
       ],
-      "paid_price": "Premium · monthly, yearly or lifetime",
+      "paid_price": "Balu Plus · monthly or yearly",
       "paid_items": [
         "No ads",
         "Body measurements, tags, progress photos and PDF report",
-        "Multiple reminders, chart widget, forecasts, period comparison and PIN lock",
-        "Monthly and yearly plans with 3 free days, or a one-time lifetime purchase; the price is shown in the app, as set by the store"
+        "Multiple reminders, chart widget (Android), forecasts, period comparison and PIN lock",
+        "7-day free trial on the yearly plan, for a first subscription; the price is shown in the app, as set by the store"
       ],
       "screenshots": [
         "Home with the trend, goal and BMI",
@@ -572,9 +572,9 @@
         "Body measurements",
         "Achievements and day streak"
       ],
-      "source_note": "Features and screens of the new version of Balança Diária, which arrives as a free update to the current app.",
-      "faq_free_a": "Yes, the download is free, and the free plan has a discreet ad banner. Premium removes the ads and unlocks advanced features, with monthly or yearly plans (with 3 free days) or a one-time lifetime purchase.",
-      "faq_devices_a": "Balança Diária is available for Android phones on Google Play. The new version is also coming to iPhone, on the App Store.",
+      "source_note": "App information from its official Google Play and App Store pages, where it is called Balu.",
+      "faq_free_a": "Yes, the download is free, and the free plan has a discreet ad banner. Balu Plus removes the ads and unlocks advanced features, on monthly or yearly plans, with a 7-day free trial on the yearly one.",
+      "faq_devices_a": "Balança Diária is available for Android phones on Google Play and for iPhones running iOS 16 or newer on the App Store. In the stores it is called Balu.",
       "privacy_summary": "Your entries stay on your phone and the app works offline. Data only goes to the cloud if you create an account for backup and sync, and progress photos never leave the device."
     },
     "spokn": {
@@ -583,9 +583,9 @@
       "badges": [
         "Free download",
         "First entry free",
-        "Subscription with 7-day free trial",
+        "Monthly or yearly subscription",
         "No account needed",
-        "Store: Google Play"
+        "Stores: Google Play and App Store"
       ],
       "lead": "AI voice journal. Talk about your day: Spokn transcribes it, summarizes it and tags your mood, and your entries stay on your phone.",
       "about": [
@@ -626,7 +626,7 @@
       "versions_note": "",
       "free_price": "R$ 0",
       "free_items": [
-        "Free download on Google Play",
+        "Free download on Google Play and the App Store",
         "Try your first entry for free",
         "Transcript, summary and mood for every entry"
       ],
@@ -634,8 +634,8 @@
       "paid_items": [
         "Unlimited entries",
         "Mood timeline, insights and weekly digest",
-        "7-day free trial; the yearly plan costs less than paying monthly",
-        "Cancel at any time in your Google Play subscriptions"
+        "The yearly plan costs less than paying monthly",
+        "Cancel at any time in your Google Play or App Store subscriptions"
       ],
       "screenshots": [
         "Just talk. We'll write.",
@@ -643,26 +643,26 @@
         "See how you really feel",
         "Small goals, gentle reminders"
       ],
-      "source_note": "App information from its official Google Play page.",
-      "faq_free_a": "The download is free and you can try your first entry for free. To keep going with unlimited entries, there's the Spokn Pro subscription, monthly or yearly, with a 7-day free trial, which you can cancel at any time.",
-      "faq_devices_a": "Spokn is available for Android phones on Google Play. The iPhone version is being prepared for the App Store.",
+      "source_note": "App information from its official Google Play and App Store pages.",
+      "faq_free_a": "The download is free and you can try your first entry for free. To keep going with unlimited entries, there's the Spokn Pro subscription, monthly or yearly, which you can cancel at any time.",
+      "faq_devices_a": "Spokn is available for Android phones on Google Play and for iPhones running iOS 18.2 or newer on the App Store.",
       "privacy_summary": "Your entries stay on your phone. Audio is sent only to create the transcript and summary and then discarded: it's never stored on our servers, and we don't use your journal for advertising."
     },
     "nalu": {
       "name": "Nalu",
-      "card": "Track your period, fertile window and contraceptive, with your data encrypted on your phone only, no account and no ads.",
+      "card": "Track your period, fertile window and contraceptive, with your data encrypted on your phone only and no account needed.",
       "badges": [
-        "Coming soon",
-        "Free",
-        "No ads",
+        "Free download",
+        "Contains ads",
+        "Nalu Plus: no ads",
         "No account needed",
         "Data stays on your phone",
-        "Android and iPhone"
+        "Stores: Google Play and App Store"
       ],
       "lead": "Your cycle, with ease. Know when your next period and fertile window are coming, log how you feel and understand your body, without worrying that your data will be sold.",
       "about": [
         "Nalu is a menstrual cycle tracker. One tap marks the start of your period, and the app works out the next one, ovulation and the fertile window from your own history, showing how confident each prediction is. Day to day, you log flow, symptoms, mood and your contraceptive in a few taps.",
-        "Privacy is the core promise: everything stays encrypted on your phone, with no account, no server and no ads. Nalu is a wellness and self-knowledge app, not a health app. Predictions are estimates and do not work as a contraceptive method."
+        "Privacy is the core promise: everything stays encrypted on your phone, with no account and no server for your records. Ads never use your cycle data. Nalu is a wellness and self-knowledge app, not a health app. Predictions are estimates and do not work as a contraceptive method."
       ],
       "audience": [
         "People who menstruate and want to know when their next cycle is coming",
@@ -693,29 +693,36 @@
         },
         {
           "title": "Truly private",
-          "text": "No account and no ads, with data encrypted on your phone, PIN or biometric lock, CSV export and one button to erase everything."
+          "text": "No account, with data encrypted on your phone, PIN or biometric lock, CSV export and one button to erase everything."
         }
       ],
-      "versions_note": "Every Nalu feature is free and ad-free. The optional Nalu Premium arrives after launch.",
+      "versions_note": "Every Nalu feature is free. The optional Nalu Plus removes the ads.",
       "free_price": "R$ 0",
       "free_items": [
         "Cycle predictions, calendar and statistics",
         "Daily log and contraceptive tracking",
         "Reminders, app lock, CSV export and data deletion",
-        "No ads and no account needed"
+        "No account needed, with a few non-personalized ads"
       ],
-      "paid_price": "Nalu Premium · coming soon",
+      "paid_price": "Nalu Plus · monthly, yearly or lifetime",
       "paid_items": [
-        "Automatic backup with end-to-end encryption",
-        "Advanced statistics: symptoms and mood by cycle phase",
-        "7-day free trial",
-        "Logging, calendar, predictions, reminders, export and data deletion stay free forever"
+        "No ads",
+        "Every feature of the free version",
+        "7-day free trial on the yearly plan, for new subscribers",
+        "Prices shown in the app, in your currency, before you buy",
+        "Cancel the subscription at any time on Google Play or the App Store; the lifetime plan is a one-time purchase"
       ],
-      "screenshots": [],
-      "source_note": "Nalu is in the final stage of development. The features described may change before launch.",
-      "faq_free_a": "Yes. Every Nalu feature is free and the app has no ads. Later there will be Nalu Premium, optional, with encrypted backup and advanced statistics. Logging, the calendar, predictions, reminders, export and data deletion will stay free.",
-      "faq_devices_a": "Nalu will launch for Android phones running Android 10 or newer, on Google Play, and for iPhones running iOS 16 or newer, on the App Store. The app works in Portuguese, English, Spanish, French and German.",
-      "privacy_summary": "Your records stay encrypted on your phone only. Nalu has no account and no server for your data, shows no ads and never sells or shares information about your cycle."
+      "screenshots": [
+        "Know when your period is coming",
+        "Your whole cycle in one calendar",
+        "Log how you feel in seconds",
+        "Understand your body's rhythm",
+        "Stay on top of your birth control"
+      ],
+      "source_note": "App information from its official Google Play and App Store pages.",
+      "faq_free_a": "Yes. The download and every Nalu feature are free: logging, calendar, predictions, statistics, reminders, export and data deletion. The app shows a few non-personalized banner ads, which never use your cycle data. To remove the ads, there is the optional Nalu Plus, on a monthly, yearly or lifetime plan.",
+      "faq_devices_a": "Nalu is available for phones running Android 10 or newer, on Google Play, and for iPhones running iOS 16 or newer, on the App Store. The app works in Portuguese, English, Spanish, French and German.",
+      "privacy_summary": "Your records stay encrypted on your phone only. Nalu has no account and no server for your data, never sells or shares information about your cycle and never uses it for ads. There is no backup either: if you change or lose your phone, or uninstall the app, your records are lost. To keep a copy, export them as CSV."
     },
     "votu": {
       "name": "Votu",
@@ -796,12 +803,12 @@
       "name": "Sereno",
       "card": "Sleep sounds you mix yourself, with a sleep timer that fades out. No ads, no account and no data collected.",
       "badges": [
-        "Coming soon",
         "Free",
         "No ads",
         "No account",
         "No data collected",
-        "Android and iPhone"
+        "Store: Google Play",
+        "iPhone coming soon"
       ],
       "lead": "Fall asleep to rain, the sea or a fan. Mix the sounds you like, set the timer and let the sound fade out on its own.",
       "about": [
@@ -854,22 +861,28 @@
         "No in-app purchases",
         "No ads, ever"
       ],
-      "screenshots": [],
-      "source_note": "Sereno is on its way to Google Play and the App Store.",
+      "screenshots": [
+        "Fall asleep to rain",
+        "Mix it your way",
+        "A timer that doesn't wake you",
+        "Your mixes, one tap away",
+        "No ads, no account, nothing collected"
+      ],
+      "source_note": "App information from its official Google Play page.",
       "faq_free_a": "Yes. Sereno is free, with every feature, no ads and no in-app purchases.",
-      "faq_devices_a": "Sereno is for Android phones running Android 10 or newer, on Google Play, and for iPhones running iOS 16 or newer, on the App Store. It works in English, Portuguese, Spanish, French, German and Italian.",
+      "faq_devices_a": "Sereno is available for phones running Android 10 or newer, on Google Play. The iPhone version (iOS 16 or newer) is coming soon to the App Store. It works in English, Portuguese, Spanish, French, German and Italian.",
       "privacy_summary": "Sereno collects no data. It has no account, no ads and doesn't use the internet: your mixes and settings stay on your phone."
     },
     "norte": {
       "name": "Norte",
       "card": "A compass and bubble level with true north, coordinates and altitude. No ads, no account and no data collected.",
       "badges": [
-        "Coming soon",
         "Free",
         "No ads",
         "No account",
         "Location stays on your phone",
-        "Android and iPhone"
+        "Store: Google Play",
+        "iPhone coming soon"
       ],
       "lead": "Find north fast. A precise compass that opens straight away, with true north, your coordinates and a bubble level, and not a single ad.",
       "about": [
@@ -922,10 +935,15 @@
         "No in-app purchases",
         "No ads, ever"
       ],
-      "screenshots": [],
-      "source_note": "Norte is on its way to Google Play and the App Store.",
+      "screenshots": [
+        "Find north, with no ads",
+        "Coordinates, one tap away",
+        "A precise bubble level",
+        "Turns green when level"
+      ],
+      "source_note": "App information from its official Google Play page.",
       "faq_free_a": "Yes. Norte is free, with every feature, no ads and no in-app purchases.",
-      "faq_devices_a": "Norte is for Android phones running Android 10 or newer, on Google Play, and for iPhones running iOS 16 or newer, on the App Store. The phone needs a magnetometer (compass sensor). It works in English, Portuguese, Spanish, French, German and Italian.",
+      "faq_devices_a": "Norte is available for phones running Android 10 or newer, on Google Play. The iPhone version (iOS 16 or newer) is coming soon to the App Store. The phone needs a magnetometer (compass sensor). It works in English, Portuguese, Spanish, French, German and Italian.",
       "privacy_summary": "Norte collects no data. Location is only used on your phone, while the app is open, and is never sent anywhere."
     }
   },
