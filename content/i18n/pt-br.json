@@ -304,7 +304,7 @@
             },
             {
               "q": "Os aplicativos estão disponíveis para Android e iPhone?",
-              "a": "O Spokn, o Balança Diária e o GRO estão disponíveis para Android, na Google Play. As versões para iPhone estão em desenvolvimento e chegarão em breve à App Store. O Nalu e o Votu serão lançados em breve para Android e iPhone."
+              "a": "O Spokn, o Balança Diária e o Nalu estão disponíveis para Android, na Google Play, e para iPhone, na App Store. O GRO, o Sereno e o Norte estão disponíveis para Android, na Google Play, e as versões para iPhone chegarão em breve à App Store. O Votu será lançado em breve para Android e iPhone."
             }
           ]
         },
@@ -330,7 +330,7 @@
           "items": [
             {
               "q": "Onde baixo os aplicativos?",
-              "a": "Na Google Play, pelos links abaixo.",
+              "a": "Na Google Play ou na App Store, pelos links abaixo.",
               "links": "stores"
             },
             {
@@ -507,9 +507,9 @@
       "badges": [
         "Download gratuito",
         "Contém anúncios",
-        "Premium: mensal, anual ou vitalício",
+        "Plus: mensal ou anual",
         "Funciona sem internet",
-        "Loja: Google Play"
+        "Lojas: Google Play e App Store"
       ],
       "lead": "O peso oscila todo dia. O Balança Diária filtra essas oscilações e mostra a tendência: para onde o seu peso está indo de verdade.",
       "about": [
@@ -545,10 +545,10 @@
         },
         {
           "title": "Lembretes, widgets e privacidade",
-          "text": "Lembrete diário, widgets na tela inicial, modo sem números, bloqueio por PIN ou biometria e exportação em CSV e PDF."
+          "text": "Lembrete diário, widgets na tela inicial (Android), modo sem números, bloqueio por PIN ou biometria e exportação em CSV e PDF."
         }
       ],
-      "versions_note": "O plano gratuito tem o essencial para acompanhar o peso, com um banner de anúncio discreto. O Premium remove os anúncios e libera os recursos avançados.",
+      "versions_note": "O plano gratuito tem o essencial para acompanhar o peso, com um banner de anúncio discreto. O Plus remove os anúncios e libera os recursos avançados.",
       "free_price": "R$ 0",
       "free_items": [
         "Registro, gráfico com tendência, histórico e estatísticas",
@@ -556,12 +556,12 @@
         "Conta, backup e sincronização gratuitos (opcionais)",
         "Um banner de anúncio discreto nas telas principais"
       ],
-      "paid_price": "Premium · mensal, anual ou vitalício",
+      "paid_price": "Balu Plus · mensal ou anual",
       "paid_items": [
         "Sem anúncios",
         "Medidas corporais, etiquetas, fotos de progresso e relatório em PDF",
-        "Vários lembretes, widget com gráfico, previsões, comparação de períodos e bloqueio por PIN",
-        "Planos mensal e anual com 3 dias grátis, ou compra única vitalícia; o preço aparece no app, conforme a loja"
+        "Vários lembretes, widget com gráfico (Android), previsões, comparação de períodos e bloqueio por PIN",
+        "7 dias de teste grátis no plano anual, na primeira assinatura; o preço aparece no app, conforme a loja"
       ],
       "screenshots": [
         "Início com a tendência, a meta e o IMC",
@@ -572,9 +572,9 @@
         "Medidas corporais",
         "Conquistas e sequência de dias"
       ],
-      "source_note": "Recursos e telas da nova versão do Balança Diária, que chega como atualização gratuita do app atual.",
-      "faq_free_a": "Sim, o download é gratuito, e o plano gratuito tem um banner de anúncio discreto. O Premium remove os anúncios e libera recursos avançados, em planos mensal ou anual (com 3 dias grátis) ou em compra única vitalícia.",
-      "faq_devices_a": "O Balança Diária está disponível para celulares Android, na Google Play. A nova versão também chegará ao iPhone, na App Store.",
+      "source_note": "Informações do aplicativo conforme as páginas oficiais na Google Play e na App Store, onde ele se chama Balu: Balança Diária.",
+      "faq_free_a": "Sim, o download é gratuito, e o plano gratuito tem um banner de anúncio discreto. O Balu Plus remove os anúncios e libera recursos avançados, nos planos mensal ou anual, com 7 dias de teste grátis no anual.",
+      "faq_devices_a": "O Balança Diária está disponível para celulares Android, na Google Play, e para iPhone com iOS 16 ou mais recente, na App Store. Nas lojas, ele se chama Balu: Balança Diária.",
       "privacy_summary": "Os seus registros ficam no seu celular e o app funciona sem internet. Os dados só vão para a nuvem se você criar uma conta para ter backup e sincronização, e as fotos de progresso nunca saem do aparelho."
     },
     "spokn": {
@@ -583,9 +583,9 @@
       "badges": [
         "Download gratuito",
         "Primeira entrada grátis",
-        "Assinatura com 7 dias de teste grátis",
+        "Assinatura mensal ou anual",
         "Sem precisar criar conta",
-        "Loja: Google Play"
+        "Lojas: Google Play e App Store"
       ],
       "lead": "Diário de voz com IA. Fale sobre o seu dia: o Spokn transcreve, resume e identifica o seu humor, e as entradas ficam guardadas no seu celular.",
       "about": [
@@ -626,7 +626,7 @@
       "versions_note": "",
       "free_price": "R$ 0",
       "free_items": [
-        "Download gratuito na Google Play",
+        "Download gratuito na Google Play e na App Store",
         "Experimente a sua primeira entrada de graça",
         "Transcrição, resumo e humor em cada entrada"
       ],
@@ -634,8 +634,8 @@
       "paid_items": [
         "Entradas ilimitadas",
         "Linha do tempo do humor, análises e resumo semanal",
-        "7 dias de teste grátis; no plano anual, você economiza em relação ao mensal",
-        "Cancele quando quiser, nas assinaturas da Google Play"
+        "No plano anual, você economiza em relação ao mensal",
+        "Cancele quando quiser, nas assinaturas da Google Play ou da App Store"
       ],
       "screenshots": [
         "É só falar. A gente escreve.",
@@ -643,26 +643,26 @@
         "Veja como você realmente se sente",
         "Metas pequenas, lembretes gentis"
       ],
-      "source_note": "Informações do aplicativo conforme a página oficial na Google Play.",
-      "faq_free_a": "O download é gratuito e você pode experimentar a primeira entrada de graça. Para continuar com entradas ilimitadas, há a assinatura Spokn Pro, mensal ou anual, com 7 dias de teste grátis, que pode ser cancelada quando você quiser.",
-      "faq_devices_a": "O Spokn está disponível para celulares Android, na Google Play. A versão para iPhone está em preparação para a App Store.",
+      "source_note": "Informações do aplicativo conforme as páginas oficiais na Google Play e na App Store.",
+      "faq_free_a": "O download é gratuito e você pode experimentar a primeira entrada de graça. Para continuar com entradas ilimitadas, há a assinatura Spokn Pro, mensal ou anual, que pode ser cancelada quando você quiser.",
+      "faq_devices_a": "O Spokn está disponível para celulares Android, na Google Play, e para iPhone com iOS 18.2 ou mais recente, na App Store.",
       "privacy_summary": "As suas entradas ficam no seu celular. O áudio é enviado apenas para gerar a transcrição e o resumo e depois é descartado: ele nunca é armazenado nos nossos servidores, e não usamos o seu diário para publicidade."
     },
     "nalu": {
       "name": "Nalu",
-      "card": "Acompanhe a menstruação, o período fértil e o anticoncepcional, com os seus dados criptografados só no seu celular, sem conta e sem anúncios.",
+      "card": "Acompanhe a menstruação, o período fértil e o anticoncepcional, com os seus dados criptografados só no seu celular, sem precisar criar conta.",
       "badges": [
-        "Em breve",
-        "Gratuito",
-        "Sem anúncios",
+        "Download gratuito",
+        "Contém anúncios",
+        "Nalu Plus: sem anúncios",
         "Sem precisar criar conta",
         "Dados só no seu celular",
-        "Android e iPhone"
+        "Lojas: Google Play e App Store"
       ],
       "lead": "Seu ciclo, com leveza. Saiba quando vêm a próxima menstruação e o período fértil, registre como você se sente e entenda o seu corpo, sem medo de os seus dados serem vendidos.",
       "about": [
         "O Nalu é um app de acompanhamento do ciclo menstrual. Com um toque você marca o início da menstruação, e o app calcula a próxima, a ovulação e o período fértil a partir do seu próprio histórico, mostrando o nível de confiança de cada previsão. No dia a dia, você registra fluxo, sintomas, humor e o seu anticoncepcional em poucos toques.",
-        "A privacidade é a promessa central: tudo fica criptografado no seu celular, sem conta, sem servidor e sem anúncios. O Nalu é um app de bem-estar e autoconhecimento, não um app de saúde. As previsões são estimativas e não servem como método contraceptivo."
+        "A privacidade é a promessa central: tudo fica criptografado no seu celular, sem conta e sem servidor para os seus registros. Os anúncios nunca usam os dados do seu ciclo. O Nalu é um app de bem-estar e autoconhecimento, não um app de saúde. As previsões são estimativas e não servem como método contraceptivo."
       ],
       "audience": [
         "Quem menstrua e quer saber quando vem o próximo ciclo",
@@ -693,29 +693,36 @@
         },
         {
           "title": "Privado de verdade",
-          "text": "Sem conta e sem anúncios, com os dados criptografados no celular, bloqueio por PIN ou biometria, exportação em CSV e um botão para apagar tudo."
+          "text": "Sem conta, com os dados criptografados no celular, bloqueio por PIN ou biometria, exportação em CSV e um botão para apagar tudo."
         }
       ],
-      "versions_note": "Todos os recursos do Nalu são gratuitos e sem anúncios. O Nalu Premium, opcional, chega depois do lançamento.",
+      "versions_note": "Todos os recursos do Nalu são gratuitos. O Nalu Plus, opcional, remove os anúncios.",
       "free_price": "R$ 0",
       "free_items": [
         "Previsões, calendário e estatísticas do ciclo",
         "Registro do dia e acompanhamento do anticoncepcional",
         "Lembretes, bloqueio do app, exportação em CSV e exclusão dos dados",
-        "Sem anúncios e sem precisar criar conta"
+        "Sem precisar criar conta, com alguns anúncios não personalizados"
       ],
-      "paid_price": "Nalu Premium · em breve",
+      "paid_price": "Nalu Plus · mensal, anual ou vitalício",
       "paid_items": [
-        "Backup automático com criptografia de ponta a ponta",
-        "Estatísticas avançadas: sintomas e humor por fase do ciclo",
-        "7 dias de teste grátis",
-        "Registro, calendário, previsões, lembretes, exportação e exclusão dos dados continuam grátis para sempre"
+        "Sem anúncios",
+        "Todos os recursos da versão gratuita",
+        "7 dias de teste grátis no plano anual, para novos assinantes",
+        "Preços no app, na sua moeda, antes da compra",
+        "Cancele a assinatura quando quiser, na Google Play ou na App Store; o plano vitalício é uma compra única"
       ],
-      "screenshots": [],
-      "source_note": "O Nalu está em fase final de desenvolvimento. Os recursos descritos podem mudar até o lançamento.",
-      "faq_free_a": "Sim. Todos os recursos do Nalu são gratuitos e o app não tem anúncios. No futuro, haverá o Nalu Premium, opcional, com backup criptografado e estatísticas avançadas. O registro, o calendário, as previsões, os lembretes, a exportação e a exclusão dos dados continuarão grátis.",
-      "faq_devices_a": "O Nalu será lançado para celulares Android 10 ou mais recente, na Google Play, e para iPhone com iOS 16 ou mais recente, na App Store. O app funciona em português, inglês, espanhol, francês e alemão.",
-      "privacy_summary": "Os seus registros ficam criptografados só no seu celular. O Nalu não tem conta nem servidor para os seus dados, não exibe anúncios e nunca vende ou compartilha informações sobre o seu ciclo."
+      "screenshots": [
+        "Saiba quando sua menstruação vem",
+        "Todo o seu ciclo num calendário",
+        "Registre como você está em segundos",
+        "Entenda o ritmo do seu corpo",
+        "Seu anticoncepcional em dia"
+      ],
+      "source_note": "Informações do aplicativo conforme as páginas oficiais na Google Play e na App Store.",
+      "faq_free_a": "Sim. O download e todos os recursos do Nalu são gratuitos: registro, calendário, previsões, estatísticas, lembretes, exportação e exclusão dos dados. O app exibe alguns anúncios em banner, não personalizados, que nunca usam os dados do seu ciclo. Para remover os anúncios, há o Nalu Plus, opcional, nos planos mensal, anual ou vitalício.",
+      "faq_devices_a": "O Nalu está disponível para celulares com Android 10 ou mais recente, na Google Play, e para iPhone com iOS 16 ou mais recente, na App Store. O app funciona em português, inglês, espanhol, francês e alemão.",
+      "privacy_summary": "Os seus registros ficam criptografados só no seu celular. O Nalu não tem conta nem servidor para os seus dados, nunca vende ou compartilha informações sobre o seu ciclo e nunca as usa para anúncios. Também não há backup: se você trocar ou perder o celular, ou desinstalar o app, os registros se perdem. Para guardar uma cópia, exporte em CSV."
     },
     "votu": {
       "name": "Votu",
@@ -796,12 +803,12 @@
       "name": "Sereno",
       "card": "Sons para dormir que você mesmo mistura, com um timer que baixa o som devagar. Sem anúncios, sem conta e sem coletar dados.",
       "badges": [
-        "Em breve",
         "Gratuito",
         "Sem anúncios",
         "Sem conta",
         "Nenhum dado coletado",
-        "Android e iPhone"
+        "Loja: Google Play",
+        "iPhone em breve"
       ],
       "lead": "Durma com som de chuva, de mar ou de ventilador. Misture os sons que você gosta, ligue o timer e deixe o som baixar sozinho.",
       "about": [
@@ -854,22 +861,28 @@
         "Sem compras no app",
         "Nunca terá anúncios"
       ],
-      "screenshots": [],
-      "source_note": "O Sereno está chegando à Google Play e à App Store.",
+      "screenshots": [
+        "Durma com som de chuva",
+        "Misture do seu jeito",
+        "Um timer que não acorda você",
+        "Suas misturas a um toque",
+        "Sem anúncios, sem conta, nada coletado"
+      ],
+      "source_note": "Informações do aplicativo conforme a página oficial na Google Play.",
       "faq_free_a": "Sim. O Sereno é gratuito, com todos os recursos, sem anúncios e sem compras no app.",
-      "faq_devices_a": "O Sereno é para celulares Android com Android 10 ou mais novo, na Google Play, e para iPhones com iOS 16 ou mais novo, na App Store. Funciona em português, inglês, espanhol, francês, alemão e italiano.",
+      "faq_devices_a": "O Sereno está disponível para celulares com Android 10 ou mais novo, na Google Play. A versão para iPhone (iOS 16 ou mais novo) chega em breve à App Store. Funciona em português, inglês, espanhol, francês, alemão e italiano.",
       "privacy_summary": "O Sereno não coleta nenhum dado. Não tem conta, não tem anúncios e não usa a internet: suas misturas e configurações ficam no seu celular."
     },
     "norte": {
       "name": "Norte",
       "card": "Bússola e nível de bolha com norte verdadeiro, coordenadas e altitude. Sem anúncios, sem conta e sem coletar dados.",
       "badges": [
-        "Em breve",
         "Gratuito",
         "Sem anúncios",
         "Sem conta",
         "Localização fica no celular",
-        "Android e iPhone"
+        "Loja: Google Play",
+        "iPhone em breve"
       ],
       "lead": "Ache o norte na hora. Uma bússola precisa que abre direto, com norte verdadeiro, suas coordenadas e nível de bolha, e nenhum anúncio.",
       "about": [
@@ -922,10 +935,15 @@
         "Sem compras no app",
         "Nunca terá anúncios"
       ],
-      "screenshots": [],
-      "source_note": "O Norte está chegando à Google Play e à App Store.",
+      "screenshots": [
+        "Ache o norte, sem anúncios",
+        "Coordenadas a um toque",
+        "Nível de bolha preciso",
+        "Fica verde quando está nivelado"
+      ],
+      "source_note": "Informações do aplicativo conforme a página oficial na Google Play.",
       "faq_free_a": "Sim. O Norte é gratuito, com todos os recursos, sem anúncios e sem compras no app.",
-      "faq_devices_a": "O Norte é para celulares Android com Android 10 ou mais novo, na Google Play, e para iPhones com iOS 16 ou mais novo, na App Store. O celular precisa ter magnetômetro (sensor de bússola). Funciona em português, inglês, espanhol, francês, alemão e italiano.",
+      "faq_devices_a": "O Norte está disponível para celulares com Android 10 ou mais novo, na Google Play. A versão para iPhone (iOS 16 ou mais novo) chega em breve à App Store. O celular precisa ter magnetômetro (sensor de bússola). Funciona em português, inglês, espanhol, francês, alemão e italiano.",
       "privacy_summary": "O Norte não coleta nenhum dado. A localização só é usada no seu celular, com o app aberto, e nunca é enviada."
     }
   },
