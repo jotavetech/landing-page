@@ -25,11 +25,12 @@
     "action_url": "https://formsubmit.co/ajax/contato@jotavetech.com",
     "subject": "Nova mensagem pelo site Jotave Tech"
   },
-  "_apps_comment": "Por aplicativo: screenshots = quantidade de imagens em src/static/img/apps/<app>/ (screen-1 é a do topo da página); gallery = quais aparecem em \"Telas do aplicativo\"; support_email = e-mail citado na página e nas políticas do app (vazio: usa company.email).",
+  "_apps_comment": "Por aplicativo: web_app = endereço da versão para navegador (vazio: sem botão; o texto do botão é web_cta em content/i18n); screenshots = quantidade de imagens em src/static/img/apps/<app>/ (screen-1 é a do topo da página); gallery = quais aparecem em \"Telas do aplicativo\"; support_email = e-mail citado na página e nas políticas do app (vazio: usa company.email).",
   "apps": {
     "gro": {
       "google_play": "https://play.google.com/store/apps/details?id=br.com.joaoov",
       "app_store": "",
+      "web_app": "",
       "screenshots": 7,
       "gallery": [
         2,
@@ -44,6 +45,7 @@
     "balanca-diaria": {
       "google_play": "https://play.google.com/store/apps/details?id=com.br.weightcontrol",
       "app_store": "https://apps.apple.com/app/id6830329187",
+      "web_app": "",
       "screenshots": 7,
       "gallery": [
         2,
@@ -58,6 +60,7 @@
     "spokn": {
       "google_play": "https://play.google.com/store/apps/details?id=com.br.spokn",
       "app_store": "https://apps.apple.com/app/id6831117555",
+      "web_app": "",
       "screenshots": 4,
       "gallery": [
         2,
@@ -69,6 +72,7 @@
     "nalu": {
       "google_play": "https://play.google.com/store/apps/details?id=com.jotavetech.nalu",
       "app_store": "https://apps.apple.com/app/id6828982912",
+      "web_app": "",
       "screenshots": 5,
       "gallery": [
         2,
@@ -81,6 +85,7 @@
     "votu": {
       "google_play": "",
       "app_store": "",
+      "web_app": "https://votu.jotavetech.com/app/",
       "screenshots": 5,
       "gallery": [
         2,
@@ -93,6 +98,7 @@
     "sereno": {
       "google_play": "https://play.google.com/store/apps/details?id=com.jotavetech.sereno",
       "app_store": "",
+      "web_app": "",
       "screenshots": 5,
       "gallery": [
         2,
@@ -105,6 +111,7 @@
     "norte": {
       "google_play": "https://play.google.com/store/apps/details?id=com.jotavetech.norte",
       "app_store": "",
+      "web_app": "",
       "screenshots": 4,
       "gallery": [
         2,
