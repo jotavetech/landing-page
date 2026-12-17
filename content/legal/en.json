@@ -1104,7 +1104,7 @@
   },
   "votu": {
     "privacy": {
-      "updated": "December 1, 2026",
+      "updated": "December 17, 2026",
       "summary": [
         "Hosts who create elections need an account (Google, Apple or e-mail). Voters don't: a guest name is enough.",
         "Nobody, not even the host, sees who you voted for. We only store that you voted in each category, to prevent double voting.",
@@ -1133,6 +1133,7 @@
             "A record that each voter voted in each category and the count per nominee: to prevent double voting and tally the result (performance of contract). We don't store who each person voted for alongside their identity.",
             "IP address of wrong password attempts, for up to 2 days: to stop anyone guessing an election's password (legitimate interest, security).",
             "Subscribed plan, reported by RevenueCat, Google Play or the App Store: to unlock paid features (performance of contract).",
+            "For purchases in the browser, receipt e-mail, country and card details, handled by RevenueCat and Stripe: to charge you and send the receipt (performance of contract). We never receive or store your card number.",
             "Technical crash data and aggregate usage (Firebase Crashlytics and Analytics), with an opaque identifier: to fix bugs and improve the app (legitimate interest).",
             "Advertising identifier, only on the free plan and according to your consent (Google AdMob): to show ads on the home and settings screens (consent, art. 7, I)."
           ]
@@ -1155,7 +1156,7 @@
         {
           "h": "Who else processes data",
           "p": [
-            "We use processors acting on our behalf: Supabase (database, sign-in and files, São Paulo region), Google Cloud Run (server, São Paulo), Firebase (Crashlytics and Analytics), Google Cloud Text-to-Speech and Vertex AI (AI voice and reading photos of lists, Premium only), RevenueCat, Google Play and the App Store (payments) and Google AdMob (ads on the free plan). Some may process data outside Brazil, with the safeguards of art. 33 of the LGPD."
+            "We use processors acting on our behalf: Supabase (database, sign-in and files, São Paulo region), Google Cloud Run (server, São Paulo), Firebase (Crashlytics and Analytics), Google Cloud Text-to-Speech and Vertex AI (AI voice and reading photos of lists, Premium only), RevenueCat, Stripe, Google Play and the App Store (payments) and Google AdMob (ads on the free plan). Some may process data outside Brazil, with the safeguards of art. 33 of the LGPD."
           ],
           "items": []
         },
@@ -1191,11 +1192,11 @@
       ]
     },
     "terms": {
-      "updated": "December 1, 2026",
+      "updated": "December 17, 2026",
       "summary": [
         "{app} is for fun votes, like Best of the Year. It is not for official elections or votes with legal effect.",
         "You need an account and must be 18 to create elections. Only use photos and names of people with their permission.",
-        "Paid plans are billed by Google Play or the App Store. Voters never pay. Questions: {email}."
+        "Paid plans are billed by Google Play, the App Store or, in the browser, by us on your card. Voters never pay. Questions: {email}."
       ],
       "sections": [
         {
@@ -1230,7 +1231,10 @@
         {
           "h": "Paid plans",
           "p": [
-            "Plus, Premium and the event pass are billed by Google Play or the App Store, which handle renewal, cancellation and refunds. The event pass applies to a single election."
+            "In the apps, the plans and the event pass are billed by Google Play or the App Store, which handle renewal, cancellation and refunds.",
+            "In the browser, we charge your card ourselves, through RevenueCat and Stripe, and the charge shows as JOTAVETECH on your statement. Subscriptions renew automatically for the period you chose until you cancel, using the link in the receipt e-mail; access continues until the end of the period already paid.",
+            "For purchases in the browser, you can change your mind within 7 days and get your money back (art. 49 of Brazil's Consumer Protection Code): write to {email} from your account's e-mail.",
+            "The event pass applies to a single election."
           ],
           "items": []
         },

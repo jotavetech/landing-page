@@ -1104,7 +1104,7 @@
   },
   "votu": {
     "privacy": {
-      "updated": "1 de dezembro de 2026",
+      "updated": "17 de dezembro de 2026",
       "summary": [
         "Quem cria eleições precisa de conta (Google, Apple ou e-mail). Quem vota não precisa: um nome de convidado basta.",
         "Ninguém, nem quem organizou, vê em quem você votou. Guardamos só que você votou em cada categoria, para impedir voto duplo.",
@@ -1133,6 +1133,7 @@
             "Registro de que cada votante votou em cada categoria e a contagem por candidato: para impedir voto duplo e apurar o resultado (execução de contrato). Não guardamos em quem cada pessoa votou junto com a sua identidade.",
             "Endereço IP de tentativas de senha erradas, por até 2 dias: para impedir que alguém adivinhe a senha de uma eleição (legítimo interesse, segurança).",
             "Plano assinado, informado pela RevenueCat, Google Play ou App Store: para liberar os recursos pagos (execução de contrato).",
+            "Em compras no navegador, e-mail do recibo, país e dados do cartão, tratados pela RevenueCat e pela Stripe: para cobrar e enviar o recibo (execução de contrato). Não recebemos nem guardamos o número do cartão.",
             "Dados técnicos de falhas e de uso agregado (Firebase Crashlytics e Analytics), com um identificador opaco: para corrigir erros e melhorar o app (legítimo interesse).",
             "Identificador de publicidade, só no plano gratuito e conforme o seu consentimento (Google AdMob): para exibir anúncios na tela inicial e nos ajustes (consentimento, art. 7º, I)."
           ]
@@ -1155,7 +1156,7 @@
         {
           "h": "Quem mais trata os dados",
           "p": [
-            "Usamos operadores que tratam dados em nosso nome: Supabase (banco de dados, login e arquivos, na região de São Paulo), Google Cloud Run (servidor, em São Paulo), Firebase (Crashlytics e Analytics), Google Cloud Text-to-Speech e Vertex AI (voz com IA e leitura de fotos de listas, só no Premium), RevenueCat, Google Play e App Store (pagamentos) e Google AdMob (anúncios no plano gratuito). Alguns podem tratar dados fora do Brasil, com as salvaguardas do art. 33 da LGPD."
+            "Usamos operadores que tratam dados em nosso nome: Supabase (banco de dados, login e arquivos, na região de São Paulo), Google Cloud Run (servidor, em São Paulo), Firebase (Crashlytics e Analytics), Google Cloud Text-to-Speech e Vertex AI (voz com IA e leitura de fotos de listas, só no Premium), RevenueCat, Stripe, Google Play e App Store (pagamentos) e Google AdMob (anúncios no plano gratuito). Alguns podem tratar dados fora do Brasil, com as salvaguardas do art. 33 da LGPD."
           ],
           "items": []
         },
@@ -1191,11 +1192,11 @@
       ]
     },
     "terms": {
-      "updated": "1 de dezembro de 2026",
+      "updated": "17 de dezembro de 2026",
       "summary": [
         "O {app} serve para votações divertidas, como os Melhores do Ano. Não serve para eleições oficiais ou votações com efeito legal.",
         "Para criar eleições é preciso ter conta e 18 anos. Você só pode usar fotos e nomes de pessoas com a permissão delas.",
-        "Os planos pagos são cobrados pela Google Play ou pela App Store. Quem vota nunca paga. Dúvidas: {email}."
+        "Os planos pagos são cobrados pela Google Play, pela App Store ou, no navegador, no cartão por nós. Quem vota nunca paga. Dúvidas: {email}."
       ],
       "sections": [
         {
@@ -1230,7 +1231,10 @@
         {
           "h": "Planos pagos",
           "p": [
-            "O Plus, o Premium e o passe de evento são cobrados pela Google Play ou pela App Store, que cuidam da renovação, do cancelamento e do reembolso. O passe de evento vale para uma única eleição."
+            "Nos apps, os planos e o passe de evento são cobrados pela Google Play ou pela App Store, que cuidam da renovação, do cancelamento e do reembolso.",
+            "No navegador, a cobrança é feita por nós, no cartão, com a RevenueCat e a Stripe, e aparece como JOTAVETECH na fatura. As assinaturas renovam automaticamente, pelo período escolhido, até você cancelar pelo link no e-mail do recibo; o acesso continua até o fim do período já pago.",
+            "Em compras no navegador, você pode desistir em até 7 dias e receber o valor de volta (art. 49 do Código de Defesa do Consumidor): escreva para {email} do e-mail da sua conta.",
+            "O passe de evento vale para uma única eleição."
           ],
           "items": []
         },
