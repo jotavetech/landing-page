@@ -260,7 +260,7 @@
   },
   "balanca-diaria": {
     "privacy": {
-      "updated": "December 16, 2026",
+      "updated": "December 17, 2026",
       "summary": [
         "Your weight entries, goals, measurements and profile stay on your phone, and the app works offline. Creating an account is optional.",
         "If you create an account, your data is copied to the cloud for backup and sync. Progress photos never leave the device.",
@@ -271,7 +271,7 @@
         {
           "h": "Who we are and who this policy applies to",
           "p": [
-            "This policy explains how the {app} (Daily Scale) app handles personal data. {app} is developed and published by {company} ({brand}), Brazilian company registration (CNPJ) {cnpj}, based at {address}, Brazil, which acts as the data controller under the Brazilian General Data Protection Law (Law No. 13,709/2018, LGPD) and, where applicable, the EU General Data Protection Regulation (GDPR).",
+            "This policy explains how the {app} app handles personal data. {app} is developed and published by {company} ({brand}), Brazilian company registration (CNPJ) {cnpj}, based at {address}, Brazil, which acts as the data controller under the Brazilian General Data Protection Law (Law No. 13,709/2018, LGPD) and, where applicable, the EU General Data Protection Regulation (GDPR).",
             "This policy applies to the {app} apps for Android and iPhone, in every version and language, and should be read together with the {app} Terms of Use."
           ],
           "items": []
@@ -425,7 +425,7 @@
       ]
     },
     "terms": {
-      "updated": "December 16, 2026",
+      "updated": "December 17, 2026",
       "summary": [
         "{app} helps you follow your weight but does not replace medical or nutritional advice.",
         "Your data is yours and stays on your phone; account, backup and sync are optional and free.",
@@ -436,7 +436,7 @@
         {
           "h": "Acceptance",
           "p": [
-            "These Terms of Use govern the use of the {app} (Daily Scale) app, developed by {company} ({brand}), CNPJ {cnpj}. By downloading or using {app}, you agree to these terms and to the {app} Privacy Policy. If you don't agree, don't use the app."
+            "These Terms of Use govern the use of the {app} app, developed by {company} ({brand}), CNPJ {cnpj}. By downloading or using {app}, you agree to these terms and to the {app} Privacy Policy. If you don't agree, don't use the app."
           ],
           "items": []
         },

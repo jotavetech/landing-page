@@ -66,7 +66,7 @@
   "pages": {
     "home": {
       "title": "Jotave Tech · Soluções mobile e aplicativos",
-      "description": "A Jotave Tech ajuda a sistematizar ideias e processos no celular e desenvolve aplicativos próprios, como Spokn, Balança Diária, GRO, Nalu e Votu.",
+      "description": "A Jotave Tech ajuda a sistematizar ideias e processos no celular e desenvolve aplicativos próprios, como Spokn, Balu, GRO, Nalu e Votu.",
       "eyebrow": "Soluções mobile de outro nível",
       "h1": "Ideias e processos que cabem no seu celular.",
       "lead": "A Jotave Tech ajuda a sistematizar ideias e processos em dispositivos móveis e desenvolve aplicativos próprios, disponíveis na Google Play e na App Store, em versões gratuitas e pagas.",
@@ -90,7 +90,7 @@
     },
     "products": {
       "title": "Produtos · Jotave Tech",
-      "description": "Conheça os aplicativos da Jotave Tech: Spokn, Balança Diária, GRO, Nalu, Votu, Sereno e Norte, com versões gratuitas e pagas.",
+      "description": "Conheça os aplicativos da Jotave Tech: Spokn, Balu, GRO, Nalu, Votu, Sereno e Norte, com versões gratuitas e pagas.",
       "crumb": "Produtos",
       "h1": "Nossos produtos",
       "lead": "Aplicativos criados e mantidos pela Jotave Tech, disponíveis para download na Google Play e na App Store, em versões gratuitas e pagas.",
@@ -230,7 +230,7 @@
       "history": [
         "A Jotave Tech nasceu do encontro entre o desejo de empreender e a paixão de João Vitor pela lógica da programação. Foi na tecnologia que ele encontrou uma forma de transformar raciocínio em criação: entender um problema, organizar suas partes e construir uma solução.",
         "O nome carrega essa origem. JOTAVE une JOTA, o nome da letra J, e VE, o nome da letra V: uma referência às iniciais de João Vitor e à identidade de quem deu início à empresa. Desde o começo, a proposta foi construir algo próprio, com uma marca e um caminho próprios.",
-        "Esse caminho começou a ganhar forma com os primeiros aplicativos da Jotave Tech: Spokn, Balança Diária, GRO, Nalu e Votu. Eles inauguram um portfólio em expansão, criado a partir de novas ideias e necessidades que podem ganhar vida no celular.",
+        "Esse caminho começou a ganhar forma com os primeiros aplicativos da Jotave Tech: Spokn, Balu, GRO, Nalu e Votu. Eles inauguram um portfólio em expansão, criado a partir de novas ideias e necessidades que podem ganhar vida no celular.",
         "A Jotave Tech segue avançando nessa direção: desenvolvendo seus próprios produtos e ajudando outras pessoas a transformar ideias e processos em soluções para celular. Uma trajetória que começou com a lógica da programação e continua crescendo a cada novo projeto."
       ],
       "mvv_h2": "Missão, visão e valores",
@@ -296,13 +296,13 @@
           "title": "Produtos",
           "items": [
             {
-              "q": "O que são o Spokn, o Balança Diária, o GRO, o Nalu e o Votu?",
-              "a": "São aplicativos da Jotave Tech. O Spokn é um diário de voz: você fala sobre o seu dia e a IA transcreve e resume. O Balança Diária ajuda a registrar o peso diariamente e a criar metas para alcançar o peso ideal. O GRO (Gestor de Riscos Ocupacionais) auxilia o profissional de SST no levantamento ambiental. O Nalu acompanha o ciclo menstrual, com previsões, registro do dia e lembretes do anticoncepcional, e guarda os dados só no celular. O Votu cria votações de Melhores do Ano para a família ou a turma, com link para votar e uma cerimônia para revelar os vencedores.",
+              "q": "O que são o Spokn, o Balu, o GRO, o Nalu e o Votu?",
+              "a": "São aplicativos da Jotave Tech. O Spokn é um diário de voz: você fala sobre o seu dia e a IA transcreve e resume. O Balu ajuda a registrar o peso diariamente e a criar metas para alcançar o peso ideal. O GRO (Gestor de Riscos Ocupacionais) auxilia o profissional de SST no levantamento ambiental. O Nalu acompanha o ciclo menstrual, com previsões, registro do dia e lembretes do anticoncepcional, e guarda os dados só no celular. O Votu cria votações de Melhores do Ano para a família ou a turma, com link para votar e uma cerimônia para revelar os vencedores.",
               "links": "products"
             },
             {
               "q": "Os aplicativos estão disponíveis para Android e iPhone?",
-              "a": "O Spokn, o Balança Diária e o Nalu estão disponíveis para Android, na Google Play, e para iPhone, na App Store. O GRO, o Sereno e o Norte estão disponíveis para Android, na Google Play, e as versões para iPhone chegarão em breve à App Store. O Votu já funciona no navegador e será lançado em breve para Android e iPhone."
+              "a": "O Spokn, o Balu e o Nalu estão disponíveis para Android, na Google Play, e para iPhone, na App Store. O GRO, o Sereno e o Norte estão disponíveis para Android, na Google Play, e as versões para iPhone chegarão em breve à App Store. O Votu já funciona no navegador e será lançado em breve para Android e iPhone."
             }
           ]
         },
@@ -500,7 +500,7 @@
       "privacy_summary": "Os dados do levantamento ficam salvos no seu celular. Eles só saem do aparelho quando você pede o relatório: o servidor monta o arquivo .docx, envia para o e-mail informado e não guarda uma cópia."
     },
     "balanca-diaria": {
-      "name": "Balança Diária",
+      "name": "Balu",
       "card": "Registre o peso em segundos, veja a tendência real no gráfico e acompanhe metas, IMC e medidas, com os dados guardados no seu celular.",
       "badges": [
         "Download gratuito",
@@ -509,11 +509,11 @@
         "Funciona sem internet",
         "Lojas: Google Play e App Store"
       ],
-      "lead": "O peso oscila todo dia. O Balança Diária filtra essas oscilações e mostra a tendência: para onde o seu peso está indo de verdade.",
+      "lead": "O peso oscila todo dia. O Balu filtra essas oscilações e mostra a tendência: para onde o seu peso está indo de verdade.",
       "about": [
-        "O Balança Diária ajuda você a acompanhar o peso com calma. Registrar leva poucos toques, e o app calcula a tendência, uma média que suaviza as variações do dia a dia (água, sal, horário), para que o gráfico, as metas e as estatísticas mostrem a sua evolução real.",
+        "O Balu ajuda você a acompanhar o peso com calma. Registrar leva poucos toques, e o app calcula a tendência, uma média que suaviza as variações do dia a dia (água, sal, horário), para que o gráfico, as metas e as estatísticas mostrem a sua evolução real.",
         "Funciona 100% sem internet, e os seus dados ficam no seu celular. Se quiser, crie uma conta gratuita para ter backup e usar em mais de um aparelho.",
-        "Os textos são neutros e sem culpa: o app mostra “+0,4 kg nesta semana”, nunca “você engordou”. O Balança Diária não substitui orientação médica."
+        "Os textos são neutros e sem culpa: o app mostra “+0,4 kg nesta semana”, nunca “você engordou”. O Balu não substitui orientação médica."
       ],
       "audience": [
         "Quem quer acompanhar o próprio peso sem se preocupar com as oscilações diárias",
@@ -572,7 +572,7 @@
       ],
       "source_note": "Informações do aplicativo conforme as páginas oficiais na Google Play e na App Store, onde ele se chama Balu: Balança Diária.",
       "faq_free_a": "Sim, o download é gratuito, e o plano gratuito tem um banner de anúncio discreto. O Balu Plus remove os anúncios e libera recursos avançados, nos planos mensal ou anual, com 7 dias de teste grátis no anual.",
-      "faq_devices_a": "O Balança Diária está disponível para celulares Android, na Google Play, e para iPhone com iOS 16 ou mais recente, na App Store. Nas lojas, ele se chama Balu: Balança Diária.",
+      "faq_devices_a": "O Balu está disponível para celulares Android, na Google Play, e para iPhone com iOS 16 ou mais recente, na App Store. Nas lojas, procure por Balu: Balança Diária.",
       "privacy_summary": "Os seus registros ficam no seu celular e o app funciona sem internet. Os dados só vão para a nuvem se você criar uma conta para ter backup e sincronização, e as fotos de progresso nunca saem do aparelho."
     },
     "spokn": {

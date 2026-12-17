@@ -66,7 +66,7 @@
   "pages": {
     "home": {
       "title": "Jotave Tech · Mobile solutions and apps",
-      "description": "Jotave Tech helps turn ideas and processes into mobile apps and develops its own apps, such as Spokn, Balança Diária, GRO, Nalu and Votu.",
+      "description": "Jotave Tech helps turn ideas and processes into mobile apps and develops its own apps, such as Spokn, Balu, GRO, Nalu and Votu.",
       "eyebrow": "Next-level mobile solutions",
       "h1": "Ideas and processes that fit in your phone.",
       "lead": "Jotave Tech helps systematize ideas and processes on mobile devices and develops its own apps, available on Google Play and the App Store, in free and paid versions.",
@@ -90,7 +90,7 @@
     },
     "products": {
       "title": "Products · Jotave Tech",
-      "description": "Meet the Jotave Tech apps: Spokn, Balança Diária, GRO, Nalu, Votu, Sereno and Norte, in free and paid versions.",
+      "description": "Meet the Jotave Tech apps: Spokn, Balu, GRO, Nalu, Votu, Sereno and Norte, in free and paid versions.",
       "crumb": "Products",
       "h1": "Our products",
       "lead": "Apps built and maintained by Jotave Tech, available for download on Google Play and the App Store, in free and paid versions.",
@@ -230,7 +230,7 @@
       "history": [
         "Jotave Tech was born from the meeting of a desire to build a business and João Vitor’s passion for the logic of programming. In technology, he found a way to turn reasoning into creation: understanding a problem, organizing its parts and building a solution.",
         "The name carries that origin. JOTAVE combines JOTA, the Portuguese name of the letter J, and VE, the Portuguese name of the letter V: a reference to João Vitor’s initials and to the identity of the person who started the company. From the beginning, the goal was to build something of its own, with its own brand and its own path.",
-        "That path began to take shape with Jotave Tech’s first apps: Spokn, Balança Diária, GRO, Nalu and Votu. They open a growing portfolio, created from new ideas and needs that can come to life on a phone.",
+        "That path began to take shape with Jotave Tech’s first apps: Spokn, Balu, GRO, Nalu and Votu. They open a growing portfolio, created from new ideas and needs that can come to life on a phone.",
         "Jotave Tech keeps moving in that direction: developing its own products and helping other people turn ideas and processes into mobile solutions. A journey that began with the logic of programming and keeps growing with each new project."
       ],
       "mvv_h2": "Mission, vision and values",
@@ -296,13 +296,13 @@
           "title": "Products",
           "items": [
             {
-              "q": "What are Spokn, Balança Diária, GRO, Nalu and Votu?",
-              "a": "They are Jotave Tech apps. Spokn is a voice journal: you talk about your day and AI transcribes and summarizes it. Balança Diária helps you record your weight every day and set goals to reach your ideal weight. GRO (Occupational Risk Manager) helps occupational safety and health professionals carry out environmental surveys. Nalu tracks the menstrual cycle, with predictions, a daily log and contraceptive reminders, and keeps the data on the phone only. Votu runs Best of the Year votes for families and friend groups, with a link to vote and a ceremony to reveal the winners.",
+              "q": "What are Spokn, Balu, GRO, Nalu and Votu?",
+              "a": "They are Jotave Tech apps. Spokn is a voice journal: you talk about your day and AI transcribes and summarizes it. Balu helps you record your weight every day and set goals to reach your ideal weight. GRO (Occupational Risk Manager) helps occupational safety and health professionals carry out environmental surveys. Nalu tracks the menstrual cycle, with predictions, a daily log and contraceptive reminders, and keeps the data on the phone only. Votu runs Best of the Year votes for families and friend groups, with a link to vote and a ceremony to reveal the winners.",
               "links": "products"
             },
             {
               "q": "Are the apps available for Android and iPhone?",
-              "a": "Spokn, Balança Diária and Nalu are available for Android on Google Play and for iPhone on the App Store. GRO, Sereno and Norte are available for Android on Google Play, and their iPhone versions are coming soon to the App Store. Votu already works in the browser and will launch soon for Android and iPhone."
+              "a": "Spokn, Balu and Nalu are available for Android on Google Play and for iPhone on the App Store. GRO, Sereno and Norte are available for Android on Google Play, and their iPhone versions are coming soon to the App Store. Votu already works in the browser and will launch soon for Android and iPhone."
             }
           ]
         },
@@ -500,7 +500,7 @@
       "privacy_summary": "Survey data is saved on your phone. It only leaves the device when you request the report: the server builds the .docx file, sends it to the email you entered and doesn't keep a copy."
     },
     "balanca-diaria": {
-      "name": "Balança Diária",
+      "name": "Balu",
       "card": "Log your weight in seconds, see the real trend on the chart and follow goals, BMI and body measurements, with your data kept on your phone.",
       "badges": [
         "Free download",
@@ -509,11 +509,11 @@
         "Works offline",
         "Stores: Google Play and App Store"
       ],
-      "lead": "Weight goes up and down every day. Balança Diária (Daily Scale) filters out those swings and shows the trend: where your weight is really heading.",
+      "lead": "Weight goes up and down every day. Balu filters out those swings and shows the trend: where your weight is really heading.",
       "about": [
-        "Balança Diária helps you follow your weight calmly. Logging takes a few taps, and the app calculates the trend, an average that smooths out day-to-day swings (water, salt, time of day), so the chart, goals and statistics show your real progress.",
+        "Balu helps you follow your weight calmly. Logging takes a few taps, and the app calculates the trend, an average that smooths out day-to-day swings (water, salt, time of day), so the chart, goals and statistics show your real progress.",
         "It works 100% offline, and your data stays on your phone. If you want, create a free account for backup and to use it on more than one device.",
-        "The wording is neutral and guilt-free: the app says “+0.4 kg this week”, never “you gained weight”. Balança Diária does not replace medical advice."
+        "The wording is neutral and guilt-free: the app says “+0.4 kg this week”, never “you gained weight”. Balu does not replace medical advice."
       ],
       "audience": [
         "People who want to follow their weight without worrying about daily swings",
@@ -570,9 +570,9 @@
         "Body measurements",
         "Achievements and day streak"
       ],
-      "source_note": "App information from its official Google Play and App Store pages, where it is called Balu.",
+      "source_note": "App information from its official Google Play and App Store pages.",
       "faq_free_a": "Yes, the download is free, and the free plan has a discreet ad banner. Balu Plus removes the ads and unlocks advanced features, on monthly or yearly plans, with a 7-day free trial on the yearly one.",
-      "faq_devices_a": "Balança Diária is available for Android phones on Google Play and for iPhones running iOS 16 or newer on the App Store. In the stores it is called Balu.",
+      "faq_devices_a": "Balu is available for Android phones on Google Play and for iPhones running iOS 16 or newer on the App Store.",
       "privacy_summary": "Your entries stay on your phone and the app works offline. Data only goes to the cloud if you create an account for backup and sync, and progress photos never leave the device."
     },
     "spokn": {
