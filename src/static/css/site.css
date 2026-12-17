@@ -24,6 +24,8 @@ body{margin:0}
 .btn.pri{background:var(--navy);color:var(--bege)!important}
 .btn.out{border-color:var(--navy);color:var(--navy)!important;background:transparent}
 .btn.acc{background:var(--euc);color:var(--navy)!important}
+.badge{display:inline-flex;border-radius:8px}
+.badge img{display:block;height:52px;width:auto}
 .btn.lig{background:var(--bege);color:var(--navy)!important}
 .btn.olig{border-color:var(--bege);color:var(--bege)!important}
 .card.fcard{padding:40px}

@@ -28,9 +28,7 @@
     },
     "app_icon_alt": "Ícone do aplicativo {name}",
     "app_kind": "Aplicativo Jotave Tech",
-    "get_on_google_play": "Baixar na Google Play",
     "get_on_google_play_label": "Baixar o {name} na Google Play",
-    "get_on_app_store": "Baixar na App Store",
     "get_on_app_store_label": "Baixar o {name} na App Store",
     "coming_soon": "Em breve na Google Play e na App Store",
     "learn_more": "Conhecer o {name}",
@@ -304,7 +302,7 @@
             },
             {
               "q": "Os aplicativos estão disponíveis para Android e iPhone?",
-              "a": "O Spokn, o Balança Diária e o Nalu estão disponíveis para Android, na Google Play, e para iPhone, na App Store. O GRO, o Sereno e o Norte estão disponíveis para Android, na Google Play, e as versões para iPhone chegarão em breve à App Store. O Votu será lançado em breve para Android e iPhone."
+              "a": "O Spokn, o Balança Diária e o Nalu estão disponíveis para Android, na Google Play, e para iPhone, na App Store. O GRO, o Sereno e o Norte estão disponíveis para Android, na Google Play, e as versões para iPhone chegarão em breve à App Store. O Votu já funciona no navegador e será lançado em breve para Android e iPhone."
             }
           ]
         },
@@ -726,13 +724,14 @@
     },
     "votu": {
       "name": "Votu",
+      "web_cta": "Criar minha eleição",
       "card": "Crie a votação dos Melhores do Ano da família ou da turma, compartilhe um link e revele os vencedores como numa premiação.",
       "badges": [
-        "Em breve",
+        "Disponível no navegador",
         "Gratuito",
         "Votar não precisa de conta",
         "Votação anônima",
-        "Android, iPhone e navegador"
+        "Em breve: Android e iPhone"
       ],
       "lead": "Os Melhores do Ano, do seu jeito. Monte as categorias, coloque as fotos de quem concorre, mande o link no grupo e apresente os vencedores com rufar de tambores.",
       "about": [
@@ -794,9 +793,9 @@
         "Mande o link ou o QR code para a família",
         "Os resultados de todas as categorias"
       ],
-      "source_note": "O Votu chega em breve à Google Play e à App Store. Os recursos e preços descritos podem mudar até o lançamento.",
+      "source_note": "O Votu já funciona no navegador e chega em breve à Google Play e à App Store. Os planos pagos ainda não estão à venda, e os recursos e preços descritos podem mudar até lá.",
       "faq_free_a": "Sim. Criar eleições, votar e ver os resultados é grátis. O Votu Premium remove os anúncios e libera eleições sem limites, sons, importação de candidatos e a voz que anuncia os vencedores. Também há um passe para uma única eleição. Quem vota nunca paga.",
-      "faq_devices_a": "O Votu será lançado para Android, na Google Play, e para iPhone, na App Store. Para votar, basta abrir o link no navegador do celular ou do computador, sem instalar nada.",
+      "faq_devices_a": "O Votu já funciona no navegador, no celular ou no computador, e chega em breve à Google Play e à App Store. Para votar, basta abrir o link no navegador do celular ou do computador, sem instalar nada.",
       "privacy_summary": "Quem vota não precisa de conta e ninguém vê em quem cada pessoa votou. As fotos ficam em armazenamento privado, só aparecem para quem tem o link e podem ser apagadas a qualquer momento junto com a conta."
     },
     "sereno": {

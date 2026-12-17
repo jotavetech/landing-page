@@ -38,6 +38,12 @@
 <img class="appicon" src="{{ asset('img/apps/' ~ key ~ '/icon.webp') }}" width="{{ size }}" height="{{ size }}" alt="{{ t.ui.app_icon_alt | fmt(name=t.apps[key].name) }}" style="width:{{ size }}px;height:{{ size }}px;flex:none;border-radius:{{ radius }}px" decoding="async">
 {%- endmacro %}
 
-{% macro store_buttons(t, app, app_site, extra_style="") -%}
-<div class="btns"{% if extra_style %} style="{{ extra_style }}"{% endif %}>{% if not app_site.google_play and not app_site.app_store %}<p class="soon">{{ t.ui.coming_soon }}</p>{% endif %}{% if app_site.google_play %}<a class="btn pri" href="{{ app_site.google_play }}" target="_blank" rel="noopener" aria-label="{{ t.ui.get_on_google_play_label | fmt(name=app.name) }} {{ t.ui.new_tab }}">{{ svg('google-play') }} {{ t.ui.get_on_google_play }}</a>{% endif %}{% if app_site.app_store %}<a class="btn out" href="{{ app_site.app_store }}" target="_blank" rel="noopener" aria-label="{{ t.ui.get_on_app_store_label | fmt(name=app.name) }} {{ t.ui.new_tab }}">{{ t.ui.get_on_app_store }}</a>{% endif %}</div>
+{# Selos oficiais das lojas, no idioma da página. Não altere a arte: Google e Apple exigem o selo original. #}
+{% macro store_badge(asset, file, href, label) -%}
+<a class="badge" href="{{ href }}" target="_blank" rel="noopener"><img src="{{ asset('img/badges/' ~ file) }}" height="52" alt="{{ label }}" decoding="async"></a>
+{%- endmacro %}
+
+{# Botão da versão web (se houver) e selos das lojas. #}
+{% macro store_buttons(t, app, app_site, asset, lang, extra_style="") -%}
+<div class="btns"{% if extra_style %} style="{{ extra_style }}"{% endif %}>{% if app_site.web_app %}<a class="btn pri" href="{{ app_site.web_app }}">{{ app.web_cta }}</a>{% endif %}{% if not app_site.google_play and not app_site.app_store %}<p class="soon">{{ t.ui.coming_soon }}</p>{% endif %}{% if app_site.google_play %}{{ store_badge(asset, 'google-play-' ~ lang ~ '.png', app_site.google_play, (t.ui.get_on_google_play_label | fmt(name=app.name)) ~ ' ' ~ t.ui.new_tab) }}{% endif %}{% if app_site.app_store %}{{ store_badge(asset, 'app-store-' ~ lang ~ '.svg', app_site.app_store, (t.ui.get_on_app_store_label | fmt(name=app.name)) ~ ' ' ~ t.ui.new_tab) }}{% endif %}</div>
 {%- endmacro %}

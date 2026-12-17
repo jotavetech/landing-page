@@ -54,8 +54,11 @@ páginas e no rodapé, leva à página equivalente no outro idioma e a escolha f
 - **Avisos "Para aprovação" / "Para preencher"**: aparecem enquanto
   `"show_editorial_notes": true` em `content/site.json`. Mude para `false` quando os textos
   forem aprovados.
-- **Link da App Store**: preencha `apps.<app>.app_store` em `content/site.json`; o botão
-  "Baixar na App Store" aparece automaticamente.
+- **Links das lojas**: preencha `apps.<app>.google_play` e `apps.<app>.app_store` em
+  `content/site.json`; o selo oficial de cada loja aparece automaticamente, no idioma da página
+  (`src/static/img/badges/`, arte oficial da Google e da Apple: não altere).
+- **Versão para navegador**: preencha `apps.<app>.web_app` em `content/site.json` e o texto do botão em
+  `apps.<app>.web_cta` nos dois arquivos de `content/i18n/`. Hoje só o Votu tem.
 - **App ainda não lançado**: com `google_play` e `app_store` vazios, a página mostra "Em breve na
   Google Play e na App Store" no lugar dos botões. Com `screenshots` em `0`, o topo da página mostra
   o ícone do app e a seção "Telas do aplicativo" não aparece.
