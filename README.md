@@ -27,7 +27,7 @@ as ilustrações em pixels foram extraídos do próprio arquivo.
 | Início | `/pt-br/` | `/en/` |
 | Produtos | `/pt-br/produtos/` | `/en/products/` |
 | GRO | `/pt-br/produtos/gro/` | `/en/products/gro/` |
-| Balança Diária | `/pt-br/produtos/balanca-diaria/` | `/en/products/balanca-diaria/` |
+| Balu (endereço antigo mantido: as lojas e o app apontam para ele) | `/pt-br/produtos/balanca-diaria/` | `/en/products/balanca-diaria/` |
 | Spokn | `/pt-br/produtos/spokn/` | `/en/products/spokn/` |
 | Nalu | `/pt-br/produtos/nalu/` | `/en/products/nalu/` |
 | Soluções e possibilidades | `/pt-br/solucoes/` | `/en/solutions/` |
