@@ -83,8 +83,8 @@
       "support_email": "nalu@jotavetech.com"
     },
     "votu": {
-      "google_play": "",
-      "app_store": "",
+      "google_play": "https://play.google.com/store/apps/details?id=com.jotavetech.votu",
+      "app_store": "https://apps.apple.com/app/id6839755008",
       "web_app": "https://votu.jotavetech.com/app/",
       "screenshots": 5,
       "gallery": [

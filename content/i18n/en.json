@@ -302,7 +302,7 @@
             },
             {
               "q": "Are the apps available for Android and iPhone?",
-              "a": "Spokn, Balu and Nalu are available for Android on Google Play and for iPhone on the App Store. GRO, Sereno and Norte are available for Android on Google Play, and their iPhone versions are coming soon to the App Store. Votu already works in the browser and will launch soon for Android and iPhone."
+              "a": "Spokn, Balu, Nalu and Votu are available for Android on Google Play and for iPhone on the App Store. GRO, Sereno and Norte are available for Android on Google Play, and their iPhone versions are coming soon to the App Store. Votu also works in the browser."
             }
           ]
         },
@@ -727,11 +727,10 @@
       "web_cta": "Create my election",
       "card": "Run your family's or friends' Best of the Year vote: share a link, let everyone vote, then reveal the winners like an awards show.",
       "badges": [
-        "Available in your browser",
+        "Android, iPhone and browser",
         "Free",
         "No account needed to vote",
-        "Anonymous voting",
-        "Coming soon: Android and iPhone"
+        "Anonymous voting"
       ],
       "lead": "Best of the Year, your way. Set up the categories, add photos of the nominees, drop the link in the group chat and reveal the winners with a drum roll.",
       "about": [
@@ -793,9 +792,9 @@
         "Send the link or QR code to the family",
         "The results of every category"
       ],
-      "source_note": "Votu already works in your browser and is coming soon to Google Play and the App Store. Paid plans are already on sale in the browser, by card.",
+      "source_note": "Votu is available on Google Play, on the App Store and in your browser. Paid plans are sold in the apps and, by card, in the browser.",
       "faq_free_a": "Yes. Creating elections, voting and seeing the results are free. Votu Premium removes the ads and unlocks unlimited elections, sounds, nominee import and the voice that announces the winners. There is also a pass for a single election. Voters never pay.",
-      "faq_devices_a": "Votu already works in the browser, on a phone or a computer, and is coming soon to Google Play and the App Store. To vote, just open the link in a phone or computer browser, with nothing to install.",
+      "faq_devices_a": "Votu is available for Android on Google Play, for iPhone on the App Store, and in the browser on a phone or a computer. To vote, just open the link in a phone or computer browser, with nothing to install.",
       "privacy_summary": "Voters don't need an account and nobody sees who anyone voted for. Photos are kept in private storage, only shown to people with the link, and can be deleted at any time along with the account."
     },
     "sereno": {
