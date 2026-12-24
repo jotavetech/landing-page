@@ -1522,5 +1522,144 @@
         }
       ]
     }
+  },
+  "bingou": {
+    "privacy": {
+      "updated": "December 24, 2026",
+      "summary": [
+        "{app} has no account, no ads and collects no personal data you type in.",
+        "Your game and settings stay on your phone.",
+        "We receive anonymous crash reports and usage statistics (Firebase), without the advertising identifier.",
+        "Questions: {email}."
+      ],
+      "sections": [
+        {
+          "h": "Who we are",
+          "p": [
+            "{app} is a bingo caller app developed and published by {company} ({brand}), CNPJ {cnpj}, based at {address}, under Brazil's General Data Protection Law (Law No. 13,709/2018, LGPD)."
+          ],
+          "items": []
+        },
+        {
+          "h": "Data the app uses",
+          "p": [
+            "{app} works on your phone. It uses:"
+          ],
+          "items": [
+            "The current game (the balls drawn) and the app's settings, stored only on your phone.",
+            "Your phone's text-to-speech voice, to say the letter and the number. Speech is made by your phone's system under its own settings; {app} sends no text anywhere.",
+            "Technical crash data and aggregate usage, such as which screens are opened and how many balls are drawn, with an opaque app identifier (Firebase Crashlytics and Analytics): to fix bugs and improve the app (legitimate interest, art. 7, IX)."
+          ]
+        },
+        {
+          "h": "What we never do",
+          "p": [
+            "We don't ask for your name, e-mail or any account. We don't collect the advertising identifier, your location, contacts or photos, and we don't sell or share personal data. {app} has no ads."
+          ],
+          "items": []
+        },
+        {
+          "h": "Permissions",
+          "p": [
+            "Internet access, only to send the crash reports and usage statistics. The game itself works offline."
+          ],
+          "items": []
+        },
+        {
+          "h": "Who else processes data",
+          "p": [
+            "Firebase (Google) processes the crash reports and usage statistics on our behalf and may do so outside Brazil, with the safeguards of art. 33 of the LGPD. Google Play and the App Store process the download under their own policies."
+          ],
+          "items": []
+        },
+        {
+          "h": "Retention and deletion",
+          "p": [
+            "Uninstalling {app} deletes the game and settings from your phone. Crash reports and usage statistics are kept for up to 14 months and then deleted."
+          ],
+          "items": []
+        },
+        {
+          "h": "Children",
+          "p": [
+            "{app} is a family game and asks no one for personal data, including children."
+          ],
+          "items": []
+        },
+        {
+          "h": "Your rights and contact",
+          "p": [
+            "You have the rights of art. 18 of the LGPD. As we don't know who you are, we can't link the statistics to you, but you can write to {email} with any question."
+          ],
+          "items": []
+        },
+        {
+          "h": "Changes to this policy",
+          "p": [
+            "When this policy changes, we will update the date at the top of the page."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "terms": {
+      "updated": "December 24, 2026",
+      "summary": [
+        "{app} is free, with no ads and no account.",
+        "It is only a bingo caller: there are no bets, prizes or money in the app.",
+        "Questions: {email}."
+      ],
+      "sections": [
+        {
+          "h": "The service",
+          "p": [
+            "{app} is a free bingo caller app by {company} ({brand}), CNPJ {cnpj}. Using it means you accept these terms."
+          ],
+          "items": []
+        },
+        {
+          "h": "Use",
+          "p": [
+            "You may use {app} for personal, family and community games. Don't copy, modify, resell or reverse engineer the app, except where the law allows."
+          ],
+          "items": []
+        },
+        {
+          "h": "No gambling",
+          "p": [
+            "{app} only draws and calls numbers. It offers no bets, no prizes and no payments. If you organise a game, following the local law on prizes and raffles is your responsibility; commercial gambling is not allowed in Brazil."
+          ],
+          "items": []
+        },
+        {
+          "h": "Limits",
+          "p": [
+            "{app} is offered as it is. Check the drawn balls on the board before confirming a winner, and keep the phone's volume up so everyone hears the call."
+          ],
+          "items": []
+        },
+        {
+          "h": "Liability",
+          "p": [
+            "To the extent the law allows, {company} is not liable for indirect damages from using or not being able to use {app}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Changes",
+          "p": [
+            "We may update {app} and these terms. The date at the top shows the latest version."
+          ],
+          "items": []
+        },
+        {
+          "h": "Law and contact",
+          "p": [
+            "These terms are governed by Brazilian law. Questions: {email}."
+          ],
+          "items": []
+        }
+      ]
+    }
   }
 }

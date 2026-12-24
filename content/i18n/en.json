@@ -90,7 +90,7 @@
     },
     "products": {
       "title": "Products · Jotave Tech",
-      "description": "Meet the Jotave Tech apps: Spokn, Balu, GRO, Nalu, Votu, Sereno and Norte, in free and paid versions.",
+      "description": "Meet the Jotave Tech apps: Spokn, Balu, GRO, Nalu, Votu, Sereno, Norte and Bingou!, in free and paid versions.",
       "crumb": "Products",
       "h1": "Our products",
       "lead": "Apps built and maintained by Jotave Tech, available for download on Google Play and the App Store, in free and paid versions.",
@@ -943,6 +943,78 @@
       "faq_free_a": "Yes. Norte is free, with every feature, no ads and no in-app purchases.",
       "faq_devices_a": "Norte is available for phones running Android 10 or newer, on Google Play. The iPhone version (iOS 16 or newer) is coming soon to the App Store. The phone needs a magnetometer (compass sensor). It works in English, Portuguese, Spanish, French, German and Italian.",
       "privacy_summary": "Norte collects no data. Location is only used on your phone, while the app is open, and is never sent anywhere."
+    },
+    "bingou": {
+      "name": "Bingou!",
+      "card": "A bingo caller that says the letter, then the number. For family bingo, parties and church events. No ads, no account.",
+      "badges": [
+        "Free",
+        "No ads",
+        "No account",
+        "No bets, no money",
+        "Android and iPhone coming soon"
+      ],
+      "lead": "Call bingo without a cage. Tap Draw: Bingou! shows and says the letter, then the number, so everyone in the room hears it.",
+      "about": [
+        "Bingou! is a 75-ball bingo caller. Each tap draws a ball that hasn't come out yet, shows the letter (B, I, N, G or O) and says it out loud, then shows and says the number. A board shows every ball already drawn, so checking a winning card takes seconds.",
+        "It works offline and keeps the game if you close the app. Turn the phone sideways to show the ball big on a TV or for the whole room. Bingou! is only a caller: there are no bets, no prizes and no money in the app."
+      ],
+      "audience": [
+        "Families playing bingo at home or on holidays",
+        "June festivals (festa junina), schools and church events",
+        "Senior centres and community groups",
+        "Anyone who lost the cage or the balls"
+      ],
+      "features": [
+        {
+          "title": "Letter first, then the number",
+          "text": "The ball shows and says the letter, pauses, then shows and says the number, like a real caller."
+        },
+        {
+          "title": "Never repeats a ball",
+          "text": "75 balls, B 1 to 15 up to O 61 to 75, drawn with the phone's secure random source."
+        },
+        {
+          "title": "Board of drawn balls",
+          "text": "All 75 numbers in five columns, with the drawn ones lit, to check a card in seconds."
+        },
+        {
+          "title": "Auto draw",
+          "text": "Draws by itself every few seconds, with a pause you choose. Tap the ball to hear it again."
+        },
+        {
+          "title": "For the whole room",
+          "text": "Turn the phone sideways for a big-ball layout, ready for a TV. The screen stays on during the game."
+        },
+        {
+          "title": "Works offline",
+          "text": "No internet needed, and the game is kept if you close the app. Undo a ball drawn by mistake."
+        }
+      ],
+      "versions_note": "Bingou! is free, with every feature and no ads.",
+      "free_price": "Free",
+      "free_items": [
+        "75-ball caller with voice",
+        "Board of drawn balls",
+        "Auto draw and undo",
+        "No ads and no account"
+      ],
+      "paid_price": "No paid version yet",
+      "paid_items": [
+        "Every feature is free",
+        "No in-app purchases",
+        "No ads"
+      ],
+      "screenshots": [
+        "Letter first, then the number",
+        "Every drawn ball on the board",
+        "Big ball for the whole room",
+        "Voice, pause and auto draw your way"
+      ],
+      "source_note": "Information from the app itself, as of its launch.",
+      "faq_free_a": "Yes. Bingou! is free, with every feature, no ads and no in-app purchases.",
+      "faq_devices_a": "Bingou! is coming soon to Google Play, for phones running Android 10 or newer, and to the App Store, for iPhone and iPad. It works in Portuguese and English.",
+      "privacy_summary": "Bingou! has no account and no ads. Your game stays on your phone; we only receive anonymous crash reports and usage statistics to fix bugs."
     }
   },
   "not_found": {

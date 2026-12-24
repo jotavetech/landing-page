@@ -1522,5 +1522,144 @@
         }
       ]
     }
+  },
+  "bingou": {
+    "privacy": {
+      "updated": "24 de dezembro de 2026",
+      "summary": [
+        "O {app} não tem conta nem anúncios e não coleta dados pessoais digitados por você.",
+        "Seu jogo e suas configurações ficam no seu celular.",
+        "Recebemos relatórios de falhas e estatísticas de uso anônimas (Firebase), sem o identificador de publicidade.",
+        "Dúvidas: {email}."
+      ],
+      "sections": [
+        {
+          "h": "Quem somos",
+          "p": [
+            "O {app} é um app sorteador de bingo desenvolvido e publicado por {company} ({brand}), CNPJ {cnpj}, com sede em {address}, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018, LGPD)."
+          ],
+          "items": []
+        },
+        {
+          "h": "Dados que o app usa",
+          "p": [
+            "O {app} funciona no seu celular. Ele usa:"
+          ],
+          "items": [
+            "O jogo em andamento (as bolas sorteadas) e as configurações do app, guardados só no seu celular.",
+            "A voz de leitura do seu celular, para falar a letra e o número. A fala é feita pelo sistema do celular, conforme as configurações dele; o {app} não envia nenhum texto para fora.",
+            "Dados técnicos de falhas e de uso agregado, como as telas abertas e quantas bolas são sorteadas, com um identificador opaco do app (Firebase Crashlytics e Analytics): para corrigir erros e melhorar o app (legítimo interesse, art. 7º, IX)."
+          ]
+        },
+        {
+          "h": "O que nunca fazemos",
+          "p": [
+            "Não pedimos seu nome, e-mail nem conta. Não coletamos o identificador de publicidade, sua localização, contatos ou fotos, e não vendemos nem compartilhamos dados pessoais. O {app} não tem anúncios."
+          ],
+          "items": []
+        },
+        {
+          "h": "Permissões",
+          "p": [
+            "Acesso à internet, só para enviar os relatórios de falhas e as estatísticas de uso. O jogo funciona sem internet."
+          ],
+          "items": []
+        },
+        {
+          "h": "Quem mais trata dados",
+          "p": [
+            "O Firebase (Google) trata os relatórios de falhas e as estatísticas de uso em nosso nome e pode fazê-lo fora do Brasil, com as garantias do art. 33 da LGPD. A Google Play e a App Store tratam o download conforme as próprias políticas."
+          ],
+          "items": []
+        },
+        {
+          "h": "Retenção e exclusão",
+          "p": [
+            "Desinstalar o {app} apaga o jogo e as configurações do seu celular. Os relatórios de falhas e as estatísticas de uso ficam guardados por até 14 meses e depois são apagados."
+          ],
+          "items": []
+        },
+        {
+          "h": "Crianças",
+          "p": [
+            "O {app} é um jogo para a família e não pede dados pessoais a ninguém, inclusive crianças."
+          ],
+          "items": []
+        },
+        {
+          "h": "Seus direitos e contato",
+          "p": [
+            "Você tem os direitos do art. 18 da LGPD. Como não sabemos quem você é, não conseguimos ligar as estatísticas a você, mas pode escrever para {email} com qualquer dúvida."
+          ],
+          "items": []
+        },
+        {
+          "h": "Mudanças nesta política",
+          "p": [
+            "Quando esta política mudar, atualizaremos a data no topo da página."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "terms": {
+      "updated": "24 de dezembro de 2026",
+      "summary": [
+        "O {app} é gratuito, sem anúncios e sem conta.",
+        "Ele é só um sorteador de bingo: não há apostas, prêmios nem dinheiro no app.",
+        "Dúvidas: {email}."
+      ],
+      "sections": [
+        {
+          "h": "O serviço",
+          "p": [
+            "O {app} é um app sorteador de bingo gratuito de {company} ({brand}), CNPJ {cnpj}. Ao usá-lo, você aceita estes termos."
+          ],
+          "items": []
+        },
+        {
+          "h": "Uso",
+          "p": [
+            "Você pode usar o {app} em jogos pessoais, de família e comunitários. Não copie, modifique, revenda nem faça engenharia reversa do app, salvo quando a lei permitir."
+          ],
+          "items": []
+        },
+        {
+          "h": "Sem jogos de azar",
+          "p": [
+            "O {app} só sorteia e fala números. Ele não oferece apostas, prêmios nem pagamentos. Se você organizar um jogo, seguir a lei local sobre prêmios e sorteios é responsabilidade sua; bingo comercial com apostas não é permitido no Brasil."
+          ],
+          "items": []
+        },
+        {
+          "h": "Limites",
+          "p": [
+            "O {app} é oferecido como está. Confira as bolas sorteadas no painel antes de confirmar quem bateu, e deixe o volume do celular alto para todos ouvirem."
+          ],
+          "items": []
+        },
+        {
+          "h": "Responsabilidade",
+          "p": [
+            "Na medida permitida pela lei, {company} não responde por danos indiretos do uso ou da impossibilidade de usar o {app}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Mudanças",
+          "p": [
+            "Podemos atualizar o {app} e estes termos. A data no topo indica a versão mais recente."
+          ],
+          "items": []
+        },
+        {
+          "h": "Lei e contato",
+          "p": [
+            "Estes termos seguem a lei brasileira. Dúvidas: {email}."
+          ],
+          "items": []
+        }
+      ]
+    }
   }
 }
