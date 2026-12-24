@@ -119,6 +119,14 @@
         4
       ],
       "support_email": "norte@jotavetech.com"
+    },
+    "bingou": {
+      "google_play": "",
+      "app_store": "",
+      "web_app": "",
+      "screenshots": 0,
+      "gallery": [],
+      "support_email": "bingou@jotavetech.com"
     }
   },
   "_editorial_notes_comment": "Quando true, exibe os avisos amarelos do design (\"Para aprovação\", \"Para preencher\"). Mude para false quando os textos forem aprovados.",

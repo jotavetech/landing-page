@@ -90,7 +90,7 @@
     },
     "products": {
       "title": "Produtos · Jotave Tech",
-      "description": "Conheça os aplicativos da Jotave Tech: Spokn, Balu, GRO, Nalu, Votu, Sereno e Norte, com versões gratuitas e pagas.",
+      "description": "Conheça os aplicativos da Jotave Tech: Spokn, Balu, GRO, Nalu, Votu, Sereno, Norte e Bingou!, com versões gratuitas e pagas.",
       "crumb": "Produtos",
       "h1": "Nossos produtos",
       "lead": "Aplicativos criados e mantidos pela Jotave Tech, disponíveis para download na Google Play e na App Store, em versões gratuitas e pagas.",
@@ -943,6 +943,78 @@
       "faq_free_a": "Sim. O Norte é gratuito, com todos os recursos, sem anúncios e sem compras no app.",
       "faq_devices_a": "O Norte está disponível para celulares com Android 10 ou mais novo, na Google Play. A versão para iPhone (iOS 16 ou mais novo) chega em breve à App Store. O celular precisa ter magnetômetro (sensor de bússola). Funciona em português, inglês, espanhol, francês, alemão e italiano.",
       "privacy_summary": "O Norte não coleta nenhum dado. A localização só é usada no seu celular, com o app aberto, e nunca é enviada."
+    },
+    "bingou": {
+      "name": "Bingou!",
+      "card": "Sorteador de bingo que fala a letra e depois o número. Para o bingo da família, festas e quermesses. Sem anúncios, sem conta.",
+      "badges": [
+        "Gratuito",
+        "Sem anúncios",
+        "Sem conta",
+        "Sem apostas, sem dinheiro",
+        "Android e iPhone em breve"
+      ],
+      "lead": "Cante o bingo sem globo. Toque em Sortear: o Bingou! mostra e fala a letra, depois o número, para todo mundo na sala ouvir.",
+      "about": [
+        "O Bingou! é um sorteador de bingo de 75 bolas. Cada toque sorteia uma bola que ainda não saiu, mostra a letra (B, I, N, G ou O) e fala em voz alta, depois mostra e fala o número. Um painel mostra todas as bolas que já saíram, e conferir a cartela de quem bateu leva segundos.",
+        "Funciona sem internet e guarda o jogo se você fechar o app. Vire o celular para mostrar a bola grande na TV ou para a sala toda. O Bingou! é só um sorteador: não tem apostas, prêmios nem dinheiro no app."
+      ],
+      "audience": [
+        "Famílias jogando bingo em casa ou nas festas de fim de ano",
+        "Festas juninas, escolas e quermesses",
+        "Grupos de terceira idade e associações de bairro",
+        "Quem perdeu o globo ou as bolinhas"
+      ],
+      "features": [
+        {
+          "title": "Primeiro a letra, depois o número",
+          "text": "A bola mostra e fala a letra, faz uma pausa e depois mostra e fala o número, como quem canta o bingo."
+        },
+        {
+          "title": "Nunca repete bola",
+          "text": "75 bolas, do B 1 a 15 ao O 61 a 75, sorteadas pelo gerador aleatório seguro do celular."
+        },
+        {
+          "title": "Painel das bolas sorteadas",
+          "text": "Os 75 números em cinco colunas, com os sorteados acesos, para conferir uma cartela em segundos."
+        },
+        {
+          "title": "Sorteio automático",
+          "text": "Sorteia sozinho a cada poucos segundos, com o intervalo que você escolher. Toque na bola para ouvir de novo."
+        },
+        {
+          "title": "Para a sala toda",
+          "text": "Vire o celular para ver a bola grande, pronto para a TV. A tela fica acesa durante o jogo."
+        },
+        {
+          "title": "Funciona sem internet",
+          "text": "Não precisa de internet e o jogo fica guardado se você fechar o app. Desfaça uma bola sorteada por engano."
+        }
+      ],
+      "versions_note": "O Bingou! é gratuito, com todos os recursos e sem anúncios.",
+      "free_price": "Gratuito",
+      "free_items": [
+        "Sorteador de 75 bolas com voz",
+        "Painel das bolas sorteadas",
+        "Sorteio automático e desfazer",
+        "Sem anúncios e sem conta"
+      ],
+      "paid_price": "Ainda sem versão paga",
+      "paid_items": [
+        "Todos os recursos são gratuitos",
+        "Sem compras no app",
+        "Sem anúncios"
+      ],
+      "screenshots": [
+        "Primeiro a letra, depois o número",
+        "Todas as bolas sorteadas no painel",
+        "Bola grande para a sala toda",
+        "Voz, pausa e sorteio automático do seu jeito"
+      ],
+      "source_note": "Informações do próprio app, no lançamento.",
+      "faq_free_a": "Sim. O Bingou! é gratuito, com todos os recursos, sem anúncios e sem compras no app.",
+      "faq_devices_a": "O Bingou! chega em breve à Google Play, para celulares com Android 10 ou mais novo, e à App Store, para iPhone e iPad. Funciona em português e inglês.",
+      "privacy_summary": "O Bingou! não tem conta nem anúncios. Seu jogo fica no seu celular; só recebemos relatórios de falhas e estatísticas de uso anônimas, para corrigir erros."
     }
   },
   "not_found": {
