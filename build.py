@@ -46,7 +46,7 @@ ROUTES = {
     "home":           {"pt-br": "",                          "en": ""},
     "products":       {"pt-br": "produtos/",                 "en": "products/"},
     "gro":            {"pt-br": "produtos/gro/",             "en": "products/gro/"},
-    "balanca-diaria": {"pt-br": "produtos/balanca-diaria/",  "en": "products/balanca-diaria/"},
+    "balanca-diaria": {"pt-br": "produtos/balu/",            "en": "products/balu/"},
     "spokn":          {"pt-br": "produtos/spokn/",           "en": "products/spokn/"},
     "nalu":           {"pt-br": "produtos/nalu/",            "en": "products/nalu/"},
     "votu":           {"pt-br": "produtos/votu/",            "en": "products/votu/"},
@@ -69,6 +69,12 @@ LEGAL_DOCS = {
 for _app in APP_KEYS:
     for _doc, _paths in LEGAL_DOCS.items():
         ROUTES[_app + "-" + _doc] = {l: ROUTES[_app][l] + _paths[l] for l in _paths}
+
+# Endereços antigos de páginas que mudaram de caminho -> chave da página atual. Cada um vira um
+# redirecionamento (o app e as lojas ainda apontam para eles), junto com os documentos legais.
+MOVED = {
+    "balanca-diaria": {"pt-br": "produtos/balanca-diaria/", "en": "products/balanca-diaria/"},
+}
 
 TEMPLATES = {
     "home": "pages/home.html",
@@ -278,6 +284,14 @@ def build():
                 strings=strings, langs=LANGS, default_lang=DEFAULT_LANG, domain=domain,
                 title=strings[DEFAULT_LANG]["apps"][app]["name"],
                 targets={l: page_dir(l, key) for l in LANGS}))
+
+    # Endereços antigos: redirecionam para a página nova, no mesmo idioma.
+    for key, old in MOVED.items():
+        for lang in LANGS:
+            pairs = [(old[lang], key)] + [(old[lang] + p[lang], key + "-" + doc) for doc, p in LEGAL_DOCS.items()]
+            for old_path, new_key in pairs:
+                write(lang + "/" + old_path + "index.html", env.get_template("redirect.html").render(
+                    lang=lang, strings=strings, domain=domain, target=page_dir(lang, new_key)))
 
     write("CNAME", domain.split("://", 1)[1] + "\n")
     write(".nojekyll", "")
