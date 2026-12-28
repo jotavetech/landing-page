@@ -12,6 +12,11 @@ Conteúdo editável:
     content/i18n/en.json        textos em inglês (mesmas chaves do pt-br.json)
     content/legal/pt-br.json    políticas de privacidade e termos de uso de cada aplicativo
     content/legal/en.json       o mesmo, em inglês (mesmas chaves do pt-br.json)
+
+Links curtos (gerados para cada app em APP_KEYS, abrem a página no idioma do visitante):
+    /<app>/            página do produto
+    /<app>/privacy/    política de privacidade do app
+    /<app>/terms/      termos de uso do app
 """
 
 import datetime
@@ -264,6 +269,15 @@ def build():
     # 404 (servida pelo GitHub Pages em qualquer caminho, por isso usa caminhos absolutos).
     write("404.html", env.get_template("404.html").render(
         site=site, strings=strings, langs=LANGS, year=year))
+
+    # Links curtos de cada app: /<app>/, /<app>/privacy/ e /<app>/terms/ (QR das cartelas,
+    # links dentro dos apps). Cada um abre a página no idioma do visitante.
+    for app in APP_KEYS:
+        for short, key in (("", app), ("privacy/", app + "-privacy"), ("terms/", app + "-terms")):
+            write(app + "/" + short + "index.html", env.get_template("short-link.html").render(
+                strings=strings, langs=LANGS, default_lang=DEFAULT_LANG, domain=domain,
+                title=strings[DEFAULT_LANG]["apps"][app]["name"],
+                targets={l: page_dir(l, key) for l in LANGS}))
 
     write("CNAME", domain.split("://", 1)[1] + "\n")
     write(".nojekyll", "")
