@@ -1015,6 +1015,79 @@
       "faq_free_a": "Yes. Bingou! is free, with every feature, no ads and no in-app purchases.",
       "faq_devices_a": "Bingou! is coming soon to Google Play, for phones running Android 10 or newer, and to the App Store, for iPhone and iPad. It works in Portuguese and English.",
       "privacy_summary": "Bingou! has no account and no ads. Your game stays on your phone; we only receive anonymous crash reports and usage statistics to fix bugs."
+    },
+    "revela": {
+      "name": "Revela",
+      "card": "A photo editor where every basic tool is free: crop, adjust, filters, text and drawing. Saved with no watermark. No ads, no account.",
+      "badges": [
+        "Free",
+        "No watermark",
+        "No ads",
+        "No account",
+        "Works offline",
+        "Android and iPhone coming soon"
+      ],
+      "lead": "Edit photos without paying for the basics. Crop, adjust, add a filter, write on the photo and save it with no watermark.",
+      "about": [
+        "Revela is a photo editor that keeps the basics free. Open a photo, crop and straighten it, adjust brightness, contrast, colour and sharpness, pick one of 12 filters, add text or draw on it, then save it to your photos with no watermark.",
+        "Every step can be undone, and you can hold a button to compare with the original. There is no account, no ads and no subscription, and the app has no internet access: your photos never leave your phone."
+      ],
+      "audience": [
+        "Anyone who wants to fix a photo before posting it",
+        "People tired of paywalls on basic tools",
+        "Small shops editing product photos for WhatsApp and Instagram",
+        "Anyone who wants their photos to stay on their phone"
+      ],
+      "features": [
+        {
+          "title": "Crop and straighten",
+          "text": "Free crop or 1:1, 4:5, 3:4, 9:16 and 16:9. Rotate, flip and straighten up to 45°."
+        },
+        {
+          "title": "Adjust",
+          "text": "Brightness, contrast, saturation, warmth, fade, vignette and sharpness, with the value shown as you slide."
+        },
+        {
+          "title": "12 filters",
+          "text": "Looks of our own, previewed on your photo, each with an intensity slider."
+        },
+        {
+          "title": "Text and drawing",
+          "text": "Three text styles, nine colours, drag to place. Draw freehand with any brush size."
+        },
+        {
+          "title": "Nothing gets lost",
+          "text": "Undo and redo every step, and hold to compare with the original."
+        },
+        {
+          "title": "No watermark, no ads",
+          "text": "Saved to your photos at up to 12 MP, ready to share. No account, and nothing is sent to us."
+        }
+      ],
+      "versions_note": "Revela is free, with every tool and no ads.",
+      "free_price": "Free",
+      "free_items": [
+        "Crop, straighten, rotate and flip",
+        "Seven adjustments and 12 filters",
+        "Text and drawing",
+        "Saved with no watermark"
+      ],
+      "paid_price": "No paid version yet",
+      "paid_items": [
+        "Every tool is free",
+        "No in-app purchases",
+        "No ads"
+      ],
+      "screenshots": [
+        "Edit without paying for the basics",
+        "Adjust with the value in sight",
+        "12 filters on your own photo",
+        "Saved with no watermark"
+      ],
+      "source_note": "Information from the app itself, as of its launch.",
+      "faq_free_a": "Yes. Revela is free, with every tool, no ads, no watermark and no in-app purchases.",
+      "faq_devices_a": "Revela is coming soon to Google Play, for phones running Android 10 or newer, and to the App Store, for iPhone with iOS 16 or newer. It works in Portuguese and English.",
+      "privacy_summary": "Revela has no account, no ads and no internet access. Your photos stay on your phone, and nothing is sent to us."
     }
   },
   "not_found": {
