@@ -1015,6 +1015,78 @@
       "faq_free_a": "Yes. Bingou! is free, with every feature, no ads and no in-app purchases.",
       "faq_devices_a": "Bingou! is coming soon to Google Play, for phones running Android 10 or newer, and to the App Store, for iPhone and iPad. It works in Portuguese and English.",
       "privacy_summary": "Bingou! has no account and no ads. Your game stays on your phone; we only receive anonymous crash reports and usage statistics to fix bugs."
+    },
+    "carimbo": {
+      "name": "Carimbo",
+      "card": "A camera that stamps the date, time, address and coordinates on your photos. Proof of where and when the job was done. No ads, no account.",
+      "badges": [
+        "Free",
+        "No ads",
+        "No account",
+        "Nothing sent to us",
+        "Android and iPhone coming soon"
+      ],
+      "lead": "Prove where and when the job was done. Every photo comes out with the date, time, address and coordinates printed on it.",
+      "about": [
+        "Carimbo is a camera for records. Before you shoot, a live preview shows the stamp; tap the shutter and the photo is saved to your gallery with the date, time and time zone, the street address, the coordinates and a note of your own printed on it, plus the position in the photo's data.",
+        "Keep a template for each kind of job, each with its own note, fields and style, and switch with one tap. There are no ads and no account, and your photos and location stay on your phone."
+      ],
+      "audience": [
+        "Technicians and installers who report finished jobs",
+        "Builders and site managers following a project",
+        "Inspectors, landlords and estate agents doing move-in and move-out checks",
+        "Couriers and drivers proving a delivery"
+      ],
+      "features": [
+        {
+          "title": "Everything on the photo",
+          "text": "Date and time with the time zone, street address, coordinates, optional altitude and GPS accuracy, and your note."
+        },
+        {
+          "title": "Three stamp styles",
+          "text": "Card in a corner, a band across the photo, or text only. Four corners and three sizes."
+        },
+        {
+          "title": "A template for every job",
+          "text": "Job site, delivery, inspection: each keeps its own note, fields and style. One tap to switch."
+        },
+        {
+          "title": "See it before you shoot",
+          "text": "A live preview shows exactly what goes on the photo, with the clock ticking."
+        },
+        {
+          "title": "Straight to your gallery",
+          "text": "Saved in the Carimbo album with the position in the photo's data, ready to share."
+        },
+        {
+          "title": "Private",
+          "text": "No ads, no account. Location only while the app is open, and nothing is sent to us."
+        }
+      ],
+      "versions_note": "Carimbo is free, with every feature and no ads.",
+      "free_price": "Free",
+      "free_items": [
+        "Date, time, address and coordinates",
+        "Three stamp styles",
+        "Unlimited templates",
+        "No ads and no account"
+      ],
+      "paid_price": "No paid version yet",
+      "paid_items": [
+        "Every feature is free",
+        "No in-app purchases",
+        "No ads"
+      ],
+      "screenshots": [
+        "Date, time and place on every photo",
+        "Three stamp styles",
+        "A template for every job",
+        "You choose what shows"
+      ],
+      "source_note": "Information from the app itself, as of its launch.",
+      "faq_free_a": "Yes. Carimbo is free, with every feature, no ads and no in-app purchases.",
+      "faq_devices_a": "Carimbo is coming soon to Google Play, for phones running Android 10 or newer, and to the App Store, for iPhone with iOS 16 or newer. It works in Portuguese and English.",
+      "privacy_summary": "Carimbo has no account and no ads. Your photos and location stay on your phone, and nothing is sent to us."
     }
   },
   "not_found": {

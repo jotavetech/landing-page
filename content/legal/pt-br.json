@@ -1661,5 +1661,146 @@
         }
       ]
     }
+  },
+  "carimbo": {
+    "privacy": {
+      "updated": "31 de dezembro de 2026",
+      "summary": [
+        "O {app} não tem conta nem anúncios, e não coletamos dados sobre você.",
+        "Suas fotos, sua localização e seus ajustes ficam no seu celular.",
+        "Para escrever o endereço, o serviço de mapas do próprio celular transforma a posição em endereço, sob a política do fabricante.",
+        "Dúvidas: {email}."
+      ],
+      "sections": [
+        {
+          "h": "Quem somos",
+          "p": [
+            "O {app} é um app de câmera que grava data, hora e local nas fotos, desenvolvido e publicado por {company} ({brand}), CNPJ {cnpj}, com sede em {address}, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018, LGPD)."
+          ],
+          "items": []
+        },
+        {
+          "h": "Dados que o app usa",
+          "p": [
+            "O {app} funciona no seu celular. Ele usa:"
+          ],
+          "items": [
+            "Sua localização, só com o app aberto, para gravar as coordenadas e o endereço na foto e salvar a posição nos dados da foto. Ela nunca é enviada para nós.",
+            "O endereço, que o serviço de mapas do celular (Google no Android, Apple no iPhone) calcula a partir da posição, sob a política de privacidade dessa empresa. No Android o {app} não tem acesso à internet, e ele não envia nada para os nossos servidores.",
+            "A câmera, para tirar a foto. No Android quem tira é o app de câmera do próprio celular; no iPhone o {app} usa a câmera diretamente.",
+            "A sua galeria, só para adicionar as fotos carimbadas. O {app} não lê as suas outras fotos.",
+            "Seus modelos e ajustes, guardados só no seu celular."
+          ]
+        },
+        {
+          "h": "O que nunca fazemos",
+          "p": [
+            "Não pedimos nome, e-mail nem conta. Não recebemos suas fotos nem sua localização, não usamos ferramentas de estatísticas, relatórios de falhas ou publicidade, e não vendemos nem compartilhamos dados pessoais. O {app} não tem anúncios."
+          ],
+          "items": []
+        },
+        {
+          "h": "Permissões",
+          "p": [
+            "Localização durante o uso, câmera (iPhone) e adicionar fotos à galeria (iPhone). Você pode recusar a localização: as fotos saem só com data e hora."
+          ],
+          "items": []
+        },
+        {
+          "h": "Suas fotos",
+          "p": [
+            "As fotos que você tira ficam na sua galeria, na pasta Carimbo, e são suas. A posição gravada nos dados da foto vai junto para onde você mandar a foto; desligue as coordenadas e o endereço nos ajustes do app se não quiser isso na imagem."
+          ],
+          "items": []
+        },
+        {
+          "h": "Retenção e exclusão",
+          "p": [
+            "Desinstalar o {app} apaga os modelos e os ajustes. As fotos ficam na galeria até você apagá-las lá."
+          ],
+          "items": []
+        },
+        {
+          "h": "Crianças",
+          "p": [
+            "O {app} não pede dados pessoais a ninguém, inclusive a crianças."
+          ],
+          "items": []
+        },
+        {
+          "h": "Seus direitos e contato",
+          "p": [
+            "Você tem os direitos do art. 18 da LGPD. Como não guardamos dados sobre você, não há o que acessar ou apagar do nosso lado, mas você pode escrever para {email} com qualquer dúvida."
+          ],
+          "items": []
+        },
+        {
+          "h": "Mudanças nesta política",
+          "p": [
+            "Quando esta política mudar, atualizaremos a data no topo da página."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "terms": {
+      "updated": "31 de dezembro de 2026",
+      "summary": [
+        "O {app} é grátis, sem anúncios e sem conta.",
+        "Data, hora e local vêm do seu celular: confira antes de usar uma foto como prova.",
+        "Dúvidas: {email}."
+      ],
+      "sections": [
+        {
+          "h": "O serviço",
+          "p": [
+            "O {app} é um app de câmera gratuito de {company} ({brand}), CNPJ {cnpj}, que grava data, hora, endereço e coordenadas nas fotos. Ao usá-lo, você aceita estes termos."
+          ],
+          "items": []
+        },
+        {
+          "h": "Uso",
+          "p": [
+            "Você pode usar o {app} para registros pessoais e profissionais. Não copie, modifique, revenda ou faça engenharia reversa do app, salvo onde a lei permitir. Não o use para enganar alguém sobre onde ou quando uma foto foi tirada."
+          ],
+          "items": []
+        },
+        {
+          "h": "Precisão",
+          "p": [
+            "O {app} grava a hora e a posição que o seu celular informa. O relógio pode estar errado se o do celular estiver, o GPS pode errar alguns metros, e o endereço vem do serviço de mapas do celular. Confira o carimbo antes de confiar numa foto e lembre que uma foto carimbada é um registro, não um documento certificado."
+          ],
+          "items": []
+        },
+        {
+          "h": "Limites",
+          "p": [
+            "O {app} é oferecido como está. Guarde cópias das fotos importantes."
+          ],
+          "items": []
+        },
+        {
+          "h": "Responsabilidade",
+          "p": [
+            "Na medida em que a lei permitir, {company} não responde por danos indiretos do uso ou da impossibilidade de usar o {app}, inclusive a recusa de uma foto como prova."
+          ],
+          "items": []
+        },
+        {
+          "h": "Mudanças",
+          "p": [
+            "Podemos atualizar o {app} e estes termos. A data no topo mostra a versão mais recente."
+          ],
+          "items": []
+        },
+        {
+          "h": "Lei e contato",
+          "p": [
+            "Estes termos seguem a lei brasileira. Dúvidas: {email}."
+          ],
+          "items": []
+        }
+      ]
+    }
   }
 }

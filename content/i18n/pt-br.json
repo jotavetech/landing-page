@@ -1015,6 +1015,78 @@
       "faq_free_a": "Sim. O Bingou! é gratuito, com todos os recursos, sem anúncios e sem compras no app.",
       "faq_devices_a": "O Bingou! chega em breve à Google Play, para celulares com Android 10 ou mais novo, e à App Store, para iPhone e iPad. Funciona em português e inglês.",
       "privacy_summary": "O Bingou! não tem conta nem anúncios. Seu jogo fica no seu celular; só recebemos relatórios de falhas e estatísticas de uso anônimas, para corrigir erros."
+    },
+    "carimbo": {
+      "name": "Carimbo",
+      "card": "Câmera que grava data, hora, endereço e coordenadas nas suas fotos. Prova de onde e quando o serviço foi feito. Sem anúncios, sem conta.",
+      "badges": [
+        "Grátis",
+        "Sem anúncios",
+        "Sem conta",
+        "Nada é enviado para nós",
+        "Em breve no Android e no iPhone"
+      ],
+      "lead": "Prove onde e quando o serviço foi feito. Cada foto sai com data, hora, endereço e coordenadas gravados nela.",
+      "about": [
+        "O Carimbo é uma câmera para registros. Antes de fotografar, a prévia ao vivo mostra o carimbo; toque no botão e a foto vai para a sua galeria com data, hora e fuso, endereço, coordenadas e uma nota sua gravados nela, e a posição nos dados da foto.",
+        "Tenha um modelo para cada tipo de serviço, cada um com a sua nota, os seus campos e o seu estilo, e troque com um toque. Não tem anúncios nem conta, e suas fotos e sua localização ficam no seu celular."
+      ],
+      "audience": [
+        "Técnicos e instaladores que comprovam o serviço feito",
+        "Obras e mestres de obra acompanhando a evolução",
+        "Vistoriadores, proprietários e imobiliárias em vistorias de entrada e saída",
+        "Entregadores e motoristas comprovando a entrega"
+      ],
+      "features": [
+        {
+          "title": "Tudo na foto",
+          "text": "Data e hora com fuso, endereço, coordenadas, altitude e precisão do GPS se quiser, e a sua nota."
+        },
+        {
+          "title": "Três estilos de carimbo",
+          "text": "Cartão num canto, faixa de ponta a ponta ou só o texto. Quatro cantos e três tamanhos."
+        },
+        {
+          "title": "Um modelo para cada serviço",
+          "text": "Obra, entrega, vistoria: cada um guarda a sua nota, os seus campos e o seu estilo. Um toque para trocar."
+        },
+        {
+          "title": "Veja antes de fotografar",
+          "text": "A prévia ao vivo mostra exatamente o que vai na foto, com o relógio correndo."
+        },
+        {
+          "title": "Direto na galeria",
+          "text": "Salva na pasta Carimbo, com a posição nos dados da foto, pronta para compartilhar."
+        },
+        {
+          "title": "Privado",
+          "text": "Sem anúncios, sem conta. Localização só com o app aberto, e nada é enviado para nós."
+        }
+      ],
+      "versions_note": "O Carimbo é grátis, com todos os recursos e sem anúncios.",
+      "free_price": "Grátis",
+      "free_items": [
+        "Data, hora, endereço e coordenadas",
+        "Três estilos de carimbo",
+        "Modelos sem limite",
+        "Sem anúncios e sem conta"
+      ],
+      "paid_price": "Ainda sem versão paga",
+      "paid_items": [
+        "Todos os recursos são grátis",
+        "Sem compras no app",
+        "Sem anúncios"
+      ],
+      "screenshots": [
+        "Data, hora e local na foto",
+        "Três estilos de carimbo",
+        "Um modelo para cada serviço",
+        "Você escolhe o que aparece"
+      ],
+      "source_note": "Informações do próprio app, no lançamento.",
+      "faq_free_a": "Sim. O Carimbo é grátis, com todos os recursos, sem anúncios e sem compras no app.",
+      "faq_devices_a": "O Carimbo chega em breve ao Google Play, para celulares com Android 10 ou mais novo, e à App Store, para iPhone com iOS 16 ou mais novo. Funciona em português e inglês.",
+      "privacy_summary": "O Carimbo não tem conta nem anúncios. Suas fotos e sua localização ficam no seu celular, e nada é enviado para nós."
     }
   },
   "not_found": {
