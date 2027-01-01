@@ -1015,6 +1015,79 @@
       "faq_free_a": "Sim. O Bingou! é gratuito, com todos os recursos, sem anúncios e sem compras no app.",
       "faq_devices_a": "O Bingou! chega em breve à Google Play, para celulares com Android 10 ou mais novo, e à App Store, para iPhone e iPad. Funciona em português e inglês.",
       "privacy_summary": "O Bingou! não tem conta nem anúncios. Seu jogo fica no seu celular; só recebemos relatórios de falhas e estatísticas de uso anônimas, para corrigir erros."
+    },
+    "revela": {
+      "name": "Revela",
+      "card": "Editor de fotos com todas as ferramentas básicas grátis: cortar, ajustar, filtros, texto e desenho. Salva sem marca d'água. Sem anúncios, sem conta.",
+      "badges": [
+        "Grátis",
+        "Sem marca d'água",
+        "Sem anúncios",
+        "Sem conta",
+        "Funciona offline",
+        "Em breve no Android e no iPhone"
+      ],
+      "lead": "Edite fotos sem pagar pelo básico. Corte, ajuste, aplique um filtro, escreva na foto e salve sem marca d'água.",
+      "about": [
+        "O Revela é um editor de fotos que mantém o básico grátis. Abra uma foto, corte e endireite, ajuste brilho, contraste, cor e nitidez, escolha um de 12 filtros, escreva ou desenhe nela e salve nas suas fotos sem marca d'água.",
+        "Cada passo pode ser desfeito, e você segura um botão para comparar com a original. Não tem conta, anúncios nem assinatura, e o app não acessa a internet: suas fotos nunca saem do celular."
+      ],
+      "audience": [
+        "Quem quer arrumar uma foto antes de postar",
+        "Quem cansou de pagar por ferramentas básicas",
+        "Pequenos negócios editando fotos de produto para WhatsApp e Instagram",
+        "Quem quer que as fotos fiquem no próprio celular"
+      ],
+      "features": [
+        {
+          "title": "Cortar e endireitar",
+          "text": "Corte livre ou 1:1, 4:5, 3:4, 9:16 e 16:9. Gire, espelhe e endireite até 45°."
+        },
+        {
+          "title": "Ajustar",
+          "text": "Brilho, contraste, saturação, temperatura, desbotar, vinheta e nitidez, com o valor à vista enquanto desliza."
+        },
+        {
+          "title": "12 filtros",
+          "text": "Filtros próprios, vistos na sua foto, cada um com intensidade."
+        },
+        {
+          "title": "Texto e desenho",
+          "text": "Três estilos de texto, nove cores, arraste para posicionar. Desenhe à mão livre com qualquer tamanho de pincel."
+        },
+        {
+          "title": "Nada se perde",
+          "text": "Desfaça e refaça cada passo, e segure para comparar com a original."
+        },
+        {
+          "title": "Sem marca d'água, sem anúncios",
+          "text": "Salva nas suas fotos com até 12 MP, pronta para compartilhar. Sem conta, e nada é enviado para nós."
+        }
+      ],
+      "versions_note": "O Revela é grátis, com todas as ferramentas e sem anúncios.",
+      "free_price": "Grátis",
+      "free_items": [
+        "Cortar, endireitar, girar e espelhar",
+        "Sete ajustes e 12 filtros",
+        "Texto e desenho",
+        "Salva sem marca d'água"
+      ],
+      "paid_price": "Ainda sem versão paga",
+      "paid_items": [
+        "Todas as ferramentas são grátis",
+        "Sem compras no app",
+        "Sem anúncios"
+      ],
+      "screenshots": [
+        "Edite sem pagar pelo básico",
+        "Ajuste com o valor à vista",
+        "12 filtros na sua foto",
+        "Salva sem marca d'água"
+      ],
+      "source_note": "Informações do próprio app, no lançamento.",
+      "faq_free_a": "Sim. O Revela é grátis, com todas as ferramentas, sem anúncios, sem marca d'água e sem compras no app.",
+      "faq_devices_a": "O Revela chega em breve ao Google Play, para celulares com Android 10 ou mais novo, e à App Store, para iPhone com iOS 16 ou mais novo. Funciona em português e inglês.",
+      "privacy_summary": "O Revela não tem conta, anúncios nem acesso à internet. Suas fotos ficam no seu celular, e nada é enviado para nós."
     }
   },
   "not_found": {

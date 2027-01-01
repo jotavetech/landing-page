@@ -1661,5 +1661,137 @@
         }
       ]
     }
+  },
+  "revela": {
+    "privacy": {
+      "updated": "December 31, 2026",
+      "summary": [
+        "{app} has no account and no ads, and we collect no data about you.",
+        "The app has no internet access: your photos and edits stay on your phone.",
+        "Questions: {email}."
+      ],
+      "sections": [
+        {
+          "h": "Who we are",
+          "p": [
+            "{app} is a photo editing app developed and published by {company} ({brand}), CNPJ {cnpj}, based at {address}, under Brazil's General Data Protection Law (Law No. 13,709/2018, LGPD)."
+          ],
+          "items": []
+        },
+        {
+          "h": "Data the app uses",
+          "p": [
+            "{app} works entirely on your phone. It uses:"
+          ],
+          "items": [
+            "The photos you choose to open, through your phone's own photo picker. {app} sees only the photo you pick, not the rest of your library.",
+            "Photos other apps send to it when you choose \"Edit\" or \"Share\" with {app}.",
+            "Your photo library, only to add the photos you save. On iPhone it asks for add-only access the first time you save.",
+            "Your edit while you work, kept in the phone's memory and discarded when you close it."
+          ]
+        },
+        {
+          "h": "What we never do",
+          "p": [
+            "We don't ask for your name, e-mail or any account. {app} has no internet access, so we don't receive your photos or anything about them. We use no analytics, crash reporting or advertising tools, and we don't sell or share personal data. {app} has no ads."
+          ],
+          "items": []
+        },
+        {
+          "h": "Permissions",
+          "p": [
+            "On Android, none: the system photo picker opens photos and saving needs no permission. On iPhone, add-only access to your photo library, asked the first time you save."
+          ],
+          "items": []
+        },
+        {
+          "h": "Retention and deletion",
+          "p": [
+            "{app} keeps nothing after you close a photo. Saved photos stay in your gallery until you delete them there. Uninstalling {app} removes the app and its settings."
+          ],
+          "items": []
+        },
+        {
+          "h": "Children",
+          "p": [
+            "{app} asks no one for personal data, including children."
+          ],
+          "items": []
+        },
+        {
+          "h": "Your rights and contact",
+          "p": [
+            "You have the rights of art. 18 of the LGPD. As we hold no data about you, there is nothing for us to access or delete, but you can write to {email} with any question."
+          ],
+          "items": []
+        },
+        {
+          "h": "Changes to this policy",
+          "p": [
+            "When this policy changes, we will update the date at the top of the page."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "terms": {
+      "updated": "December 31, 2026",
+      "summary": [
+        "{app} is free, with no ads and no account.",
+        "Your photos are yours; only edit photos you have the right to use.",
+        "Questions: {email}."
+      ],
+      "sections": [
+        {
+          "h": "The service",
+          "p": [
+            "{app} is a free photo editing app by {company} ({brand}), CNPJ {cnpj}. Using it means you accept these terms."
+          ],
+          "items": []
+        },
+        {
+          "h": "Use",
+          "p": [
+            "You may use {app} for personal and professional photos. Don't copy, modify, resell or reverse engineer the app, except where the law allows. Only edit photos you have the right to use, and don't use {app} to create content that is illegal or that deceives or harms others."
+          ],
+          "items": []
+        },
+        {
+          "h": "Your photos",
+          "p": [
+            "The photos you open and save are yours. {app} doesn't add a watermark and claims no rights over them."
+          ],
+          "items": []
+        },
+        {
+          "h": "Limits",
+          "p": [
+            "{app} is offered as it is. It saves an edited copy and never changes the original photo, but keep backups of photos that matter."
+          ],
+          "items": []
+        },
+        {
+          "h": "Liability",
+          "p": [
+            "To the extent the law allows, {company} is not liable for indirect damages from using or not being able to use {app}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Changes",
+          "p": [
+            "We may update {app} and these terms. The date at the top shows the latest version."
+          ],
+          "items": []
+        },
+        {
+          "h": "Law and contact",
+          "p": [
+            "These terms are governed by Brazilian law. Questions: {email}."
+          ],
+          "items": []
+        }
+      ]
+    }
   }
 }

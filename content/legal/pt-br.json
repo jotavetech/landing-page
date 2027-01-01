@@ -1661,5 +1661,137 @@
         }
       ]
     }
+  },
+  "revela": {
+    "privacy": {
+      "updated": "31 de dezembro de 2026",
+      "summary": [
+        "O {app} não tem conta nem anúncios, e não coletamos dados sobre você.",
+        "O app não acessa a internet: suas fotos e edições ficam no seu celular.",
+        "Dúvidas: {email}."
+      ],
+      "sections": [
+        {
+          "h": "Quem somos",
+          "p": [
+            "O {app} é um app de edição de fotos desenvolvido e publicado por {company} ({brand}), CNPJ {cnpj}, com sede em {address}, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018, LGPD)."
+          ],
+          "items": []
+        },
+        {
+          "h": "Dados que o app usa",
+          "p": [
+            "O {app} funciona inteiramente no seu celular. Ele usa:"
+          ],
+          "items": [
+            "As fotos que você escolhe abrir, pelo seletor de fotos do próprio celular. O {app} vê só a foto escolhida, não o resto da sua galeria.",
+            "Fotos que outros apps enviam a ele quando você escolhe \"Editar\" ou \"Compartilhar\" com o {app}.",
+            "A sua galeria, só para adicionar as fotos que você salva. No iPhone ele pede acesso apenas para adicionar na primeira vez que você salva.",
+            "A sua edição enquanto você trabalha, guardada na memória do celular e descartada quando você a fecha."
+          ]
+        },
+        {
+          "h": "O que nunca fazemos",
+          "p": [
+            "Não pedimos nome, e-mail nem conta. O {app} não acessa a internet, então não recebemos suas fotos nem nada sobre elas. Não usamos ferramentas de estatísticas, relatórios de falhas ou publicidade, e não vendemos nem compartilhamos dados pessoais. O {app} não tem anúncios."
+          ],
+          "items": []
+        },
+        {
+          "h": "Permissões",
+          "p": [
+            "No Android, nenhuma: o seletor de fotos do sistema abre as fotos e salvar não precisa de permissão. No iPhone, acesso apenas para adicionar fotos à galeria, pedido na primeira vez que você salva."
+          ],
+          "items": []
+        },
+        {
+          "h": "Guarda e exclusão",
+          "p": [
+            "O {app} não guarda nada depois que você fecha uma foto. As fotos salvas ficam na sua galeria até você apagá-las lá. Desinstalar o {app} remove o app e os seus ajustes."
+          ],
+          "items": []
+        },
+        {
+          "h": "Crianças",
+          "p": [
+            "O {app} não pede dados pessoais a ninguém, inclusive crianças."
+          ],
+          "items": []
+        },
+        {
+          "h": "Seus direitos e contato",
+          "p": [
+            "Você tem os direitos do art. 18 da LGPD. Como não temos dados sobre você, não há o que acessar ou apagar, mas você pode escrever para {email} com qualquer dúvida."
+          ],
+          "items": []
+        },
+        {
+          "h": "Mudanças nesta política",
+          "p": [
+            "Quando esta política mudar, atualizaremos a data no topo da página."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "terms": {
+      "updated": "31 de dezembro de 2026",
+      "summary": [
+        "O {app} é grátis, sem anúncios e sem conta.",
+        "Suas fotos são suas; edite só fotos que você tem direito de usar.",
+        "Dúvidas: {email}."
+      ],
+      "sections": [
+        {
+          "h": "O serviço",
+          "p": [
+            "O {app} é um app gratuito de edição de fotos de {company} ({brand}), CNPJ {cnpj}. Ao usá-lo, você aceita estes termos."
+          ],
+          "items": []
+        },
+        {
+          "h": "Uso",
+          "p": [
+            "Você pode usar o {app} para fotos pessoais e profissionais. Não copie, modifique, revenda nem faça engenharia reversa do app, salvo onde a lei permitir. Edite só fotos que você tem direito de usar, e não use o {app} para criar conteúdo ilegal ou que engane ou prejudique outras pessoas."
+          ],
+          "items": []
+        },
+        {
+          "h": "Suas fotos",
+          "p": [
+            "As fotos que você abre e salva são suas. O {app} não coloca marca d'água e não reivindica direitos sobre elas."
+          ],
+          "items": []
+        },
+        {
+          "h": "Limites",
+          "p": [
+            "O {app} é oferecido como está. Ele salva uma cópia editada e nunca altera a foto original, mas mantenha cópias das fotos importantes."
+          ],
+          "items": []
+        },
+        {
+          "h": "Responsabilidade",
+          "p": [
+            "Na medida em que a lei permitir, {company} não responde por danos indiretos do uso ou da impossibilidade de usar o {app}."
+          ],
+          "items": []
+        },
+        {
+          "h": "Mudanças",
+          "p": [
+            "Podemos atualizar o {app} e estes termos. A data no topo mostra a versão mais recente."
+          ],
+          "items": []
+        },
+        {
+          "h": "Lei e contato",
+          "p": [
+            "Estes termos seguem a lei brasileira. Dúvidas: {email}."
+          ],
+          "items": []
+        }
+      ]
+    }
   }
 }
