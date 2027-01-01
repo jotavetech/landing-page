@@ -1793,5 +1793,146 @@
         }
       ]
     }
+  },
+  "carimbo": {
+    "privacy": {
+      "updated": "December 31, 2026",
+      "summary": [
+        "{app} has no account and no ads, and we collect no data about you.",
+        "Your photos, your location and your settings stay on your phone.",
+        "To write the street address, your phone's own map service turns the position into an address, under its maker's policy.",
+        "Questions: {email}."
+      ],
+      "sections": [
+        {
+          "h": "Who we are",
+          "p": [
+            "{app} is a camera app that stamps the date, time and place on photos, developed and published by {company} ({brand}), CNPJ {cnpj}, based at {address}, under Brazil's General Data Protection Law (Law No. 13,709/2018, LGPD)."
+          ],
+          "items": []
+        },
+        {
+          "h": "Data the app uses",
+          "p": [
+            "{app} works on your phone. It uses:"
+          ],
+          "items": [
+            "Your location, only while the app is open, to print the coordinates and address on the photo and to save the position in the photo's data. It is never sent to us.",
+            "The street address, which your phone's map service (Google on Android, Apple on iPhone) works out from the position, under that company's own privacy policy. {app} itself has no internet access on Android and sends nothing to our servers.",
+            "The camera, to take the photo. On Android the phone's own camera app takes it; on iPhone {app} uses the camera directly.",
+            "Your photo library, only to add the stamped photos. {app} doesn't read your other photos.",
+            "Your templates and settings, stored only on your phone."
+          ]
+        },
+        {
+          "h": "What we never do",
+          "p": [
+            "We don't ask for your name, e-mail or any account. We don't receive your photos or your location, we use no analytics, crash reporting or advertising tools, and we don't sell or share personal data. {app} has no ads."
+          ],
+          "items": []
+        },
+        {
+          "h": "Permissions",
+          "p": [
+            "Location while in use, the camera (iPhone) and adding to your photo library (iPhone). You can refuse location: photos then get only the date and time."
+          ],
+          "items": []
+        },
+        {
+          "h": "Your photos",
+          "p": [
+            "The photos you take are saved in your gallery, in the Carimbo album, and are yours. The position saved in a photo's data goes wherever you send the photo; turn off the coordinates and address in the app's settings if you don't want them on the picture."
+          ],
+          "items": []
+        },
+        {
+          "h": "Retention and deletion",
+          "p": [
+            "Uninstalling {app} deletes its templates and settings. Photos stay in your gallery until you delete them there."
+          ],
+          "items": []
+        },
+        {
+          "h": "Children",
+          "p": [
+            "{app} asks no one for personal data, including children."
+          ],
+          "items": []
+        },
+        {
+          "h": "Your rights and contact",
+          "p": [
+            "You have the rights of art. 18 of the LGPD. As we hold no data about you, there is nothing for us to access or delete, but you can write to {email} with any question."
+          ],
+          "items": []
+        },
+        {
+          "h": "Changes to this policy",
+          "p": [
+            "When this policy changes, we will update the date at the top of the page."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "terms": {
+      "updated": "December 31, 2026",
+      "summary": [
+        "{app} is free, with no ads and no account.",
+        "The date, time and place come from your phone: check them before using a photo as proof.",
+        "Questions: {email}."
+      ],
+      "sections": [
+        {
+          "h": "The service",
+          "p": [
+            "{app} is a free camera app by {company} ({brand}), CNPJ {cnpj}, that prints the date, time, address and coordinates on photos. Using it means you accept these terms."
+          ],
+          "items": []
+        },
+        {
+          "h": "Use",
+          "p": [
+            "You may use {app} for personal and professional records. Don't copy, modify, resell or reverse engineer the app, except where the law allows. Don't use it to deceive anyone about where or when a photo was taken."
+          ],
+          "items": []
+        },
+        {
+          "h": "Accuracy",
+          "p": [
+            "{app} prints the time and the position your phone reports. The clock can be wrong if the phone's is, GPS can be off by several metres, and the address comes from your phone's map service. Check the stamp before relying on a photo, and keep in mind that a stamped photo is a record, not a certified document."
+          ],
+          "items": []
+        },
+        {
+          "h": "Limits",
+          "p": [
+            "{app} is offered as it is. Keep backups of photos that matter."
+          ],
+          "items": []
+        },
+        {
+          "h": "Liability",
+          "p": [
+            "To the extent the law allows, {company} is not liable for indirect damages from using or not being able to use {app}, including the rejection of a photo as proof."
+          ],
+          "items": []
+        },
+        {
+          "h": "Changes",
+          "p": [
+            "We may update {app} and these terms. The date at the top shows the latest version."
+          ],
+          "items": []
+        },
+        {
+          "h": "Law and contact",
+          "p": [
+            "These terms are governed by Brazilian law. Questions: {email}."
+          ],
+          "items": []
+        }
+      ]
+    }
   }
 }
